@@ -135,6 +135,23 @@
     "status": "failed",
     "title": "Jensen Huang’s Downfall Is So Much More Than a Sex Scandal"
   },
+  "pod:40718b2b1037ba10": {
+    "attempts": 1,
+    "audio": "https://traffic.megaphone.fm/SCIM8086447883.mp3",
+    "duration": "4085",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:40718b2b1037ba10",
+    "kind": "podcast",
+    "link": "https://www.davidsenra.com/episode/carl-pei",
+    "notes": "Carl Pei is the co-founder and CEO of Nothing . At 17, he moved to South China and sold MP3 players on eBay, paying $3,000 a month in listing fees. As co-founder of OnePlus, he built an invite-only launch where fans smashed their old phones for a chance to buy one, which drove about $1 billion in sales with no marketing spend. He argues that a hardware startup has to create \"irrational love\" for its brand to lower its cost of capital, and that a startup that doesn't look different has no reason to exist. He explains why Foxconn turned Nothing down, why the company made a design book before its first product, and how a three-month delay buying memory cost it $100 million. He gets an email for every company expense to \"feel the pain of paying.\" He shares why operational excellence is what keeps you alive long enough for the market to weigh you.\n\n Show notes: https://www.davidsenra.com/episode/carl-pei \n\n Made possible by \n\n Ramp: https://router.com \n\n Deel: https://deel.com/senra \n\n AppLovin: https://applovin.com/senra \n\n Chapters \n\n (00:00:00) Moving to China at 17 to sell MP3 players\n\n (00:06:08) OnePlus and the smash-your-phone invite system\n\n (00:12:26) Irrational love lowers your cost of capital\n\n (00:18:08) Existential dread in a luxury resort\n\n (00:21:41) Foxconn said no, so Nothing started with earbuds\n\n (00:22:40) Laying breadcrumbs for the press\n\n (00:26:23) Differentiate or you have no reason to exist\n\n (00:32:00) Making a book before making a product\n\n (00:39:53) Th",
+    "order": 1,
+    "priority": true,
+    "published": "2026-11-29T09:00:00+00:00",
+    "source": "David Senra",
+    "source_key": "podcast:David Senra",
+    "status": "failed",
+    "title": "Taking On Apple & Building a Cult Following | Carl Pei, Nothing"
+  },
   "pod:421ec9f1b8c6ce25": {
     "attempts": 3,
     "audio": "https://traffic.megaphone.fm/GLT1151153037.mp3",
