@@ -50,6 +50,23 @@
     "status": "failed",
     "title": "Group Purchasing in Roofing with Dylan McCabe - EP.298"
   },
+  "pod:1f90340ea68d44fd": {
+    "attempts": 1,
+    "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT3966275485.mp3",
+    "duration": "6316",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:1f90340ea68d44fd",
+    "kind": "podcast",
+    "link": "",
+    "notes": "Join The Ringer’s Bill Simmons and Cousin Sal LIVE on Netflix after Raiders-Browns to recap Week 12 and Guess the Lines for Week 13.\n\n (0:00) Intro\n\n (2:04) Raiders-Browns, Patriots-Chargers\n\n (9:07) Seahawks-49ers, Ravens-Texans\n\n (23:14) Aaron Rogers Drama\n\n (36:32) Giants-Colts, Falcons-Vikings\n\n (42:15) Saints-Bengals, Broncos-Steelers\n\n (48:45) Chiefs-Bills, Bears-Lions\n\n (54:32) Eagles-Cowboys, Packers-Rams\n\n (01:01:46) Titans-Jaguars, Jets-Dolphins, Commanders-Cardinals\n\n (01:07:20) Guess the Lines, Week 13\n\n (01:21:54) Cross-off Team\n\n (01:25:48) Parent Corner\n\n Host: Bill Simmons\n\n Guest: Cousin Sal\n\n Producers: Chia Hao Tat, Eduardo Ocampo, and Chris Wohlers\n\n This episode is brought to you by State Farm. Create a Personalized Price Plan® today. https://www.statefarm.com/lp/football/ \n\n #ULTRACourtside could get you closer to the game! https://michelobultra.com/courtside MICHELOB ULTRA® COURTSIDE ’26 to ’27. No Purchase Necessary. Open to US residents 21+ Begins on 10/1/26 and ends on 6/30/27. Multiple entry periods. See Official Rules at https://michelobultra.com/courtside for free entry, entry deadlines, prizes, and details. \n\n The Ringer is committed to responsible gaming. Please visit https://fanduel.com/playwithaplan to learn more about the resources and helplines. \n\n Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+    "order": 15,
+    "priority": false,
+    "published": "2026-11-30T07:40:00+00:00",
+    "source": "The Bill Simmons Podcast",
+    "source_key": "podcast:The Bill Simmons Podcast",
+    "status": "failed",
+    "title": "The Juggernaut Niners, the Rodgers Debacle, Houston’s Reprieve, NFL Fatigue and Earthquake Saturday With Cousin Sal"
+  },
   "pod:2038b74405885d85": {
     "attempts": 3,
     "audio": "https://mcdn.podbean.com/mf/web/zuwbtbbu2x8vfhrj/Harris_reaction_podcast8kzti.mp3",
@@ -136,7 +153,7 @@
     "title": "Jensen Huang’s Downfall Is So Much More Than a Sex Scandal"
   },
   "pod:40718b2b1037ba10": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://traffic.megaphone.fm/SCIM8086447883.mp3",
     "duration": "4085",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -441,6 +458,40 @@
     "status": "failed",
     "title": "A Deep Dive Into Palmer Luckey’s Bank | Jacob Hirshman, Erebor"
   },
+  "pod:93ee390c0283f4b6": {
+    "attempts": 1,
+    "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/441/claritaspod.com/measure/prfx.byspotify.com/e/traffic.megaphone.fm/PRACTG9087289023.mp3",
+    "duration": "4651",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:93ee390c0283f4b6",
+    "kind": "podcast",
+    "link": "",
+    "notes": "In this episode, we start with Jon's surprising driver fitting experience that raises some interesting questions about how far golf equipment technology has come and whether modern clubs are making the game too easy. We explore why off-center strikes, gear effect, and spin retention matter more than ever when choosing the right driver, and why newer equipment isn't necessarily better for everyone. We also revisit our conversation with Matt Lowe, examining his unconventional approach to shot shaping, playing quickly, and trusting his instincts under pressure. This leads to a broader discussion about finding your own playing style, knowing when to prioritize practice versus time on the course, and why copying great players isn't always the best approach. Finally, we share an unusual mental strategy from an NHL goalie that might help golfers.\n\n Thanks to our show sponsors HackMotion, The Indoor Golf Shop and Lagoon Sleep \n\n HackMotion gives golfers real-time feedback on wrist mechanics so you can stop guessing and better understand what your hands are actually doing throughout the swing. It can be used indoors with foam balls or even without a ball, making it especially useful for focused off-season practice. Right now, listeners can save 20% on the sensor, with discounts up to $200, plus there are no subscription fees and every purchase includes a 30-day money-back guarantee. Head to ⁠⁠https://hackmotion.com/sweetspot⁠⁠ \n\n •\n\n ⁠⁠The Indoor Golf Shop⁠⁠⁠⁠⁠⁠⁠⁠ has everything you n",
+    "order": 17,
+    "priority": false,
+    "published": "2026-11-30T05:00:00+00:00",
+    "source": "The Sweet Spot - Golf Podcast",
+    "source_key": "podcast:The Sweet Spot - Golf Podcast",
+    "status": "failed",
+    "title": "Is Modern Equipment Making Golf Too Easy?"
+  },
+  "pod:9fe964b64a9d5983": {
+    "attempts": 1,
+    "audio": "https://traffic.libsyn.com/secure/tedseides/CA_-_EP.530_Anton_Orlich_-_AUDIO_V1.mp3?dest-id=482814",
+    "duration": "01:09:09",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:9fe964b64a9d5983",
+    "kind": "podcast",
+    "link": "https://tedseides.libsyn.com/calpers-250-billion-private-equity-turnaround-anton-orlich-ep530-0",
+    "notes": "Anton Orlich is Deputy Chief Investment Officer and Head of Private Markets at CalPERS. Over the last four years, Anton led a transformation of CalPERS $250 billion private markets investing program from a lower quartile to top-decile performer. The astounding results have been the primary driver of the pension's increase in funding status from 60% to 85%. Our conversation covers each aspect of the playbook behind the turnaround, which also was the subject of a recent Harvard Business School case study. It's a story you won't want to miss. AlphaSense free trial for Capital Allocators listeners. Learn more about Juniper Square here . Learn More Follow Ted on X at @tseides or LinkedIn Subscribe to the mailing list ( https://capitalallocators.com/ ) Access Transcript with Premium Membership ( https://capitalallocators.com/signup ) Editing and post-production work for this episode was provided by The Podcast Consultant ( https://thepodcastconsultant.com )",
+    "order": 6,
+    "priority": false,
+    "published": "2026-11-30T09:00:00+00:00",
+    "source": "Capital Allocators – Inside the Institutional Investment Industry",
+    "source_key": "podcast:Capital Allocators – Inside the Institutional Investment Industry",
+    "status": "failed",
+    "title": "CalPERS $250 Billion Private Equity Turnaround – Anton Orlich (EP.530)"
+  },
   "pod:b4ccc2df9dbbe090": {
     "attempts": 3,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT8966580035.mp3",
@@ -644,6 +695,23 @@
     "source_key": "website:Stratechery",
     "status": "failed",
     "title": "2026.47: Down in DC"
+  },
+  "web:c99e5888b8543a73": {
+    "attempts": 1,
+    "audio": null,
+    "duration": "",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "web:c99e5888b8543a73",
+    "kind": "website",
+    "link": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+    "notes": "Listen to this post : \n\n Log in to listen \n\n Ernie Tedeschi, Stripe’s chief economist, said in a post on X that Black Friday was the busiest agentic day so far:\n\n Black Friday (November 27) was the single busiest day for agentic commerce thus far with a 36% increase in volume and transaction count up 32% vs agentic’s prior peak day (Wednesday, November 25)…\n\n On Black Friday, versus the prior Friday (November 20):\n\n Agentic spend nearly doubled (+95%) \n\n Agentic shoppers made 71% more purchases \n\n The total number of shoppers using agents grew 49% from last week. \n\n One-third of agentic shoppers on Black Friday were making their first ever agentic purchase. \n\n Shopify chimed in, via Yahoo! Finance :\n\n Shopify president Harley Finkelstein said Friday morning that merchants on the platform were processing roughly $2.3 million a minute, about 27,000 orders a minute, and about 74,000 items a minute, with about 26,000 merchants already having their best sales day of the year. Those figures were a snapshot taken before the day’s busiest hours. Harley Finkelstein also said Shop app sales that came through AI agents were up about 3.3 times from a year earlier. He called it “the first real Black Friday where Agentic is playing a real role.” \n\n Eric Seufert asked:\n\n Is this not an utterly disappointing outcome?\n\nHow many agentic transactions could there possibly have been last year? Single-digit thousands? https://t.co/JM1RaYQnwI\n— Eric Seufert (@eric_seufert) November 28, 2026 \n\n Pers",
+    "order": 0,
+    "priority": false,
+    "published": "2026-11-30T11:00:00+00:00",
+    "source": "Stratechery",
+    "source_key": "website:Stratechery",
+    "status": "failed",
+    "title": "Agentic Commerce and Cart Construction"
   },
   "web:d080a1ad043724cc": {
     "attempts": 1,
