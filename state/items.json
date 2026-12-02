@@ -1,6 +1,6 @@
 {
   "pod:013da9cba74b397f": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/FSMI8050847261.mp3",
     "duration": "2547",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -221,7 +221,7 @@
     "title": "Jensen Huang, AI & Why Founders Are Irreplaceable | Tobi Lütke, Shopify"
   },
   "pod:4b6dd48d7a2af672": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://traffic.megaphone.fm/GLT8502785723.mp3",
     "duration": "3377",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -594,8 +594,25 @@
     "status": "failed",
     "title": "#890: Timeless Principles for Fast-Changing Times — Asymmetric Bets, Effectiveness Over Efficiency, Identity Diversification, and The Books I Keep Rereading"
   },
-  "pod:eef9aa3e7ebc9b24": {
+  "pod:eafb27287d0dfcb7": {
     "attempts": 1,
+    "audio": "https://traffic.megaphone.fm/SCIM2457970286.mp3",
+    "duration": "3588",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:eafb27287d0dfcb7",
+    "kind": "podcast",
+    "link": "https://www.davidsenra.com/episode/noah-shinn",
+    "notes": "Noah Shinn is the founder and CEO of Instinct . Instinct is a personal assistant that you reach by iMessage, WhatsApp and email, so there's no app to download. He started building it about a year ago, after working at Sierra. He explains why Instinct puts understandability and feel ahead of capability, and why it shapes each message around how people actually read a screen. He argues that a personal assistant can never run on ads, because one biased purchase destroys the user's trust. He thinks an assistant fully aligned with the user could become the biggest digital platform in the world. Instinct is still invite-only. Each user gets 10 lifetime invites, and more than 90% of users come in through one. He shares why the company started with five invites, how its cost to serve is falling 10x every three months, and why he's turning down acquisition interest to keep building.\n\n Show notes: https://www.davidsenra.com/episode/noah-shinn \n\n Made possible by \n\n Ramp: https://router.com \n\n AppLovin: https://applovin.com/senra \n\n Deel: https://deel.com/senra \n\n WorkOS: https://workos.com \n\n Chapters \n\n (00:00:00) Why the feel of a product matters more than what it can do\n\n (00:05:38) Why Instinct lives in iMessage instead of an app\n\n (00:13:03) The trust flywheel\n\n (00:17:40) Why ads can't work for a personal assistant\n\n (00:20:37) Handing over the purchase decision\n\n (00:35:53) A new internet without apps or websites\n\n (00:41:25) Why Instinct is invite-only\n\n (00:49:04) Cost to serv",
+    "order": 1,
+    "priority": true,
+    "published": "2026-12-02T09:00:00+00:00",
+    "source": "David Senra",
+    "source_key": "podcast:David Senra",
+    "status": "failed",
+    "title": "The $10B AI Assistant Challenging Meta, OpenAI, and xAI | Noah Shinn, Instinct"
+  },
+  "pod:eef9aa3e7ebc9b24": {
+    "attempts": 2,
     "audio": "https://traffic.libsyn.com/secure/5057bd84-0fb6-475e-9100-0e0177505be2/TLAO_JeffTottenRelease.mp3?dest-id=5075260",
     "duration": "51:12",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -663,7 +680,7 @@
     "title": "An Interview With Eric Seufert About Agentic Commerce"
   },
   "web:4aabb34a62fcce4f": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": null,
     "duration": "",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -729,6 +746,23 @@
     "source_key": "website:Stratechery",
     "status": "failed",
     "title": "Sharp Tech on Video: Jensen’s Not Coming Back, AI Shopping, The iPhone Duo"
+  },
+  "web:607c0aab9c4e5020": {
+    "attempts": 1,
+    "audio": null,
+    "duration": "",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "web:607c0aab9c4e5020",
+    "kind": "website",
+    "link": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
+    "notes": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
+    "order": 0,
+    "priority": false,
+    "published": "2026-12-02T11:00:00+00:00",
+    "source": "Stratechery",
+    "source_key": "website:Stratechery",
+    "status": "failed",
+    "title": "AWS re:Invent, Structural Security, Containing Agents"
   },
   "web:76a448bd2e04c52b": {
     "attempts": 3,
