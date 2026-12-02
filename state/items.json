@@ -1,4 +1,21 @@
 {
+  "pod:013da9cba74b397f": {
+    "attempts": 1,
+    "audio": "https://pdst.fm/e/traffic.megaphone.fm/FSMI8050847261.mp3",
+    "duration": "2547",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:013da9cba74b397f",
+    "kind": "podcast",
+    "link": "https://fs.blog/knowledge-project-podcast/outliers-david-ogilvy/",
+    "notes": "Everyone asks themselves the same thing: what’s in it for me? \n\n David Ogilvy spent his whole career answering that question. People call him the father of advertising, and for good reason. He wrote iconic campaigns for Rolls-Royce, Dove, and Hathaway shirts, and his book, Ogilvy on Advertising, is still in print forty years later. \n\n Yet at 38, he was an unemployed college dropout. \n\n He didn’t learn persuasion in a classroom or even a boardroom. He learned it on doorsteps in Scotland, selling stoves. \n\n In this episode of Outliers, I break down seven timeless lessons from Ogilvy that you can use in your next email, sales pitch, presentation, or anytime you're trying to convince someone. You’ll learn how to: \n\n • Put a clear, unique benefit in your opening line \n\n • Write to one person in plain English—without jargon or fluff \n\n • Replace empty adjectives with specific facts that build trust \n\n • Create curiosity that pulls people into your message \n\n • Repeat what works and edit your drafts until they land \n\n The true test of persuasion isn’t whether people admire your words. It’s what they do after reading them.​​\n\n -----\n\n Chapters: \n\n (00:00) Intro\n(02:36) Promise Them Something They Want\n(07:05) Win the First Line\n(12:42) Talk to One Person, Not a Stadium\n(18:15) From Oxford Dropout to Advertising Founder\n(20:56) Give Them Facts, Not Hot Air\n(26:18) Make It Interesting With Story Appeal\n(29:12) Repeat What Works Until It Stops Selling\n(33:12) Write It Badly, Then Edit\n(",
+    "order": 16,
+    "priority": false,
+    "published": "2026-12-01T11:00:00+00:00",
+    "source": "The Knowledge Project",
+    "source_key": "podcast:The Knowledge Project",
+    "status": "failed",
+    "title": "How to Persuade Like David Ogilvy"
+  },
   "pod:068d4d3e68a8a932": {
     "attempts": 3,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/FSMI7914124591.mp3",
@@ -202,6 +219,23 @@
     "source_key": "podcast:David Senra",
     "status": "failed",
     "title": "Jensen Huang, AI & Why Founders Are Irreplaceable | Tobi Lütke, Shopify"
+  },
+  "pod:4b6dd48d7a2af672": {
+    "attempts": 1,
+    "audio": "https://traffic.megaphone.fm/GLT8502785723.mp3",
+    "duration": "3377",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:4b6dd48d7a2af672",
+    "kind": "podcast",
+    "link": "",
+    "notes": "Gen Z is navigating a world defined by economic uncertainty, political disillusionment, and an increasingly metrics-driven culture. Writer and podcaster Kyla Scanlon joins Derek to unpack the anxieties shaping young Americans, from why young people voted so differently in the midterms to how they think about the economy, dating, health, and values.\n\n If you have questions, observations, or ideas for future episodes, email us at ⁠PlainEnglish@Spotify.com⁠.\n\n Host: Derek Thompson\nGuest: Kyla Scanlon\nProducer: Devon Baroldi\n\n Additional Production Support: Ben Glicksman\n\n This episode is brought to you by Jira by Atlassian.\n\n Visit ⁠https://JPMorganChase.com/CenterForGeopolitics⁠\n\n “Best of Luck” is a production of Vox. New episodes are released weekly on Tuesdays on ⁠Vox's YouTube channel⁠, ⁠Apple Podcasts⁠, ⁠Spotify⁠, or ⁠wherever you get your podcasts⁠. Follow on socials @⁠bestofluckpodcast⁠.\n\n Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+    "order": 12,
+    "priority": false,
+    "published": "2026-12-01T11:00:00+00:00",
+    "source": "Plain English with Derek Thompson",
+    "source_key": "podcast:Plain English with Derek Thompson",
+    "status": "failed",
+    "title": "Why Gen Z Hates the Economy"
   },
   "pod:4e34cb11b8ccc162": {
     "attempts": 3,
@@ -560,6 +594,23 @@
     "status": "failed",
     "title": "#890: Timeless Principles for Fast-Changing Times — Asymmetric Bets, Effectiveness Over Efficiency, Identity Diversification, and The Books I Keep Rereading"
   },
+  "pod:eef9aa3e7ebc9b24": {
+    "attempts": 1,
+    "audio": "https://traffic.libsyn.com/secure/5057bd84-0fb6-475e-9100-0e0177505be2/TLAO_JeffTottenRelease.mp3?dest-id=5075260",
+    "duration": "51:12",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:eef9aa3e7ebc9b24",
+    "kind": "podcast",
+    "link": "https://5057bd84-0fb6-475e-9100-0e0177505be2.libsyn.com/building-a-18b-tech-enable-services-holding-company-with-jeff-totten-ep299",
+    "notes": "In this episode of Think Like an Owner, Alex talks with Jeff Totten, who co-founded Evergreen, a holding company that acquires and holds small technology services businesses. Totten traces how Evergreen grew over nine years to more than 150 operating companies across managed services, ERP, and government IT. The conversation covers how Evergreen picks industries, why talent and succession matter as much as the deal itself, and how the firm is applying AI across its portfolio.\n They discuss: - How a Berkshire Hathaway shareholder meeting and time at Alpine Investors shaped the buy-and-hold, decentralized model - Which revenue-quality traits Evergreen screens for when choosing an industry, and why it passes on markets that are too fragmented or too richly valued - Why Evergreen grew acquisitions faster than its talent infrastructure early on, and how it now builds leadership ahead of deals - How sellers are handled after a sale, including earn-outs, ongoing succession conversations, and long-term incentives tied to doubling the business - Why in-person relationships matter more in AI-era sourcing, and how forward deployed engineers are turning IT providers into AI transformation partners\n Business owners, search fund operators, and acquirers who want a practical look at scaling an acquisition-driven company will find plenty to take from Alex and Jeff's conversation.\n Topics:\n (00:00:00) - Intro (00:01:01) - Evergreen today: verticals and scale (00:04:19) - From Alpine to the Be",
+    "order": 19,
+    "priority": false,
+    "published": "2026-12-01T21:41:00+00:00",
+    "source": "Think Like an Owner",
+    "source_key": "podcast:Think Like an Owner",
+    "status": "failed",
+    "title": "Building a $1.8B Tech-Enable Services Holding Company with Jeff Totten - EP.299"
+  },
   "pod:f0a1e294efcb38a1": {
     "attempts": 3,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT4924946211.mp3",
@@ -610,6 +661,23 @@
     "source_key": "website:Stratechery",
     "status": "failed",
     "title": "An Interview With Eric Seufert About Agentic Commerce"
+  },
+  "web:4aabb34a62fcce4f": {
+    "attempts": 1,
+    "audio": null,
+    "duration": "",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "web:4aabb34a62fcce4f",
+    "kind": "website",
+    "link": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/",
+    "notes": "AI software will be fundamentally different than human-written software; the real market opportunity for the frontier labs is in being the first to deliver it.",
+    "order": 0,
+    "priority": false,
+    "published": "2026-12-01T11:00:00+00:00",
+    "source": "Stratechery",
+    "source_key": "website:Stratechery",
+    "status": "failed",
+    "title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption"
   },
   "web:57282f4cfca0975d": {
     "attempts": 3,
