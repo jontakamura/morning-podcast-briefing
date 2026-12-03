@@ -51,7 +51,7 @@
     "title": "#891: Zen Master Henry Shukman on Love and Grief, Jhana 101, Ambition, and Poetry as a Shortcut"
   },
   "pod:1623de2786160db3": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://feeds.soundcloud.com/stream/2448810705-epsilontheory-the-intentional-investor-66.mp3",
     "duration": "01:27:45",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -611,8 +611,25 @@
     "status": "failed",
     "title": "#890: Timeless Principles for Fast-Changing Times — Asymmetric Bets, Effectiveness Over Efficiency, Identity Diversification, and The Books I Keep Rereading"
   },
+  "pod:e04415be3144879e": {
+    "attempts": 1,
+    "audio": "https://traffic.megaphone.fm/CLS4793797903.mp3",
+    "duration": "6377",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:e04415be3144879e",
+    "kind": "podcast",
+    "link": "https://colossus.com/episode/built-to-keep-changing/",
+    "notes": "My guest today is Michael Dell, the founder and CEO of Dell. Few people have successfully navigated as many technology cycles as Michael. His first product was an upgrade kit for IBM computers, which he built in his dorm room, and today Dell is a major force behind the AI buildout and a key partner to SpaceX.\n\n Dell is also turning that technology on itself. Michael warned his team that a faster, cheaper competitor was coming, so they set out to become that company first. They're reimagining every process with AI, in what he calls a race with no finish line. Software projects that once took 100 people a year now take weeks and a few architects using coding agents. \n\n We also walk through the financial puzzle of taking Dell private, a deal one major bank said would never happen, and go back to his teenage years, when he used marriage licenses to sell newspapers. Now he brings that same creativity to philanthropy, including the $6.25 billion he and his wife Susan gave to America's kids through Invest America. \n\n After 42 years in tech, Michael says that today is the most exciting time ever, until tomorrow. I hope you enjoy this great conversation with Michael Dell.\n\n For the full show notes, transcript, and links to mentioned content, check out the episode page ⁠⁠⁠ here ⁠⁠⁠ .\n\n ----- \n\n Become a Colossus member to get our quarterly print magazine and private audio experience, including exclusive profiles and early access to select episodes. Subscribe at ⁠⁠⁠ ⁠colossus.com/subscr",
+    "order": 2,
+    "priority": true,
+    "published": "2026-12-03T13:00:00+00:00",
+    "source": "Invest Like the Best with Patrick O'Shaughnessy",
+    "source_key": "podcast:Invest Like the Best with Patrick O'Shaughnessy",
+    "status": "failed",
+    "title": "Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]"
+  },
   "pod:eafb27287d0dfcb7": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://traffic.megaphone.fm/SCIM2457970286.mp3",
     "duration": "3588",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -782,7 +799,7 @@
     "title": "Sharp Tech on Video: Jensen’s Not Coming Back, AI Shopping, The iPhone Duo"
   },
   "web:607c0aab9c4e5020": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": null,
     "duration": "",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -796,7 +813,7 @@
     "source": "Stratechery",
     "source_key": "website:Stratechery",
     "status": "failed",
-    "title": "AWS re:Invent, Structural Security, Containing Agents"
+    "title": "AWS re:Invent, Structural Security, Ergo"
   },
   "web:76a448bd2e04c52b": {
     "attempts": 3,
@@ -865,6 +882,23 @@
     "source_key": "website:Stratechery",
     "status": "failed",
     "title": "2026.46: The End of Jensen"
+  },
+  "web:d3eac9888ef9abc9": {
+    "attempts": 1,
+    "audio": null,
+    "duration": "",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "web:d3eac9888ef9abc9",
+    "kind": "website",
+    "link": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+    "notes": "Good morning,\n\n This week’s Stratechery Interview is with AWS CEO Matt Garman . On Tuesday, Garman gave the keynote at AWS re:Invent 2026 , AWS’s annual conference in Las Vegas; I wrote about Garman’s keynote yesterday . However, last week, before Thanksgiving, I both had a briefing about most of AWS’s major announcements and recorded this interview. The one thing I did not know about was the unexpected announcement of Ergo, AWS’s new open weights model, so the only relevant questions were immediately out of date.\n\n I did interview Garman previously, in April of this year , alongside OpenAI CEO Sam Altman on the occasion of OpenAI launching on AWS; that, however, meant that I didn’t have the opportunity to talk to Garman about his background and broader AWS topics beyond AI. That’s exactly what I was excited to get into in this interview.\n\n To that end, we talk about Garman’s background, including being the first product manager for AWS, how AWS has grown beyond anything he imagines, and how the service has built trust with its customers. We talk about Nitro and AWS’s chip program, including Graviton and Trainium, and why Garman is confident about AWS’s position in the supply chain and external customers. Then, we talk about two big re:Invent announcements, including DuckDB and Project Greenlight, and why Garman actually thinks they finally have a compelling productivity offering, thanks to AI.\n\n As a reminder, all Stratechery content, including interviews, is available as a ",
+    "order": 0,
+    "priority": false,
+    "published": "2026-12-03T11:00:00+00:00",
+    "source": "Stratechery",
+    "source_key": "website:Stratechery",
+    "status": "failed",
+    "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future"
   },
   "web:d6aef4f936cb4049": {
     "attempts": 3,
