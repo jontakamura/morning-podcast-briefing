@@ -1,6 +1,6 @@
 {
   "pod:013da9cba74b397f": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/FSMI8050847261.mp3",
     "duration": "2547",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -49,6 +49,23 @@
     "source_key": "podcast:The Tim Ferriss Show",
     "status": "failed",
     "title": "#891: Zen Master Henry Shukman on Love and Grief, Jhana 101, Ambition, and Poetry as a Shortcut"
+  },
+  "pod:1623de2786160db3": {
+    "attempts": 1,
+    "audio": "https://feeds.soundcloud.com/stream/2448810705-epsilontheory-the-intentional-investor-66.mp3",
+    "duration": "01:27:45",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:1623de2786160db3",
+    "kind": "podcast",
+    "link": "https://soundcloud.com/epsilontheory/the-intentional-investor-66",
+    "notes": "When a university sells its fossil fuel stocks, what changes besides who owns the shares? On The Intentional Investor, Matt Zeigler talks with Carbon Tracker co-founder Cary Krosinsky about sustainable investing, the divestment debate he had with Yale students, and how to judge whether investors' climate strategies are working. Cary traces his path from Wall Street programmer to sustainable finance teacher, explains what GDP leaves out in his book Transition Momentum, and shares why the music Miles Davis made in the 1970s still shapes how he thinks about change.",
+    "order": 8,
+    "priority": false,
+    "published": "2026-12-02T16:50:22+00:00",
+    "source": "Epsilon Theory Podcast",
+    "source_key": "podcast:Epsilon Theory Podcast",
+    "status": "failed",
+    "title": "The Intentional Investor #66: Cary Krosinsky"
   },
   "pod:1dc86a4b25aa3dc6": {
     "attempts": 3,
@@ -221,7 +238,7 @@
     "title": "Jensen Huang, AI & Why Founders Are Irreplaceable | Tobi Lütke, Shopify"
   },
   "pod:4b6dd48d7a2af672": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://traffic.megaphone.fm/GLT8502785723.mp3",
     "duration": "3377",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -595,14 +612,14 @@
     "title": "#890: Timeless Principles for Fast-Changing Times — Asymmetric Bets, Effectiveness Over Efficiency, Identity Diversification, and The Books I Keep Rereading"
   },
   "pod:eafb27287d0dfcb7": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://traffic.megaphone.fm/SCIM2457970286.mp3",
     "duration": "3588",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
     "id": "pod:eafb27287d0dfcb7",
     "kind": "podcast",
     "link": "https://www.davidsenra.com/episode/noah-shinn",
-    "notes": "Noah Shinn is the founder and CEO of Instinct . Instinct is a personal assistant that you reach by iMessage, WhatsApp and email, so there's no app to download. He started building it about a year ago, after working at Sierra. He explains why Instinct puts understandability and feel ahead of capability, and why it shapes each message around how people actually read a screen. He argues that a personal assistant can never run on ads, because one biased purchase destroys the user's trust. He thinks an assistant fully aligned with the user could become the biggest digital platform in the world. Instinct is still invite-only. Each user gets 10 lifetime invites, and more than 90% of users come in through one. He shares why the company started with five invites, how its cost to serve is falling 10x every three months, and why he's turning down acquisition interest to keep building.\n\n Show notes: https://www.davidsenra.com/episode/noah-shinn \n\n Made possible by \n\n Ramp: https://router.com \n\n AppLovin: https://applovin.com/senra \n\n Deel: https://deel.com/senra \n\n WorkOS: https://workos.com \n\n Chapters \n\n (00:00:00) Why the feel of a product matters more than what it can do\n\n (00:05:38) Why Instinct lives in iMessage instead of an app\n\n (00:13:03) The trust flywheel\n\n (00:17:40) Why ads can't work for a personal assistant\n\n (00:20:37) Handing over the purchase decision\n\n (00:35:53) A new internet without apps or websites\n\n (00:41:25) Why Instinct is invite-only\n\n (00:49:04) Cost to serv",
+    "notes": "Noah Shinn is the founder and CEO of Instinct . Instinct is a personal assistant that you reach by iMessage, WhatsApp and email, so there's no app to download. He started building it about a year ago, after working at Sierra. He explains why Instinct puts understandability and feel ahead of capability, and why it shapes each message around how people actually read a screen. He argues that a personal assistant can never run on ads, because one biased purchase destroys the user's trust. He thinks an assistant fully aligned with the user could become the biggest digital platform in the world. Instinct is still invite-only. Each user gets 10 lifetime invites, and more than 90% of users come in through one. He shares why the company started with five invites, how its cost to serve is falling 10x every three months, and why he's turning down acquisition interest to keep building.\n\n Show notes: https://www.davidsenra.com/episode/noah-shinn \n\n Join Instinct: https://app.instinct.com/invite?t=bp5a22nsvlnirnvsrpleontsey&preview=imessage \n\n Made possible by \n\n Ramp: https://router.com \n\n AppLovin: https://applovin.com/senra \n\n Deel: https://deel.com/senra \n\n WorkOS: https://workos.com \n\n Chapters \n\n (00:00:00) Why the feel of a product matters more than what it can do\n\n (00:05:38) Why Instinct lives in iMessage instead of an app\n\n (00:13:03) The trust flywheel\n\n (00:17:40) Why ads can't work for a personal assistant\n\n (00:20:37) Handing over the purchase decision\n\n (00:35:53) A new inte",
     "order": 1,
     "priority": true,
     "published": "2026-12-02T09:00:00+00:00",
@@ -612,7 +629,7 @@
     "title": "The $10B AI Assistant Challenging Meta, OpenAI, and xAI | Noah Shinn, Instinct"
   },
   "pod:eef9aa3e7ebc9b24": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://traffic.libsyn.com/secure/5057bd84-0fb6-475e-9100-0e0177505be2/TLAO_JeffTottenRelease.mp3?dest-id=5075260",
     "duration": "51:12",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -627,6 +644,23 @@
     "source_key": "podcast:Think Like an Owner",
     "status": "failed",
     "title": "Building a $1.8B Tech-Enable Services Holding Company with Jeff Totten - EP.299"
+  },
+  "pod:f0812ce2cb492821": {
+    "attempts": 1,
+    "audio": "https://traffic.megaphone.fm/CLS8238779690.mp3?updated=1767945688",
+    "duration": "4740",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:f0812ce2cb492821",
+    "kind": "podcast",
+    "link": "https://joincolossus.com/episode/inside-a16z-growth/",
+    "notes": "My guest today is David George . David is a General Partner at Andreessen Horowitz, where he leads the firm’s growth investing business. His team has backed many of the defining companies of this era – including Databricks, Figma, Stripe, SpaceX, Anduril, and OpenAI – and is now investing behind a new generation of AI startups like Cursor, Harvey, and Abridge.\n\n This conversation is a detailed look at how David built and runs the a16z growth practice. He shares how he recruits and builds his team a “Yankees-level” culture, how his team makes investment decisions without traditional committees, and how they work with founders years before investing to win the most competitive deals.\n\n Much of our conversation centers on AI and how his team is investing across the stack, from foundational models to applications. David draws parallels to past platform shifts – from SaaS to mobile – and explains why he believes this period will produce some of the largest companies ever built.\n\n David also outlines the models that guide his approach – why markets often misprice consistent growth, what makes “pull” businesses so powerful, and why most great tech markets end up winner-take-all. David reflects on what he’s learned from studying exceptional founders and why he’s drawn to a particular type, the “technical terminator.”\n\n Please enjoy my conversation with David George.\n\n For the full show notes, transcript, and links to mentioned content, check out the episode page ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠here⁠⁠",
+    "order": 2,
+    "priority": true,
+    "published": "2026-12-02T18:39:00+00:00",
+    "source": "Invest Like the Best with Patrick O'Shaughnessy",
+    "source_key": "podcast:Invest Like the Best with Patrick O'Shaughnessy",
+    "status": "failed",
+    "title": "David George - Building a16z Growth, Investing Across the AI Stack, and Why Markets Misprice Growth - [Invest Like the Best, EP.450]"
   },
   "pod:f0a1e294efcb38a1": {
     "attempts": 3,
@@ -680,7 +714,7 @@
     "title": "An Interview With Eric Seufert About Agentic Commerce"
   },
   "web:4aabb34a62fcce4f": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": null,
     "duration": "",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -748,7 +782,7 @@
     "title": "Sharp Tech on Video: Jensen’s Not Coming Back, AI Shopping, The iPhone Duo"
   },
   "web:607c0aab9c4e5020": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": null,
     "duration": "",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
