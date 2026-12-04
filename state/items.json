@@ -51,7 +51,7 @@
     "title": "#891: Zen Master Henry Shukman on Love and Grief, Jhana 101, Ambition, and Poetry as a Shortcut"
   },
   "pod:1623de2786160db3": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://feeds.soundcloud.com/stream/2448810705-epsilontheory-the-intentional-investor-66.mp3",
     "duration": "01:27:45",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -288,6 +288,23 @@
     "status": "failed",
     "title": "Alternative Real Assets at $110 Billion Harrison Street – Christopher Merrill (EP.529)"
   },
+  "pod:58f7a1d007b2ed7d": {
+    "attempts": 1,
+    "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/41dcf332-a202-46f9-b2af-b515011f3034/audio.mp3?utm_source=Podcast&in_playlist=5873a3cb-298f-40bc-b71f-ae2b0013000d",
+    "duration": "1177",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:58f7a1d007b2ed7d",
+    "kind": "podcast",
+    "link": "https://omny.fm/shows/masters-in-business/looking-to-emerging-markets-for-higher-yielding-debt",
+    "notes": "Should investors looking for yield consider emerging market debt? It pays more, but comes with currency and geopolitical risk. How should EM debt fit into your portfolio?\n Eric Fine has three decades of experience spanning economics, sovereign debt advisory work, and portfolio management. He leads the VanEck active emerging markets debt team. His research is reflected in the VanEck Emerging Markets Bond ETF, symbol EMBX.\n Each week, “At the Money” discusses an important topic in money management. From portfolio construction to taxes and cutting down on fees, join Barry Ritholtz to learn the best ways to put your money to work.\n See omnystudio.com/listener for privacy information.",
+    "order": 9,
+    "priority": false,
+    "published": "2026-12-03T17:31:55+00:00",
+    "source": "Masters in Business",
+    "source_key": "podcast:Masters in Business",
+    "status": "failed",
+    "title": "Looking to Emerging Markets for Higher Yielding Debt"
+  },
   "pod:591589f87c4e24e6": {
     "attempts": 3,
     "audio": "https://traffic.megaphone.fm/DSLLC2370821068.mp3",
@@ -389,6 +406,23 @@
     "source_key": "podcast:Masters in Business",
     "status": "failed",
     "title": "Investing in Financial Security: Masters in Business with Salim Ramji"
+  },
+  "pod:79b5f3f13565650b": {
+    "attempts": 1,
+    "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT5368006885.mp3",
+    "duration": "6470",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:79b5f3f13565650b",
+    "kind": "podcast",
+    "link": "",
+    "notes": "The Ringer’s Bill Simmons is joined by Chuck Klosterman, Chris Ryan, and Justin Verrier to discuss El Cheapo vs. Portland. Then, Van Lathan joins to talk Dame’s return to Portland, Wemby’s season, and much more!\n\n (0:00) Intro\n\n (1:10) El Cheapo discussion\n\n (27:54) Will Jokic be in Denver next year?\n\n (35:13) Dame’s return to Portland\n\n (37:26) LeBron’s career\n\n (44:24) Wemby’s season\n\n (58:03) Buy or Sell 2027\n\n Host: Bill Simmons\n\n Guests: Chuck Klosterman, Chris Ryan, Van Lathan, and Justin Verrier\n\n Producers: Chia Hao Tat and Eduardo Ocampo\n\n This episode is brought to you by State Farm. Create a Personalized Price Plan® today. https://www.statefarm.com/lp/football/ \n\n Download Uber Eats and order now. http://ubereats.com \n\n The Ringer is committed to responsible gaming. Please visit https://fanduel.com/playwithaplan to learn more about the resources and helplines. \n\n Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+    "order": 15,
+    "priority": false,
+    "published": "2026-12-03T21:11:00+00:00",
+    "source": "The Bill Simmons Podcast",
+    "source_key": "podcast:The Bill Simmons Podcast",
+    "status": "failed",
+    "title": "Part 1: El Cheapo Vs. Portland, Wemby Vs. Everybody, the Lefty QB Crisis, and Buy or Sell 2027 LIVE from Portland With Klosterman, CR, Van, and Verrier"
   },
   "pod:7a6dde17382fc02e": {
     "attempts": 3,
@@ -560,6 +594,23 @@
     "status": "failed",
     "title": "Wemby vs. Kareem, Miami’s Heat, Celts Panic, a Food Mailbag, and NFL Holiday Picks With Doc Rivers and Joe House"
   },
+  "pod:bb5d3854de56afdd": {
+    "attempts": 1,
+    "audio": "https://rss.art19.com/episodes/23b6e76c-33bc-45d6-b351-602d303429a2.mp3?rss_browser=BAhJIhRNb3JuaW5nQnJpZWZpbmcGOgZFVA%3D%3D--9602291aeb4b1fa4f6f87d3638f774fd5d04c709",
+    "duration": "02:04:17",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:bb5d3854de56afdd",
+    "kind": "podcast",
+    "link": "",
+    "notes": "Jason Fried ( @jasonfried ) is the co-founder and CEO of 37signals , the Chicago-based software company behind Basecamp , HEY , and Fizzy . He co-founded the company in 1999 and, with David Heinemeier Hansson, has built it into one of the most influential (and deliberately small) software businesses in the world. He is the co-author of the bestselling books Rework , Remote , and It Doesn’t Have to Be Crazy at Work , and writes about business, design, and product development at world.hey.com/jason . Please enjoy!\n This episode is brought to you by: \n Helix Sleep premium mattresses: HelixSleep.com/Tim Fin powerful AI Agent for all your customer service: Fin.Ai/Tim Gusto simple and easy payroll, HR, and benefits platform used by 500,000+ businesses: Gusto.com/Tim AG1 all-in-one nutritional supplement: DrinkAG1.com/Tim Timestamps :\n [00:00:00] Start. [00:00:25] Basecamp at 27 years, and life at 50+. [00:01:42] Why we're in a post-prediction era. [00:04:22] Parents, kids, knees: why Jason's 50s are his most dynamic decade. [00:07:12] Why Jason never plans more than six weeks out. [00:10:29] A new chassis every five years. [00:13:36] Gliding, not grinding: the feeling of being onto something. [00:19:49] CrossFit, rowing with Beth, and the Norwegian 4x4. [00:21:11] Why the Concept2 is Jason's favorite product on Earth. [00:26:28] You can't sprint in public. [00:34:51] A Palm Springs memory and falling for California. [00:40:25] Tech monoculture up north, creativity down south. [00:4",
+    "order": 18,
+    "priority": false,
+    "published": "2026-12-03T19:00:00+00:00",
+    "source": "The Tim Ferriss Show",
+    "source_key": "podcast:The Tim Ferriss Show",
+    "status": "failed",
+    "title": "#892: Jason Fried — The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap"
+  },
   "pod:c4a4e2db0e039cdf": {
     "attempts": 3,
     "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/57f9520c-8a4b-483a-a7a7-b508015cdf5a/audio.mp3?utm_source=Podcast&in_playlist=5873a3cb-298f-40bc-b71f-ae2b0013000d",
@@ -612,7 +663,7 @@
     "title": "#890: Timeless Principles for Fast-Changing Times — Asymmetric Bets, Effectiveness Over Efficiency, Identity Diversification, and The Books I Keep Rereading"
   },
   "pod:e04415be3144879e": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://traffic.megaphone.fm/CLS4793797903.mp3",
     "duration": "6377",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -884,14 +935,14 @@
     "title": "2026.46: The End of Jensen"
   },
   "web:d3eac9888ef9abc9": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": null,
     "duration": "",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
     "id": "web:d3eac9888ef9abc9",
     "kind": "website",
     "link": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
-    "notes": "Good morning,\n\n This week’s Stratechery Interview is with AWS CEO Matt Garman . On Tuesday, Garman gave the keynote at AWS re:Invent 2026 , AWS’s annual conference in Las Vegas; I wrote about Garman’s keynote yesterday . However, last week, before Thanksgiving, I both had a briefing about most of AWS’s major announcements and recorded this interview. The one thing I did not know about was the unexpected announcement of Ergo, AWS’s new open weights model, so the only relevant questions were immediately out of date.\n\n I did interview Garman previously, in April of this year , alongside OpenAI CEO Sam Altman on the occasion of OpenAI launching on AWS; that, however, meant that I didn’t have the opportunity to talk to Garman about his background and broader AWS topics beyond AI. That’s exactly what I was excited to get into in this interview.\n\n To that end, we talk about Garman’s background, including being the first product manager for AWS, how AWS has grown beyond anything he imagines, and how the service has built trust with its customers. We talk about Nitro and AWS’s chip program, including Graviton and Trainium, and why Garman is confident about AWS’s position in the supply chain and external customers. Then, we talk about two big re:Invent announcements, including DuckDB and Project Greenlight, and why Garman actually thinks they finally have a compelling productivity offering, thanks to AI.\n\n As a reminder, all Stratechery content, including interviews, is available as a ",
+    "notes": "Listen to this post: \n\n Good morning,\n\n This week’s Stratechery Interview is with AWS CEO Matt Garman . On Tuesday, Garman gave the keynote at AWS re:Invent 2026 , AWS’s annual conference in Las Vegas; I wrote about Garman’s keynote yesterday . However, last week, before Thanksgiving, I both had a briefing about most of AWS’s major announcements and recorded this interview. The one thing I did not know about was the unexpected announcement of Ergo, AWS’s new open weights model, so the only relevant questions were immediately out of date.\n\n I did interview Garman previously, in April of this year , alongside OpenAI CEO Sam Altman on the occasion of OpenAI launching on AWS; that, however, meant that I didn’t have the opportunity to talk to Garman about his background and broader AWS topics beyond AI. That’s exactly what I was excited to get into in this interview.\n\n To that end, we talk about Garman’s background, including being the first product manager for AWS, how AWS has grown beyond anything he imagines, and how the service has built trust with its customers. We talk about Nitro and AWS’s chip program, including Graviton and Trainium, and why Garman is confident about AWS’s position in the supply chain and external customers. Then, we talk about two big re:Invent announcements, including DuckDB and Project Greenlight, and why Garman actually thinks they finally have a compelling productivity offering, thanks to AI.\n\n As a reminder, all Stratechery content, including interv",
     "order": 0,
     "priority": false,
     "published": "2026-12-03T11:00:00+00:00",
