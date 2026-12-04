@@ -289,7 +289,7 @@
     "title": "Alternative Real Assets at $110 Billion Harrison Street – Christopher Merrill (EP.529)"
   },
   "pod:58f7a1d007b2ed7d": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/41dcf332-a202-46f9-b2af-b515011f3034/audio.mp3?utm_source=Podcast&in_playlist=5873a3cb-298f-40bc-b71f-ae2b0013000d",
     "duration": "1177",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -408,7 +408,7 @@
     "title": "Investing in Financial Security: Masters in Business with Salim Ramji"
   },
   "pod:79b5f3f13565650b": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT5368006885.mp3",
     "duration": "6470",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -577,6 +577,23 @@
     "status": "failed",
     "title": "CalPERS $250 Billion Private Equity Turnaround – Anton Orlich (EP.530)"
   },
+  "pod:b32582e646a8acd3": {
+    "attempts": 1,
+    "audio": "https://traffic.megaphone.fm/GLT1443771961.mp3",
+    "duration": "3894",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:b32582e646a8acd3",
+    "kind": "podcast",
+    "link": "",
+    "notes": "Michael Lewis joins Derek to discuss his new book, Blockers , and how his journalism has evolved from chronicling renegade misfits to examining the government insiders tasked with keeping civilization running.\n\n In The Big Short , outsiders exposed the flaws in conventional thinking and came out on top. In Moneyball , math nerds challenged baseball’s old guard and won. In Blockers , a similar group takes on the federal government, but Lewis finds himself less sympathetic to their cause. Today, they discuss the meaning of efficiency, the most interesting story in AI, and whether reading and books are really in decline.\n\n Subscribe to our YouTube channel here:\n https://www.youtube.com/@PlainEnglishwithDerekThompson \n\n If you have questions, observations, or ideas for future episodes, email us at PlainEnglish@Spotify.com.\n\n Host: Derek Thompson\n\n Guest: Paul Kedrosky \n\n Producer: Devon Baroldi\n\n Additional Production Support: Ben Glicksman\n\n Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+    "order": 12,
+    "priority": false,
+    "published": "2026-12-04T11:00:00+00:00",
+    "source": "Plain English with Derek Thompson",
+    "source_key": "podcast:Plain English with Derek Thompson",
+    "status": "failed",
+    "title": "Michael Lewis on the Dark Side of Moneyball, the Future of Media, and Elon Musk"
+  },
   "pod:b4ccc2df9dbbe090": {
     "attempts": 3,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT8966580035.mp3",
@@ -595,7 +612,7 @@
     "title": "Wemby vs. Kareem, Miami’s Heat, Celts Panic, a Food Mailbag, and NFL Holiday Picks With Doc Rivers and Joe House"
   },
   "pod:bb5d3854de56afdd": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://rss.art19.com/episodes/23b6e76c-33bc-45d6-b351-602d303429a2.mp3?rss_browser=BAhJIhRNb3JuaW5nQnJpZWZpbmcGOgZFVA%3D%3D--9602291aeb4b1fa4f6f87d3638f774fd5d04c709",
     "duration": "02:04:17",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -610,6 +627,23 @@
     "source_key": "podcast:The Tim Ferriss Show",
     "status": "failed",
     "title": "#892: Jason Fried — The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap"
+  },
+  "pod:c0e105207ca2948f": {
+    "attempts": 1,
+    "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT4960957557.mp3",
+    "duration": "7388",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:c0e105207ca2948f",
+    "kind": "podcast",
+    "link": "",
+    "notes": "The Ringer’s Bill Simmons is joined by Tom Pelissero to react to the Chiefs-Rams ‘TNF’ game before discussing six NFL topics heading into Week 13. Then, Joe House comes on to help Bill answer some mailbag questions and make their Ringer 107 picks for the week.\n\n (0:00) Intro\n\n (1:09) Chiefs-Rams reactions\n\n (18:22) Pick Six with Tom Pelissero\n\n (47:50) Mailbag with House\n\n (01:30:46) Ringer 107 Picks\n\n Host: Bill Simmons\n\n Guests: Tom Pelissero and Joe House\n\n Producers: Chia Hao Tat and Eduardo Ocampo\n\n This episode is brought to you by State Farm. Create a Personalized Price Plan® today. https://www.statefarm.com/lp/football/ \n\n The Ringer is committed to responsible gaming. Please visit https://fanduel.com/playwithaplan to learn more about the resources and helplines. \n\n Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+    "order": 15,
+    "priority": false,
+    "published": "2026-12-04T06:38:00+00:00",
+    "source": "The Bill Simmons Podcast",
+    "source_key": "podcast:The Bill Simmons Podcast",
+    "status": "failed",
+    "title": "Part 2: A Rams Funeral, Why Rodgers Lost, the Dumbass Kings, the Mailbag, Plus Week 13 Picks With Tom Pelissero and Joe House"
   },
   "pod:c4a4e2db0e039cdf": {
     "attempts": 3,
@@ -663,7 +697,7 @@
     "title": "#890: Timeless Principles for Fast-Changing Times — Asymmetric Bets, Effectiveness Over Efficiency, Identity Diversification, and The Books I Keep Rereading"
   },
   "pod:e04415be3144879e": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://traffic.megaphone.fm/CLS4793797903.mp3",
     "duration": "6377",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -900,6 +934,23 @@
     "status": "failed",
     "title": "2026.47: Down in DC"
   },
+  "web:9274f87583d9b305": {
+    "attempts": 1,
+    "audio": null,
+    "duration": "",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "web:9274f87583d9b305",
+    "kind": "website",
+    "link": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
+    "notes": "Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
+    "order": 0,
+    "priority": false,
+    "published": "2026-12-04T11:34:51+00:00",
+    "source": "Stratechery",
+    "source_key": "website:Stratechery",
+    "status": "failed",
+    "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns"
+  },
   "web:c99e5888b8543a73": {
     "attempts": 3,
     "audio": null,
@@ -935,7 +986,7 @@
     "title": "2026.46: The End of Jensen"
   },
   "web:d3eac9888ef9abc9": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": null,
     "duration": "",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
