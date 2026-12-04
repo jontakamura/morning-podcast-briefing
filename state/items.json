@@ -289,7 +289,7 @@
     "title": "Alternative Real Assets at $110 Billion Harrison Street – Christopher Merrill (EP.529)"
   },
   "pod:58f7a1d007b2ed7d": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/41dcf332-a202-46f9-b2af-b515011f3034/audio.mp3?utm_source=Podcast&in_playlist=5873a3cb-298f-40bc-b71f-ae2b0013000d",
     "duration": "1177",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -408,7 +408,7 @@
     "title": "Investing in Financial Security: Masters in Business with Salim Ramji"
   },
   "pod:79b5f3f13565650b": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT5368006885.mp3",
     "duration": "6470",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -578,14 +578,14 @@
     "title": "CalPERS $250 Billion Private Equity Turnaround – Anton Orlich (EP.530)"
   },
   "pod:b32582e646a8acd3": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://traffic.megaphone.fm/GLT1443771961.mp3",
     "duration": "3894",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
     "id": "pod:b32582e646a8acd3",
     "kind": "podcast",
     "link": "",
-    "notes": "Michael Lewis joins Derek to discuss his new book, Blockers , and how his journalism has evolved from chronicling renegade misfits to examining the government insiders tasked with keeping civilization running.\n\n In The Big Short , outsiders exposed the flaws in conventional thinking and came out on top. In Moneyball , math nerds challenged baseball’s old guard and won. In Blockers , a similar group takes on the federal government, but Lewis finds himself less sympathetic to their cause. Today, they discuss the meaning of efficiency, the most interesting story in AI, and whether reading and books are really in decline.\n\n Subscribe to our YouTube channel here:\n https://www.youtube.com/@PlainEnglishwithDerekThompson \n\n If you have questions, observations, or ideas for future episodes, email us at PlainEnglish@Spotify.com.\n\n Host: Derek Thompson\n\n Guest: Paul Kedrosky \n\n Producer: Devon Baroldi\n\n Additional Production Support: Ben Glicksman\n\n Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+    "notes": "Michael Lewis joins Derek to discuss his new book, Blockers , and how his journalism has evolved from chronicling renegade misfits to examining the government insiders tasked with keeping civilization running.\n\n In The Big Short , outsiders exposed the flaws in conventional thinking and came out on top. In Moneyball , math nerds challenged baseball’s old guard and won. In Blockers , a similar group takes on the federal government, but Lewis finds himself less sympathetic to their cause. Today, they discuss the meaning of efficiency, the most interesting story in AI, and whether reading and books are really in decline.\n\n Subscribe to our YouTube channel here:\n https://www.youtube.com/@PlainEnglishwithDerekThompson \n\n If you have questions, observations, or ideas for future episodes, email us at PlainEnglish@Spotify.com.\n\n Host: Derek Thompson\n\n Guest: Michael Lewis\n\n Producer: Devon Baroldi\n\n Additional Production Support: Ben Glicksman\n\n Learn more about your ad choices. Visit podcastchoices.com/adchoices",
     "order": 12,
     "priority": false,
     "published": "2026-12-04T11:00:00+00:00",
@@ -612,7 +612,7 @@
     "title": "Wemby vs. Kareem, Miami’s Heat, Celts Panic, a Food Mailbag, and NFL Holiday Picks With Doc Rivers and Joe House"
   },
   "pod:bb5d3854de56afdd": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://rss.art19.com/episodes/23b6e76c-33bc-45d6-b351-602d303429a2.mp3?rss_browser=BAhJIhRNb3JuaW5nQnJpZWZpbmcGOgZFVA%3D%3D--9602291aeb4b1fa4f6f87d3638f774fd5d04c709",
     "duration": "02:04:17",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -629,7 +629,7 @@
     "title": "#892: Jason Fried — The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap"
   },
   "pod:c0e105207ca2948f": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT4960957557.mp3",
     "duration": "7388",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -729,6 +729,23 @@
     "source_key": "podcast:David Senra",
     "status": "failed",
     "title": "The $10B AI Assistant Challenging Meta, OpenAI, and xAI | Noah Shinn, Instinct"
+  },
+  "pod:ebfebd57cb0222b2": {
+    "attempts": 1,
+    "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/0dd3496f-16b2-424a-a301-b51601381066/audio.mp3?utm_source=Podcast&in_playlist=5873a3cb-298f-40bc-b71f-ae2b0013000d",
+    "duration": "3609",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:ebfebd57cb0222b2",
+    "kind": "podcast",
+    "link": "https://omny.fm/shows/masters-in-business/meme-stocks-commission-free-earnings-masters-in-business-with-vlad-tenev",
+    "notes": "Barry speaks with Vlad Tenev, chairman and CEO of Robinhood. They discuss the initial launch of Robinhood, and the company's role in the GameStop short squeeze era, and what they learned. They also discuss Robinhood's push into 24/7 stock trading, Vlad's creation of a non-traditional earnings call, and the company's push into banking and financial services.\n See omnystudio.com/listener for privacy information.",
+    "order": 9,
+    "priority": false,
+    "published": "2026-12-04T22:00:00+00:00",
+    "source": "Masters in Business",
+    "source_key": "podcast:Masters in Business",
+    "status": "failed",
+    "title": "Meme Stocks & Commission Free Earnings: Masters in Business with Vlad Tenev"
   },
   "pod:eef9aa3e7ebc9b24": {
     "attempts": 3,
@@ -935,7 +952,7 @@
     "title": "2026.47: Down in DC"
   },
   "web:9274f87583d9b305": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": null,
     "duration": "",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -950,6 +967,23 @@
     "source_key": "website:Stratechery",
     "status": "failed",
     "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns"
+  },
+  "web:b48d646a25b7ddf8": {
+    "attempts": 1,
+    "audio": null,
+    "duration": "",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "web:b48d646a25b7ddf8",
+    "kind": "website",
+    "link": "https://stratechery.com/2026/agent-questions/",
+    "notes": "(Photo by Noah Berger/Getty Images for Amazon Web Services) \n\n Welcome back to This Week in Stratechery!\n\n As a reminder, each week, every Friday, we’re sending out this overview of content in the Stratechery bundle; highlighted links are free for everyone . Additionally, you have complete control over what we send to you. If you don’t want to receive This Week in Stratechery emails (there is no podcast), please uncheck the box in your delivery settings .\n\n On that note, here were a few of our favorites this week.\n\n Commerce and Definitions. One of my favorite Stratechery posts ever was 2022’s Data and Definitions , where Ben explored the broad implications of Apple’s ATT changes by parsing the precise language in the company’s advertising policy. In contrast to that exercise in 2022, this week’s Stratechery Article embraces a different challenge: how should we understand consumer behavior in an “agentic commerce” category where all the language is imperfect? Ben’s argues that current definitions are too narrow, and reliance on contemporary metrics is myopic. We discussed all of it for the first hour of this week’s Sharp Tech —including a variety of institutions, analysts, and listeners who are skeptical that “agentic commerce” is, or will be, a big deal. — Andrew Sharp \n\n Amazon’s Full Stack Approach . This week’s Stratechery Interview with AWS CEO Matt Garman was recorded one week early, which meant it hit on every component of Amazon’s approach to agentic infrastructure ex",
+    "order": 0,
+    "priority": false,
+    "published": "2026-12-04T18:00:00+00:00",
+    "source": "Stratechery",
+    "source_key": "website:Stratechery",
+    "status": "failed",
+    "title": "2026.49: Agent Questions"
   },
   "web:c99e5888b8543a73": {
     "attempts": 3,
