@@ -560,6 +560,23 @@
     "status": "failed",
     "title": "Is Modern Equipment Making Golf Too Easy?"
   },
+  "pod:949c0f426fd15a15": {
+    "attempts": 1,
+    "audio": "https://traffic.megaphone.fm/SCIM5175599578.mp3",
+    "duration": "3564",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:949c0f426fd15a15",
+    "kind": "podcast",
+    "link": "https://www.davidsenra.com/episode/scott-wu-2",
+    "notes": "Scott Wu is the co-founder and CEO of Cognition , the company behind Devin, the AI software engineer. We recorded on the day Cognition announced it had raised about $3 billion at a $78 billion post-money valuation. Cognition made its first dollar of revenue in September 2024, crossed a $1 billion run rate in September 2026, and is now past $1.4 billion. Scott explains why Devin took off once customers started treating it as a teammate rather than a tool, and why most of the world's software is built inside the Fortune 500 rather than in Silicon Valley. He argues that capital becomes the most important resource in a world after AGI, and that every AI company will either die, sell, or reach hyperscale. More than 140 of Cognition's employees founded a company before joining. He shares why recruiting is the thing he spends the most time on, why the company keeps a list of every candidate who has said no with the goal of getting it to zero, and how he got Chris Degnan off the golf course to run sales. He also talks about anti-selling to the world's largest companies, the CEOs he calls for advice, and meeting Alexandr Wang at a national math competition in sixth grade.\n\n Show notes: https://www.davidsenra.com/episode/scott-wu-2 \n\n Join newsletter: https://www.davidsenra.com/newsletter \n\n Made possible by \n\n Ramp: https://router.com \n\n AppLovin: https://applovin.com/senra \n\n Deel: https://deel.com/senra \n\n ChatGPT Dots: https://chatgpt.com/get-dots \n\n Chapters \n\n (00:00:00) Raising ",
+    "order": 1,
+    "priority": true,
+    "published": "2026-12-06T09:00:00+00:00",
+    "source": "David Senra",
+    "source_key": "podcast:David Senra",
+    "status": "failed",
+    "title": "Why Capital is Critical in the Age of AI | Scott Wu, Cognition"
+  },
   "pod:9fe964b64a9d5983": {
     "attempts": 3,
     "audio": "https://traffic.libsyn.com/secure/tedseides/CA_-_EP.530_Anton_Orlich_-_AUDIO_V1.mp3?dest-id=482814",
