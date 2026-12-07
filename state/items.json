@@ -561,7 +561,7 @@
     "title": "Is Modern Equipment Making Golf Too Easy?"
   },
   "pod:949c0f426fd15a15": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://traffic.megaphone.fm/SCIM5175599578.mp3",
     "duration": "3564",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
