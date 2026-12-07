@@ -543,6 +543,23 @@
     "status": "failed",
     "title": "A Deep Dive Into Palmer Luckey’s Bank | Jacob Hirshman, Erebor"
   },
+  "pod:8b65f6bc18aab5be": {
+    "attempts": 1,
+    "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT4963715619.mp3",
+    "duration": "7512",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:8b65f6bc18aab5be",
+    "kind": "podcast",
+    "link": "",
+    "notes": "The Ringer’s Bill Simmons and Cousin Sal react to the Texans-Steelers ‘SNF’ game before recapping the rest of the Week 13 matchups. Then, they Guess the Lines for Week 14 before ending with Parent Corner.\n\n (0:00) Intro\n\n (1:09) Texans-Steelers, Bills-Patriots\n\n (34:44) Jaguars-Bears, 49ers-Giants\n\n (45:07) Bengals-Browns, Vikings-Panthers\n\n (52:38) Lions-Falcons, Packers-Saints\n\n (01:00:03) Chargers-Buccaneers, Commanders-Titans\n\n (01:05:19) Dolphins-Broncos, Eagles-Cardinals\n\n (01:10:42) Guess the Lines, Week 14\n\n (01:32:54) Parent Corner\n\n (01:41:53) True crime documentaries and ‘I Play Rocky’\n\n Host: Bill Simmons\n\n Guest: Cousin Sal\n\n Producers: Chia Hao Tat, Eduardo Ocampo, and Chris Wohlers\n\n This episode is brought to you by State Farm. Create a Personalized Price Plan® today. https://www.statefarm.com/lp/football/ \n\n #ULTRACourtside could get you closer to the game! https://michelobultra.com/courtside MICHELOB ULTRA® COURTSIDE ’26 to ’27. No Purchase Necessary. Open to US residents 21+ Begins on 10/1/26 and ends on 6/30/27. Multiple entry periods. See Official Rules at https://michelobultra.com/courtside for free entry, entry deadlines, prizes, and details. \n\n The Ringer is committed to responsible gaming. Please visit https://fanduel.com/playwithaplan to learn more about the resources and helplines. \n\n Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+    "order": 15,
+    "priority": false,
+    "published": "2026-12-07T07:55:00+00:00",
+    "source": "The Bill Simmons Podcast",
+    "source_key": "podcast:The Bill Simmons Podcast",
+    "status": "failed",
+    "title": "A New Pats Savior, the Feel-Good Browns, ‘I Play Rocky,’ and Guess the Lines With Cousin Sal"
+  },
   "pod:93ee390c0283f4b6": {
     "attempts": 3,
     "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/441/claritaspod.com/measure/prfx.byspotify.com/e/traffic.megaphone.fm/PRACTG9087289023.mp3",
@@ -561,7 +578,7 @@
     "title": "Is Modern Equipment Making Golf Too Easy?"
   },
   "pod:949c0f426fd15a15": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://traffic.megaphone.fm/SCIM5175599578.mp3",
     "duration": "3564",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -695,6 +712,23 @@
     "source_key": "podcast:The Bill Simmons Podcast",
     "status": "failed",
     "title": "NBA Contender Questions, James Bond and Early Oscars Talk With Matt Belloni, and Amazon CEO Andy Jassy Stops By"
+  },
+  "pod:cd0f3c71d40ea762": {
+    "attempts": 1,
+    "audio": "https://pscrb.fm/rss/p/media.transistor.fm/4ee1874c/0e5413b4.mp3",
+    "duration": "14484",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:cd0f3c71d40ea762",
+    "kind": "podcast",
+    "link": "https://www.acquired.fm/episodes/lego",
+    "notes": "The LEGO Group has become the world’s biggest toy company with a single product… Sort of. LEGO’s genius is that it isn’t a product, but rather an entire system upon which products are built. And it has become so much more. It’s a canvas for artists. It’s the premier experiential platform for top-tier global IP like Star Wars, Formula 1 and Nike. And LEGO itself has become one of the world’s most iconic brands in any category, not just toys. Which makes it all the more surprising that a mere two decades ago the company nearly went bankrupt, only to be saved by returning to the bricks that built it. Tune in for one truly AWESOME Acquired story.\n Sponsors: \n Many thanks to our fantastic Fall '26 Season partners:\n Sierra WorkOS Sentry Anthropic Links: \n Sign up for email updates , get our takeaways and research photos from each episode, and vote on future topics! The Acquired LEGO Artifacts: Every visual we discuss on air The Acquired LEGO Companion PDF: Charts, timelines, and illustrations The Acquired LEGO Partners Website: Every outside brand LEGO has made sets of, from 1955 to 2026 The LEGO Story by Jens Andersen Brick by Brick by David Robertson and Bill Breen Miraklet i LEGO by Niels Lunde Worldly Partners' LEGO Study by Arvind Navaratnam Ben + Claude’s Analysis on LEGO Price per Piece All episode sources Carve Outs: \n The Wall Street Journal Weekend Edition (Physical Print Subscription) Project Hail Mary Eleven Reader Lorne You Can See Everything More Acquired: \n Get email",
+    "order": 3,
+    "priority": false,
+    "published": "2026-12-07T03:09:48+00:00",
+    "source": "Acquired",
+    "source_key": "podcast:Acquired",
+    "status": "failed",
+    "title": "LEGO"
   },
   "pod:d1364e03c1f21739": {
     "attempts": 3,
@@ -831,6 +865,23 @@
     "source_key": "podcast:The Sweet Spot - Golf Podcast",
     "status": "failed",
     "title": "What Every Golfer Gets Wrong About Pain and Injuries w/ Par 4 Success"
+  },
+  "pod:fe922e897945a50a": {
+    "attempts": 1,
+    "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/441/claritaspod.com/measure/prfx.byspotify.com/e/traffic.megaphone.fm/PRACTG5767691094.mp3",
+    "duration": "4154",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:fe922e897945a50a",
+    "kind": "podcast",
+    "link": "",
+    "notes": "Sign up for Adam's 8-Week Course here: https://www.adamyounggolf.com/8-week-course/ \n\n In this episode, we take a closer look at one of golf's most misunderstood fundamentals: alignment, and why what looks correct on video might actually be misleading. Adam explains how camera angles, perspective, and even your phone's technology can distort the appearance of your swing plane, ball position, grip, and other mechanics, potentially leading you to fix problems that don't actually exist. We also discuss why perfect alignment isn't necessarily the goal and how golfers can develop a consistent setup that works for their own game. Then Jon shares the story of an exciting tournament showdown with elite amateur Matt Lowe.\n\n Thank you to our show sponsors The Indoor Golf Shop, Momentous, Ethos, and Ultra Pouches \n\n The Indoor Golf Shop⁠⁠⁠⁠⁠⁠⁠⁠⁠ has everything you need to build or upgrade your home golf setup, including top launch monitor brands, hitting mats, nets, impact screens, and custom enclosures. They are running some of their biggest Black Friday sales starting right now. When you bundle a complete simulator package, you can save up to 20% on your launch monitor, mat, screen, enclosure, and more. Visit ⁠⁠⁠⁠⁠⁠⁠⁠⁠shopindoorgolf.com⁠⁠⁠⁠⁠⁠⁠⁠⁠ to see their latest deals or speak directly with their team about the best setup for your budget.\n\n Momentous Creatine is the gold standard for creatine monohydrate, featuring 99.99% purity, reverse-osmosis purification, and pharmaceutical-gra",
+    "order": 17,
+    "priority": false,
+    "published": "2026-12-07T05:00:00+00:00",
+    "source": "The Sweet Spot - Golf Podcast",
+    "source_key": "podcast:The Sweet Spot - Golf Podcast",
+    "status": "failed",
+    "title": "The Perils of Parallax (Why Video Can Be Misleading)"
   },
   "web:0f3470a478f22996": {
     "attempts": 3,
