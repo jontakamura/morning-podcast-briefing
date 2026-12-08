@@ -169,6 +169,23 @@
     "status": "failed",
     "title": "Scott Wu on Cybersecurity, Compute, and the Future of Engineering - [Invest Like the Best, EP.502]"
   },
+  "pod:23ed3c74a4388fac": {
+    "attempts": 1,
+    "audio": "https://traffic.megaphone.fm/GLT9873306759.mp3",
+    "duration": "4012",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:23ed3c74a4388fac",
+    "kind": "podcast",
+    "link": "",
+    "notes": "Why are Americans so sick despite spending far more on health care than other wealthy countries? Quite simply, we eat more, move less, and are more likely to be injured or die in car accidents or from gun violence. But a new frontier of medicine may offer ways not only to address, but also to prevent some of the underlying health problems associated with modern American life.\n\n Today, Derek talks with Dan Skovronsky, Eli Lilly’s chief scientific officer, about the next generation of medicine. From GLP-1 drugs and their effects on metabolism and beyond to the potential of the neuropeptide orexin to transform how we treat sleep disorders, depression, ADHD, and addiction, Dan discusses some of the most exciting medical advances on the horizon. Could one shot prevent heart disease? What about reprogramming the immune system to fight cancer? These medical miracles may be closer than we think.\n\n Subscribe to our YouTube channel here:\n https://www.youtube.com/@PlainEnglishwithDerekThompson \n\n If you have questions, observations, or ideas for future episodes, email us at PlainEnglish@Spotify.com.\n\n Host: Derek Thompson\n\n Guest: Dr. Daniel Skovronsky\n\n Producer: Devon Baroldi\n\n Social Production: Christian Selden\n\n Additional Production Support: Ben Glicksman\n\n This episode is brought to you by Jira by Atlassian.\n\n Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+    "order": 12,
+    "priority": false,
+    "published": "2026-12-08T11:00:00+00:00",
+    "source": "Plain English with Derek Thompson",
+    "source_key": "podcast:Plain English with Derek Thompson",
+    "status": "failed",
+    "title": "Sleep Is About to Have Its GLP-1 Moment"
+  },
   "pod:2b24ed2e39d077e1": {
     "attempts": 3,
     "audio": "https://traffic.megaphone.fm/GLT4017114951.mp3",
@@ -272,7 +289,7 @@
     "title": "Brad Gerstner & Geoffrey Canada - Raising the Floor for Every American Child - [Invest Like the Best, EP.501]"
   },
   "pod:55161397e3b6a51c": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://traffic.libsyn.com/secure/tedseides/CA_-_EP.534_Darpan_Kapadia_-_AUDIO_V1.mp3?dest-id=482814",
     "duration": "57:44",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -610,6 +627,23 @@
     "source_key": "podcast:David Senra",
     "status": "failed",
     "title": "Why Capital is Critical in the Age of AI | Scott Wu, Cognition"
+  },
+  "pod:9ace2cb147621ac2": {
+    "attempts": 1,
+    "audio": "https://pdst.fm/e/traffic.megaphone.fm/FSMI6992586694.mp3",
+    "duration": "4585",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:9ace2cb147621ac2",
+    "kind": "podcast",
+    "link": "https://fs.blog/knowledge-project-podcast/ron-johnson/",
+    "notes": "Ron Johnson created the Apple Store with Steve Jobs.\n\n The first time they met, Steve showed Ron the entire Apple lineup. It only took a minute, there were only four products. Ron had come from Target, where a store carried more than 100,000 items. “Is this it?” he asked. \n\n Yet every Tuesday, Ron and Steve met in a warehouse near Cupertino to design a 6,000-square-foot store. I wanted to know why.\n\n We also get into:\n\n Why Steve hated the idea of putting Apple Stores in malls, what changed his mind, and how Apple picked its locations from a list of 300.\n\n What a five-star hotel bartender does that Ron wanted customers to experience.\n\n Why Steve called Ron back after his Stanford commencement speech and asked for a grade, and why Ron was willing to give him a B+.\n\n What Ron got right at JCPenney and what he misread.\n\n What Ron learned about managing A players at Apple. He didn’t realize how much he’d taken that for granted until he left for JCPenney.\n\n Enjoy! \n\n -----\n\n Chapters:\n\n (00:00) Intro\n\n (01:50) The Customers Apple Was Overlooking\n\n (04:27) Why Steve Jobs Changed His Mind Often\n\n (07:28) Jobs’s Four-Word Rule for Product Design\n\n (08:37) Why Apple Built a Huge Store for Four Products\n\n (12:23) How Five-Star Hotels Inspired the Apple Store\n\n (16:44) The Strategy Behind Store Locations\n\n (20:30) How the iPod Changed Apple Stores\n\n (23:12) What’s Really Broken When a Product Fails\n\n (24:13) How Apple Rebuilt Trust After Antennagate\n\n (28:15) Why Steve Lost Confidence i",
+    "order": 16,
+    "priority": false,
+    "published": "2026-12-08T11:00:00+00:00",
+    "source": "The Knowledge Project",
+    "source_key": "podcast:The Knowledge Project",
+    "status": "failed",
+    "title": "Building the Apple Store with Steve Jobs | Ron Johnson"
   },
   "pod:9fe964b64a9d5983": {
     "attempts": 3,
@@ -1156,7 +1190,7 @@
     "title": "Nvidia Earnings; Office Convergence; OS Wars, AI Edition"
   },
   "web:df937b72ac856071": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": null,
     "duration": "",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1171,5 +1205,22 @@
     "source_key": "website:Stratechery",
     "status": "failed",
     "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization"
+  },
+  "web:e629459b3bf964bd": {
+    "attempts": 1,
+    "audio": null,
+    "duration": "",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "web:e629459b3bf964bd",
+    "kind": "website",
+    "link": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
+    "notes": "The Nvidia-Mellanox story is about trade-offs, the reality of which Nvidia critics deny. Then, the New York Times makes a smart purchase.",
+    "order": 0,
+    "priority": false,
+    "published": "2026-12-08T11:00:00+00:00",
+    "source": "Stratechery",
+    "source_key": "website:Stratechery",
+    "status": "failed",
+    "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd"
   }
 }
