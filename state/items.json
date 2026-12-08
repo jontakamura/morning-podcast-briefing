@@ -50,6 +50,23 @@
     "status": "failed",
     "title": "#891: Zen Master Henry Shukman on Love and Grief, Jhana 101, Ambition, and Poetry as a Shortcut"
   },
+  "pod:14900ccb9a432d0e": {
+    "attempts": 1,
+    "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/DTSOS6255653005.mp3",
+    "duration": "6413",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:14900ccb9a432d0e",
+    "kind": "podcast",
+    "link": "",
+    "notes": "Topics: \n\n (00:00:00) - Intro \n\n (00:01:03) - Meet the space cannon guy \n\n (00:06:37) - Why build a space gun \n\n (00:13:54) - Mike's path: Army, poverty, NASA \n\n (00:25:18) - Starting out and the Starship objection \n\n (00:35:33) - How Longshot actually works \n\n (00:48:34) - The future of the space economy \n\n (01:01:32) - Why America can't build things \n\n (01:11:23) - Gerald Bull and the supergun history \n\n (01:17:14) - Why we launch with rockets \n\n (01:30:01) - Courage, risk, and genius founders \n\n (01:34:33) - Crispy Cream and going to jail \n\n (01:42:25) - Where to follow Longshot, hiring \n\n Links: \n\n Eric Jorgenson \n\n LinkedIn — https://www.linkedin.com/in/erjorgenson \n\n Twitter / X — https://x.com/EricJorgenson \n\n Website — https://www.ejorgenson.com/ \n\n Mike Grace on X - https://x.com/_mikegrace \n\n Mike Grace on LinkedIn - https://www.linkedin.com/in/mike-grace-03452614/ \n\n Longshot - https://longshotspace.com/ \n\n To support the costs of producing this podcast: \n\n >> Buy a copy of the Navalmanack: www.navalmanack.com/ \n\n >> Buy a copy of The Anthology of Balaji: https://balajianthology.com/ \n\n >> Buy a copy of The Book of Elon: https://www.elonmuskbook.org/ \n\n >> Sign up for my online course and community about building your Personal Leverage: https://www.ejorgenson.com/leverage \n\n >> Invest in early-stage companies alongside Eric and his partners at Rolling Fun: https://angel.co/v/back/rolling-fun \n\n >> Join the free weekly email list at ejorgenson.com/newsletter\n\n >> Te",
+    "order": 14,
+    "priority": false,
+    "published": "2026-12-08T20:05:00+00:00",
+    "source": "Smart Friends",
+    "source_key": "podcast:Smart Friends",
+    "status": "failed",
+    "title": "#107 Founding The Next SpaceX: Mike Grace of Longshot"
+  },
   "pod:1623de2786160db3": {
     "attempts": 3,
     "audio": "https://feeds.soundcloud.com/stream/2448810705-epsilontheory-the-intentional-investor-66.mp3",
@@ -170,7 +187,7 @@
     "title": "Scott Wu on Cybersecurity, Compute, and the Future of Engineering - [Invest Like the Best, EP.502]"
   },
   "pod:23ed3c74a4388fac": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://traffic.megaphone.fm/GLT9873306759.mp3",
     "duration": "4012",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -424,6 +441,23 @@
     "status": "failed",
     "title": "Managing $300 Billion for Ultra Wealthy Families: Masters in Business with Holly MacDonald"
   },
+  "pod:6aa7c26d0933304d": {
+    "attempts": 1,
+    "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT6117296065.mp3",
+    "duration": "7066",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:6aa7c26d0933304d",
+    "kind": "podcast",
+    "link": "",
+    "notes": "The Ringer’s Bill Simmons is joined by Zach Lowe to answer some quick mailbag questions before discussing Wemby’s impressive start to the season. Then, they dive into an NBA power poll ranking all the teams.\n\n (0:00) Remembering Bob Holmes (Intro)\n\n (7:42) The return of Steph Curry and mailbag questions\n\n (15:33) Wemby’s recent greatness\n\n (23:56) The Favorite (NBA Power Poll start)\n\n (31:52) Contenders (NBA Power Poll)\n\n (52:48) Lurking (NBA Power Poll)\n\n (01:04:18) The Champs (NBA Power Poll)\n\n (01:09:08) Lingering (NBA Power Poll)\n\n (01:21:33) One Move Away (NBA Power Poll)\n\n (01:27:35) Holy F****** Hell (NBA Power Poll)\n\n (01:31:49) The Crossroads (NBA Power Poll)\n\n (01:42:10) Trade Machine Warriors (NBA Power Poll)\n\n (01:43:46) 2 Ping-pongs, 1 Cup (NBA Power Poll)\n\n Host: Bill Simmons\n\n Guest: Zach Lowe\n\n Producers: Chia Hao Tat and Eduardo Ocampo\n\n This episode is brought to you by State Farm. Create a Personalized Price Plan® today. https://www.statefarm.com/lp/football/ \n\n Download Uber Eats and order now. http://ubereats.com \n\n The Ringer is committed to responsible gaming. Please visit https://fanduel.com/playwithaplan to learn more about the resources and helplines. \n\n Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+    "order": 15,
+    "priority": false,
+    "published": "2026-12-08T22:02:00+00:00",
+    "source": "The Bill Simmons Podcast",
+    "source_key": "podcast:The Bill Simmons Podcast",
+    "status": "failed",
+    "title": "An NBA Power Poll, Wemby’s Shadow and Kings vs. Pelicans for the Dysfunction Title With Zach Lowe"
+  },
   "pod:776253b4c81302ed": {
     "attempts": 2,
     "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/d1a72748-c528-4a61-baa7-b501011787d8/audio.mp3?utm_source=Podcast&in_playlist=5873a3cb-298f-40bc-b71f-ae2b0013000d",
@@ -629,7 +663,7 @@
     "title": "Why Capital is Critical in the Age of AI | Scott Wu, Cognition"
   },
   "pod:9ace2cb147621ac2": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/FSMI6992586694.mp3",
     "duration": "4585",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1207,7 +1241,7 @@
     "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization"
   },
   "web:e629459b3bf964bd": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": null,
     "duration": "",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
