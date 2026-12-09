@@ -51,7 +51,7 @@
     "title": "#891: Zen Master Henry Shukman on Love and Grief, Jhana 101, Ambition, and Poetry as a Shortcut"
   },
   "pod:14900ccb9a432d0e": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/DTSOS6255653005.mp3",
     "duration": "6413",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -442,7 +442,7 @@
     "title": "Managing $300 Billion for Ultra Wealthy Families: Masters in Business with Holly MacDonald"
   },
   "pod:6aa7c26d0933304d": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT6117296065.mp3",
     "duration": "7066",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -746,6 +746,23 @@
     "source_key": "podcast:The Tim Ferriss Show",
     "status": "failed",
     "title": "#892: Jason Fried — The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap"
+  },
+  "pod:bd26d8d1d5c9b238": {
+    "attempts": 1,
+    "audio": "https://traffic.megaphone.fm/SCIM3667424317.mp3",
+    "duration": "3755",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:bd26d8d1d5c9b238",
+    "kind": "podcast",
+    "link": "https://www.davidsenra.com/episode/alex-spiro",
+    "notes": "Alex Spiro is a trial lawyer known for handling public and complex cases. He’s a graduate of Harvard Law School, was a prominent Manhattan prosecutor, and has never lost a case at trial in private practice. Over the course of his career, he has represented many high-profile clients including Elon Musk and Jay-Z. He describes his job as killing the crocodile closest to the boat: keeping legal, business, media and political problems away from his clients so they can best reach their desired destination. He explains why he never coaches witnesses, why an opponent should never know what you're thinking, and why he tells a story to a jury with as few characters as possible. He shares what he's learned from Jay-Z, Tom Brady, and Elon Musk, why he often encourages people to change jobs and cities, and the one question he asks to tell whether a bad story is real or just noise. He's also working with Tom Brady on Aescape, a robotic massage company, and says that five years from now he won't be known as a practicing lawyer.\n\n Show notes: https://www.davidsenra.com/episode/alex-spiro \n\n Made possible by \n\n Ramp: https://router.com \n\n AppLovin: https://applovin.com/senra \n\n Deel: https://deel.com/senra \n\n Chapters \n\n (00:00:00) Keeping problems away from the boat\n\n (00:03:11) Why powerful people need brutal honesty\n\n (00:07:22) How to tell a story a jury will remember\n\n (00:15:35) Why Alex never coaches witnesses\n\n (00:18:48) Jay-Z: Miss a trade, don't miss a trend\n\n (00:24:56) Why Alex ",
+    "order": 1,
+    "priority": true,
+    "published": "2026-12-09T09:00:00+00:00",
+    "source": "David Senra",
+    "source_key": "podcast:David Senra",
+    "status": "failed",
+    "title": "The Problem Solver for Elon Musk, Jay-Z & Tom Brady | Alex Spiro"
   },
   "pod:c0e105207ca2948f": {
     "attempts": 3,
@@ -1120,6 +1137,23 @@
     "source_key": "website:Stratechery",
     "status": "failed",
     "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns"
+  },
+  "web:b43ce9ac64cb7a11": {
+    "attempts": 1,
+    "audio": null,
+    "duration": "",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "web:b43ce9ac64cb7a11",
+    "kind": "website",
+    "link": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
+    "notes": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.",
+    "order": 0,
+    "priority": false,
+    "published": "2026-12-09T11:00:00+00:00",
+    "source": "Stratechery",
+    "source_key": "website:Stratechery",
+    "status": "failed",
+    "title": "iOS and AI, The App Inversion, AI Abstraction"
   },
   "web:b48d646a25b7ddf8": {
     "attempts": 3,
