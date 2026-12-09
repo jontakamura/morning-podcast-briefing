@@ -51,7 +51,7 @@
     "title": "#891: Zen Master Henry Shukman on Love and Grief, Jhana 101, Ambition, and Poetry as a Shortcut"
   },
   "pod:14900ccb9a432d0e": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/DTSOS6255653005.mp3",
     "duration": "6413",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -187,7 +187,7 @@
     "title": "Scott Wu on Cybersecurity, Compute, and the Future of Engineering - [Invest Like the Best, EP.502]"
   },
   "pod:23ed3c74a4388fac": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://traffic.megaphone.fm/GLT9873306759.mp3",
     "duration": "4012",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -442,7 +442,7 @@
     "title": "Managing $300 Billion for Ultra Wealthy Families: Masters in Business with Holly MacDonald"
   },
   "pod:6aa7c26d0933304d": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT6117296065.mp3",
     "duration": "7066",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -663,7 +663,7 @@
     "title": "Why Capital is Critical in the Age of AI | Scott Wu, Cognition"
   },
   "pod:9ace2cb147621ac2": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/FSMI6992586694.mp3",
     "duration": "4585",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1241,7 +1241,7 @@
     "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization"
   },
   "web:e629459b3bf964bd": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": null,
     "duration": "",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
