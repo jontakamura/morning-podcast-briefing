@@ -16,6 +16,23 @@
     "status": "failed",
     "title": "How to Persuade Like David Ogilvy"
   },
+  "pod:030211007b19e50d": {
+    "attempts": 1,
+    "audio": "https://traffic.megaphone.fm/CLS9020335976.mp3",
+    "duration": "5654",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:030211007b19e50d",
+    "kind": "podcast",
+    "link": "https://colossus.com/episode/the-efficiency-frontier/",
+    "notes": "My guests today are Ben and Asher Spector, the brothers behind Flapping Airplanes. Back at MIT, Ben co-founded a student accelerator called Prod and bought his classmates dinner to talk them into starting companies. One of those was Cursor, and watching it grow into a generational company gave them both the confidence to take a big swing of their own.\n\n Now they run a 23-person lab betting against what they call the end of history, the idea that AI has become just a race for compute. We get into why they think models are thousands of times less data efficient than humans, how closing that gap could unlock a $10 trillion robotics market, and the megakernels they use to squeeze more out of every GPU.\n\n When I asked people which founders they were most excited about, these two came up more than anyone, and I can't wait to see what Flapping Airplanes becomes. I hope you enjoy this great conversation.\n\n For the full show notes, transcript, and links to mentioned content, check out the episode page ⁠⁠⁠⁠ here ⁠⁠⁠⁠ .\n\n ----- \n\n Become a Colossus member to get our quarterly print magazine and private audio experience, including exclusive profiles and early access to select episodes. Subscribe at ⁠⁠⁠⁠ ⁠colossus.com/subscribe⁠ ⁠⁠⁠⁠ .\n\n ----- \n\n ⁠⁠⁠⁠ ⁠Ramp’s⁠ ⁠⁠⁠⁠ mission is to help companies manage their spend in a way that reduces expenses and frees up time for teams to work on more valuable projects. Go to ⁠⁠⁠⁠ ⁠⁠ramp.com/invest⁠⁠ ⁠⁠⁠⁠ to sign up for free and get a $250 welcome bonus.",
+    "order": 2,
+    "priority": true,
+    "published": "2026-12-10T13:00:00+00:00",
+    "source": "Invest Like the Best with Patrick O'Shaughnessy",
+    "source_key": "podcast:Invest Like the Best with Patrick O'Shaughnessy",
+    "status": "failed",
+    "title": "Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]"
+  },
   "pod:068d4d3e68a8a932": {
     "attempts": 3,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/FSMI7914124591.mp3",
@@ -255,7 +272,7 @@
     "title": "Jensen Huang’s Shocking Return to Nvidia"
   },
   "pod:45cb1189be24c0f5": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://traffic.megaphone.fm/DSLLC7214983936.mp3",
     "duration": "2730",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -680,7 +697,7 @@
     "title": "Why Capital is Critical in the Age of AI | Scott Wu, Cognition"
   },
   "pod:9574f34b8502d27e": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/b1ce672d-24f9-43a5-9bf5-b51b014181bc/audio.mp3?utm_source=Podcast&in_playlist=5873a3cb-298f-40bc-b71f-ae2b0013000d",
     "duration": "1050",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1035,6 +1052,23 @@
     "source_key": "website:Stratechery",
     "status": "failed",
     "title": "An Interview With Eric Seufert About Agentic Commerce"
+  },
+  "web:49a3f0b0fd047d83": {
+    "attempts": 1,
+    "audio": null,
+    "duration": "",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "web:49a3f0b0fd047d83",
+    "kind": "website",
+    "link": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
+    "notes": "An interview with Mark Gurman about covering Apple, the company's risk aversion, and why its focus on apps may make it miss the agentic future. Plus, why John Ternus has such a big job in front of him.",
+    "order": 0,
+    "priority": false,
+    "published": "2026-12-10T11:00:00+00:00",
+    "source": "Stratechery",
+    "source_key": "website:Stratechery",
+    "status": "failed",
+    "title": "An Interview With Mark Gurman About Covering Apple’s Past and Future"
   },
   "web:4aabb34a62fcce4f": {
     "attempts": 3,
