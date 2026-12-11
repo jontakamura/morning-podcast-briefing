@@ -17,7 +17,7 @@
     "title": "How to Persuade Like David Ogilvy"
   },
   "pod:030211007b19e50d": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://traffic.megaphone.fm/CLS9020335976.mp3",
     "duration": "5654",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -338,6 +338,23 @@
     "source_key": "podcast:Invest Like the Best with Patrick O'Shaughnessy",
     "status": "failed",
     "title": "Brad Gerstner & Geoffrey Canada - Raising the Floor for Every American Child - [Invest Like the Best, EP.501]"
+  },
+  "pod:53f6b12349394b8b": {
+    "attempts": 1,
+    "audio": "https://rss.art19.com/episodes/7b38c822-8f3c-43d6-be72-088b5406d4a5.mp3?rss_browser=BAhJIhRNb3JuaW5nQnJpZWZpbmcGOgZFVA%3D%3D--9602291aeb4b1fa4f6f87d3638f774fd5d04c709",
+    "duration": "02:30:29",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:53f6b12349394b8b",
+    "kind": "podcast",
+    "link": "",
+    "notes": "Dr. Jonathan Downar is an Adjunct Professor in the Department of Psychiatry and Institute of Medical Science at the University of Toronto. A clinician and scientist in the field of TMS (transcranial magnetic stimulation) since 2010, he has directly supervised the treatment of more than 5,000 patients with TMS and has published more than 200 peer-reviewed articles and book chapters on TMS and brain imaging in journals including The Lancet , JAMA Psychiatry , Nature Medicine , Nature Neuroscience , and Brain Stimulation . He is also a co-founder of Ampa , which makes a portable, FDA-cleared TMS device.\n This episode is brought to you by: \n Our Place’s Titanium Always Pan® Pro using nonstick technology that’s coating-free and made without PFAS, otherwise known as “forever chemicals”: FromOurPlace.com/Tim Shopify global commerce platform, providing tools to start, grow, market, and manage a retail business: Shopify.com/Tim AG1 all-in-one nutritional supplement: DrinkAG1.com/Tim Wealthfront automated investing: Wealthfront.com/Tim \n\n For first-time clients, Wealthfront gives listeners a 0.50% deposit match for 3 months on up to $100,000 in deposits when opening The Wealthfront Portfolio. Terms apply; see site for details. Tim Ferriss receives cash compensation from Wealthfront Advisers LLC for advertising and holds a non-controlling equity interest in its corporate parent. Nothing here should be construed as investment or tax advice, or an offer or recommendation of any security. ",
+    "order": 18,
+    "priority": false,
+    "published": "2026-12-10T22:00:00+00:00",
+    "source": "The Tim Ferriss Show",
+    "source_key": "podcast:The Tim Ferriss Show",
+    "status": "failed",
+    "title": "#893: A Single-Day Treatment That Eliminated My Anxiety for ~4 Months — Dr. Jonathan Downar on The Future of Treating (and Possibly Preventing) Depression, Anxiety, and More"
   },
   "pod:55161397e3b6a51c": {
     "attempts": 3,
@@ -866,6 +883,23 @@
     "status": "failed",
     "title": "NBA Contender Questions, James Bond and Early Oscars Talk With Matt Belloni, and Amazon CEO Andy Jassy Stops By"
   },
+  "pod:cc1457e0fe1a14d8": {
+    "attempts": 1,
+    "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT8482096014.mp3",
+    "duration": "7034",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:cc1457e0fe1a14d8",
+    "kind": "podcast",
+    "link": "",
+    "notes": "The Ringer’s Bill Simmons is joined by Tom Pelissero to react to the Vikings-Patriots ‘TNF’ matchup before discussing some NFL hot topics. Then, Joe House joins to answer mailbag questions before making their Ringer 107 picks for the week.\n\n (0:00) Intro\n\n (01:10) Vikings-Patriots reactions\n\n (19:07) The Pick Six with Tom Pelissero\n\n (43:06) Vegas expansion news\n\n (48:47) Mailbag\n\n (01:16:43) Food Corner\n\n (01:32:53) Ringer 107 picks, Week 14\n\n Host: Bill Simmons\n\n Guests: Tom Pelissero and Joe House\n\n Producers: Chia Hao Tat, Eduardo Ocampo, and Chris Wohlers\n\n This episode is brought to you by State Farm. Create a Personalized Price Plan® today. https://www.statefarm.com/lp/football/ \n\n See what boring banking can do for you. \n\n The Ringer is committed to responsible gaming. Please visit https://fanduel.com/playwithaplan to learn more about the resources and helplines. \n\n Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+    "order": 15,
+    "priority": false,
+    "published": "2026-12-11T06:34:00+00:00",
+    "source": "The Bill Simmons Podcast",
+    "source_key": "podcast:The Bill Simmons Podcast",
+    "status": "failed",
+    "title": "A Tough Pats Loss, Shedeur’s Chance, a Vegas NBA Team, a Mega-Mailbag, and Week 14 Picks With Tom Pelissero and Joe House"
+  },
   "pod:cd0f3c71d40ea762": {
     "attempts": 3,
     "audio": "https://pscrb.fm/rss/p/media.transistor.fm/4ee1874c/0e5413b4.mp3",
@@ -1054,7 +1088,7 @@
     "title": "An Interview With Eric Seufert About Agentic Commerce"
   },
   "web:49a3f0b0fd047d83": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": null,
     "duration": "",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
