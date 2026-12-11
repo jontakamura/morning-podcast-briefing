@@ -17,7 +17,7 @@
     "title": "How to Persuade Like David Ogilvy"
   },
   "pod:030211007b19e50d": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://traffic.megaphone.fm/CLS9020335976.mp3",
     "duration": "5654",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -340,7 +340,7 @@
     "title": "Brad Gerstner & Geoffrey Canada - Raising the Floor for Every American Child - [Invest Like the Best, EP.501]"
   },
   "pod:53f6b12349394b8b": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://rss.art19.com/episodes/7b38c822-8f3c-43d6-be72-088b5406d4a5.mp3?rss_browser=BAhJIhRNb3JuaW5nQnJpZWZpbmcGOgZFVA%3D%3D--9602291aeb4b1fa4f6f87d3638f774fd5d04c709",
     "duration": "02:30:29",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -884,7 +884,7 @@
     "title": "NBA Contender Questions, James Bond and Early Oscars Talk With Matt Belloni, and Amazon CEO Andy Jassy Stops By"
   },
   "pod:cc1457e0fe1a14d8": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT8482096014.mp3",
     "duration": "7034",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1088,7 +1088,7 @@
     "title": "An Interview With Eric Seufert About Agentic Commerce"
   },
   "web:49a3f0b0fd047d83": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": null,
     "duration": "",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1392,5 +1392,22 @@
     "source_key": "website:Stratechery",
     "status": "failed",
     "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd"
+  },
+  "web:ff82ab36b631b718": {
+    "attempts": 1,
+    "audio": null,
+    "duration": "",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "web:ff82ab36b631b718",
+    "kind": "website",
+    "link": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
+    "notes": "Sharp Tech is, for the first time, available on video. You have two ways you can watch it: on YouTube or Spotify.\n\n YouTube \n\n Spotify \n\n In addition, on Sunday there will be a subscriber-only episode on the subscriber-only feed; this week’s topics include bots blocking agents, tech skepticism, The New York Times, internal models, and holiday gifts.\n\n If you haven’t yet added your subscriber feed to your podcast player, you can do so at sharptech.fm .\n\n We are going to send out these emails about new videos every week; if you don’t want to receive them, you can update your email preferences on Passport :\n\n Have a great weekend!",
+    "order": 0,
+    "priority": false,
+    "published": "2026-12-11T11:00:00+00:00",
+    "source": "Stratechery",
+    "source_key": "website:Stratechery",
+    "status": "failed",
+    "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns"
   }
 }
