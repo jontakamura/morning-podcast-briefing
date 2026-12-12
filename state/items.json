@@ -237,6 +237,23 @@
     "status": "failed",
     "title": "Jensen Huang’s Downfall Is So Much More Than a Sex Scandal"
   },
+  "pod:3a9cf776885bf405": {
+    "attempts": 1,
+    "audio": "https://traffic.megaphone.fm/GLT7305136555.mp3",
+    "duration": "4209",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:3a9cf776885bf405",
+    "kind": "podcast",
+    "link": "",
+    "notes": "At Plain English’s first live show of the year (better late than never!), recorded this week at the Howard Theatre in Washington, D.C., Derek is joined by Charlie Warzel of The Atlantic . One of the internet’s sharpest observers of online culture and conspiracy theories, Charlie helps Derek unpack what the recent Jensen Huang hearings revealed about the backlash against AI and the fear and hostility at the heart of the industry.\n\n Subscribe to our YouTube channel here:\n https://www.youtube.com/@PlainEnglishwithDerekThompson \n\n If you have questions, observations, or ideas for future episodes, email us at PlainEnglish@Spotify.com.\n\n Host: Derek Thompson\n\n Guest: Charlie Warzel\n\n Producer: Devon Baroldi\n\n Additional Production Support: Ben Glicksman\n\n Social Producer: Christian Selden\n\n This episode is brought to you by Jira by Atlassian.\n\n Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+    "order": 12,
+    "priority": false,
+    "published": "2026-12-11T11:00:00+00:00",
+    "source": "Plain English with Derek Thompson",
+    "source_key": "podcast:Plain English with Derek Thompson",
+    "status": "failed",
+    "title": "How Bad Could the Nvidia Scandal Get? (Live!)"
+  },
   "pod:40718b2b1037ba10": {
     "attempts": 3,
     "audio": "https://traffic.megaphone.fm/SCIM8086447883.mp3",
@@ -305,6 +322,23 @@
     "status": "failed",
     "title": "Jensen Huang, AI & Why Founders Are Irreplaceable | Tobi Lütke, Shopify"
   },
+  "pod:473aa234b8faaadb": {
+    "attempts": 1,
+    "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/2a451075-5e24-4564-a3ae-b51d017304a3/audio.mp3?utm_source=Podcast&in_playlist=5873a3cb-298f-40bc-b71f-ae2b0013000d",
+    "duration": "3252",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:473aa234b8faaadb",
+    "kind": "podcast",
+    "link": "https://omny.fm/shows/masters-in-business/former-sec-chair-warns-of-ai-bubble-masters-in-business-with-gary-gensler",
+    "notes": "Barry speaks with Gary Gensler, Professor of the Practice of Global Economics and Management & Finance at MIT, and former Chair of the Securities and Exchange Commission. They discuss his early career as a partner at Goldman Sachs, working with the Obama Administration during the 2008 financial crisis, concerns around the AI market, cryptocurrency and prediction markets.\n See omnystudio.com/listener for privacy information.",
+    "order": 9,
+    "priority": false,
+    "published": "2026-12-11T22:54:01+00:00",
+    "source": "Masters in Business",
+    "source_key": "podcast:Masters in Business",
+    "status": "failed",
+    "title": "Former SEC Chair Warns of AI Bubble: Masters in Business with Gary Gensler"
+  },
   "pod:4b6dd48d7a2af672": {
     "attempts": 3,
     "audio": "https://traffic.megaphone.fm/GLT8502785723.mp3",
@@ -340,14 +374,14 @@
     "title": "Brad Gerstner & Geoffrey Canada - Raising the Floor for Every American Child - [Invest Like the Best, EP.501]"
   },
   "pod:53f6b12349394b8b": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://rss.art19.com/episodes/7b38c822-8f3c-43d6-be72-088b5406d4a5.mp3?rss_browser=BAhJIhRNb3JuaW5nQnJpZWZpbmcGOgZFVA%3D%3D--9602291aeb4b1fa4f6f87d3638f774fd5d04c709",
     "duration": "02:30:29",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
     "id": "pod:53f6b12349394b8b",
     "kind": "podcast",
     "link": "",
-    "notes": "Dr. Jonathan Downar is an Adjunct Professor in the Department of Psychiatry and Institute of Medical Science at the University of Toronto. A clinician and scientist in the field of TMS (transcranial magnetic stimulation) since 2010, he has directly supervised the treatment of more than 5,000 patients with TMS and has published more than 200 peer-reviewed articles and book chapters on TMS and brain imaging in journals including The Lancet , JAMA Psychiatry , Nature Medicine , Nature Neuroscience , and Brain Stimulation . He is also a co-founder of Ampa , which makes a portable, FDA-cleared TMS device.\n This episode is brought to you by: \n Our Place’s Titanium Always Pan® Pro using nonstick technology that’s coating-free and made without PFAS, otherwise known as “forever chemicals”: FromOurPlace.com/Tim Shopify global commerce platform, providing tools to start, grow, market, and manage a retail business: Shopify.com/Tim AG1 all-in-one nutritional supplement: DrinkAG1.com/Tim Wealthfront automated investing: Wealthfront.com/Tim \n\n For first-time clients, Wealthfront gives listeners a 0.50% deposit match for 3 months on up to $100,000 in deposits when opening The Wealthfront Portfolio. Terms apply; see site for details. Tim Ferriss receives cash compensation from Wealthfront Advisers LLC for advertising and holds a non-controlling equity interest in its corporate parent. Nothing here should be construed as investment or tax advice, or an offer or recommendation of any security. ",
+    "notes": "Dr. Jonathan Downar is an Adjunct Professor in the Department of Psychiatry and Institute of Medical Science at the University of Toronto. A clinician and scientist in the field of TMS (transcranial magnetic stimulation) since 2010, he has directly supervised the treatment of more than 5,000 patients with TMS and has published more than 200 peer-reviewed articles and book chapters on TMS and brain imaging in journals including The Lancet , JAMA Psychiatry , Nature Medicine , Nature Neuroscience , and Brain Stimulation . He is also a co-founder of Ampa , the neurotechnology company behind Ampa One. Dr. Downar appears in his capacity as a researcher.\n This episode is brought to you by: \n Our Place’s Titanium Always Pan® Pro using nonstick technology that’s coating-free and made without PFAS, otherwise known as “forever chemicals”: FromOurPlace.com/Tim Shopify global commerce platform, providing tools to start, grow, market, and manage a retail business: Shopify.com/Tim AG1 all-in-one nutritional supplement: DrinkAG1.com/Tim Wealthfront automated investing: Wealthfront.com/Tim \n\n For first-time clients, Wealthfront gives listeners a 0.50% deposit match for 3 months on up to $100,000 in deposits when opening The Wealthfront Portfolio. Terms apply; see site for details. Tim Ferriss receives cash compensation from Wealthfront Advisers LLC for advertising and holds a non-controlling equity interest in its corporate parent. Nothing here should be construed as investment or tax advice",
     "order": 18,
     "priority": false,
     "published": "2026-12-10T22:00:00+00:00",
@@ -884,7 +918,7 @@
     "title": "NBA Contender Questions, James Bond and Early Oscars Talk With Matt Belloni, and Amazon CEO Andy Jassy Stops By"
   },
   "pod:cc1457e0fe1a14d8": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT8482096014.mp3",
     "duration": "7034",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1069,6 +1103,23 @@
     "source_key": "podcast:The Sweet Spot - Golf Podcast",
     "status": "failed",
     "title": "The Perils of Parallax (Why Video Can Be Misleading)"
+  },
+  "web:0a755c1865b13050": {
+    "attempts": 1,
+    "audio": null,
+    "duration": "",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "web:0a755c1865b13050",
+    "kind": "website",
+    "link": "https://stratechery.com/2026/apple-apps-and-ai/",
+    "notes": "(Photo by Justin Sullivan/Getty Images) \n\n Welcome back to This Week in Stratechery!\n\n As a reminder, each week, every Friday, we’re sending out this overview of content in the Stratechery bundle; highlighted links are free for everyone . Additionally, you have complete control over what we send to you. If you don’t want to receive This Week in Stratechery emails (there is no podcast), please uncheck the box in your delivery settings .\n\n On that note, here were a few of our favorites this week.\n\n A Week of Fun with Apple. If you’ve ever found yourself wondering about the future of apps and iOS in the era of agentic computing, you are in luck! The future of the iPhone was a recurring topic all week, including two excellent episodes of Dithering on Tuesday and Friday ; the first hour of Sharp Tech explaining why AI will disrupt mobile computing; and Wednesday’s update, which synthesizes a variety of Ben’s thoughts on Apple strategy and myopia (at least so far). Above all, be sure to check out Ben’s lively conversation with Mark Gurman , whose Bloomberg column this week inspired this unplanned festival of takes. That was Gurman’s first appearance on Stratechery, and by the end, I easily could have gone another hour with both of them. — Andrew Sharp \n\n What Might Perfect Chip Enforcement Cost? A month of Jensen Huang outrage in Washington looks like it will yield dramatic policy escalations on Chinese chip access, export controls on chipmaking equipment, and crackdowns on model d",
+    "order": 0,
+    "priority": false,
+    "published": "2026-12-11T18:00:00+00:00",
+    "source": "Stratechery",
+    "source_key": "website:Stratechery",
+    "status": "failed",
+    "title": "2026.50: Apple, Apps, and AI"
   },
   "web:0f3470a478f22996": {
     "attempts": 3,
@@ -1394,7 +1445,7 @@
     "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd"
   },
   "web:ff82ab36b631b718": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": null,
     "duration": "",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
