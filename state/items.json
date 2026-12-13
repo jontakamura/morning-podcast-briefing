@@ -543,6 +543,23 @@
     "status": "failed",
     "title": "An NBA Power Poll, Wemby’s Shadow and Kings vs. Pelicans for the Dysfunction Title With Zach Lowe"
   },
+  "pod:6f2941145be5d634": {
+    "attempts": 1,
+    "audio": "https://traffic.megaphone.fm/SCIM3652763348.mp3",
+    "duration": "5374",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:6f2941145be5d634",
+    "kind": "podcast",
+    "link": "https://www.davidsenra.com/episode/david-heinemeier-hansson-tobi-lutke",
+    "notes": "David Heinemeier Hansson (DHH) has spent 20 years on Ruby on Rails and runs 37signals, a company of about 60 people. Tobi Lütke runs Shopify, with 7,000. In a studio with race cars flying around them, they retell how Web 2.0 rose from the rubble of the dot-com crash, and why they believe AI is ending it. DHH says he is working harder than ever, with 20-hour days, a year and a half after considering potato farming. Tobi credits him as the original prompt engineer, thanks to “please do investigate.” They ask whether Shopify could run on 300 people, why they would happily start over from zero, why most software is still terrible, and why open source is worth fighting for.\n\n Show notes: https://www.davidsenra.com/episode/david-heinemeier-hansson-tobi-lutke \n\n Made possible by \n\n Ramp: https://ramp.com \n\n AppLovin: https://applovin.com/senra \n\n Deel: https://deel.com/senra \n\n ChatGPT: https://chatgpt.com/get-dot \n\n Chapters \n\n (00:00:00) Web 2.0 was born in the rubble\n\n (00:12:49) Would Tobi still be CEO without AI?\n\n (00:13:23) From potato farming to 20-hour days\n\n (00:17:38) DHH, the original prompt engineer\n\n (00:23:58) Could Shopify run on 300 people?\n\n (00:31:13) Why they'd love to start over\n\n (00:34:11) The pie is exploding, not shrinking\n\n (00:45:03) The idea guy can finally build a prototype\n\n (00:48:18) The Copenhagen grocery checkout\n\n (01:13:31) Open source was almost banned once\n\n (01:28:05) Not smarter than 10,000 years of history\n\n Learn more about your ad choices. ",
+    "order": 1,
+    "priority": true,
+    "published": "2026-12-13T09:00:00+00:00",
+    "source": "David Senra",
+    "source_key": "podcast:David Senra",
+    "status": "failed",
+    "title": "The Case for AI Optimism | DHH & Tobi Lütke"
+  },
   "pod:776253b4c81302ed": {
     "attempts": 2,
     "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/d1a72748-c528-4a61-baa7-b501011787d8/audio.mp3?utm_source=Podcast&in_playlist=5873a3cb-298f-40bc-b71f-ae2b0013000d",
