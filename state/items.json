@@ -458,6 +458,23 @@
     "status": "failed",
     "title": "#440 The Most Inspiring Autobiography I've Ever Read: Born of This Land: Chung Ju-yung"
   },
+  "pod:5cf3522b2dba0ddb": {
+    "attempts": 1,
+    "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/441/claritaspod.com/measure/prfx.byspotify.com/e/traffic.megaphone.fm/PRACTG8420002416.mp3",
+    "duration": "4994",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:5cf3522b2dba0ddb",
+    "kind": "podcast",
+    "link": "",
+    "notes": "Sign up for Adam's 8-week course here: https://www.adamyounggolf.com/8-week-course/ \n\n Why is it possible to put so much time and effort into your golf game and still not get better? In this episode, Jon and Adam explore some of the biggest reasons golfers struggle to improve, including poor information, working on the wrong areas of their games, and not spending enough time on the golf course. They share real-world examples of how chasing aesthetically pleasing swing positions, overcomplicating your thought process, and even following AI-generated swing advice can be counterproductive. You'll learn how to identify what's actually holding your game back, make more efficient use of your practice time, and recognize when it's time to change your approach. Lastly, they discuss the importance of finding enjoyment in the process of improving without tying your satisfaction entirely to your scores and handicap.\n\n Thanks to our show sponsors The Indoor Golf Shop, Monarch, Ridge, and Perplexity AI \n\n ⁠The Indoor Golf Shop⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ has everything you need to build or upgrade your home golf setup, including top launch monitor brands, hitting mats, nets, impact screens, and custom enclosures. They are running some of their biggest Black Friday sales starting right now. When you bundle a complete simulator package, you can save up to 20% on your launch monitor, mat, screen, enclosure, and more. Visit ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠shopindoorgolf.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ to see their latest deals or speak directly with",
+    "order": 17,
+    "priority": false,
+    "published": "2026-12-14T05:00:00+00:00",
+    "source": "The Sweet Spot - Golf Podcast",
+    "source_key": "podcast:The Sweet Spot - Golf Podcast",
+    "status": "failed",
+    "title": "You're Putting in the Work. Why Aren't You Getting Better?"
+  },
   "pod:5dfa2906318f2bee": {
     "attempts": 3,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT4069540434.mp3",
@@ -544,14 +561,14 @@
     "title": "An NBA Power Poll, Wemby’s Shadow and Kings vs. Pelicans for the Dysfunction Title With Zach Lowe"
   },
   "pod:6f2941145be5d634": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://traffic.megaphone.fm/SCIM3652763348.mp3",
     "duration": "5374",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
     "id": "pod:6f2941145be5d634",
     "kind": "podcast",
     "link": "https://www.davidsenra.com/episode/david-heinemeier-hansson-tobi-lutke",
-    "notes": "David Heinemeier Hansson (DHH) has spent 20 years on Ruby on Rails and runs 37signals, a company of about 60 people. Tobi Lütke runs Shopify, with 7,000. In a studio with race cars flying around them, they retell how Web 2.0 rose from the rubble of the dot-com crash, and why they believe AI is ending it. DHH says he is working harder than ever, with 20-hour days, a year and a half after considering potato farming. Tobi credits him as the original prompt engineer, thanks to “please do investigate.” They ask whether Shopify could run on 300 people, why they would happily start over from zero, why most software is still terrible, and why open source is worth fighting for.\n\n Show notes: https://www.davidsenra.com/episode/david-heinemeier-hansson-tobi-lutke \n\n Made possible by \n\n Ramp: https://ramp.com \n\n AppLovin: https://applovin.com/senra \n\n Deel: https://deel.com/senra \n\n ChatGPT: https://chatgpt.com/get-dot \n\n Chapters \n\n (00:00:00) Web 2.0 was born in the rubble\n\n (00:12:49) Would Tobi still be CEO without AI?\n\n (00:13:23) From potato farming to 20-hour days\n\n (00:17:38) DHH, the original prompt engineer\n\n (00:23:58) Could Shopify run on 300 people?\n\n (00:31:13) Why they'd love to start over\n\n (00:34:11) The pie is exploding, not shrinking\n\n (00:45:03) The idea guy can finally build a prototype\n\n (00:48:18) The Copenhagen grocery checkout\n\n (01:13:31) Open source was almost banned once\n\n (01:28:05) Not smarter than 10,000 years of history\n\n Learn more about your ad choices. ",
+    "notes": "David Heinemeier Hansson (DHH) has spent 20 years on Ruby on Rails and runs 37signals, a company of about 60 people. Tobi Lütke runs Shopify, with 7,000. In a studio with race cars flying around them, they retell how Web 2.0 rose from the rubble of the dot-com crash, and why they believe AI is ending it. DHH says he is working harder than ever, with 20-hour days, a year and a half after considering potato farming. Tobi credits him as the original prompt engineer, thanks to “please do investigate.” They ask whether Shopify could run on 300 people, why they would happily start over from zero, why most software is still terrible, and why open source is worth fighting for.\n\n Show notes: https://www.davidsenra.com/episode/david-heinemeier-hansson-tobi-lutke \n\n Made possible by \n\n Ramp: https://ramp.com \n\n AppLovin: https://applovin.com/senra \n\n Deel: https://deel.com/senra \n\n ChatGPT: https://chatgpt.com/get-dot \n\n Chapters \n\n (00:00:00) Web 2.0 was the bootloader for AI\n\n (00:12:58) DHH is working 20-hour days?\n\n (00:16:32) How DHH was the original prompt engineer\n\n (00:23:26) Could Shopify run on 300 people?\n\n (00:30:46) Why DHH & Tobi would love to start over\n\n (00:33:20) The pie is exploding, not shrinking\n\n (00:41:58) The history of the idea guy\n\n (00:54:44) Why China makes great cars and terrible software\n\n (01:00:34) Baptists, bootleggers, and AI doom\n\n (01:13:12) Open source survived. Will open-weight AI?\n\n (01:26:24) You're not smarter than 10,000 years of history\n\n Learn",
     "order": 1,
     "priority": true,
     "published": "2026-12-13T09:00:00+00:00",
