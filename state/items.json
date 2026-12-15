@@ -459,7 +459,7 @@
     "title": "#440 The Most Inspiring Autobiography I've Ever Read: Born of This Land: Chung Ju-yung"
   },
   "pod:5cf3522b2dba0ddb": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/441/claritaspod.com/measure/prfx.byspotify.com/e/traffic.megaphone.fm/PRACTG8420002416.mp3",
     "duration": "4994",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -561,7 +561,7 @@
     "title": "An NBA Power Poll, Wemby’s Shadow and Kings vs. Pelicans for the Dysfunction Title With Zach Lowe"
   },
   "pod:6f2941145be5d634": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://traffic.megaphone.fm/SCIM3652763348.mp3",
     "duration": "5374",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -575,7 +575,7 @@
     "source": "David Senra",
     "source_key": "podcast:David Senra",
     "status": "failed",
-    "title": "The Case for AI Optimism | DHH & Tobi Lütke"
+    "title": "The Future of Software & The Power Of One Person | DHH & Tobi Lütke"
   },
   "pod:776253b4c81302ed": {
     "attempts": 2,
@@ -866,6 +866,23 @@
     "status": "failed",
     "title": "Wemby vs. Kareem, Miami’s Heat, Celts Panic, a Food Mailbag, and NFL Holiday Picks With Doc Rivers and Joe House"
   },
+  "pod:b5e59488b14170cf": {
+    "attempts": 1,
+    "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT6268660147.mp3",
+    "duration": "7010",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:b5e59488b14170cf",
+    "kind": "podcast",
+    "link": "",
+    "notes": "The Ringer’s Bill Simmons and Cousin Sal react to Bills-Packers on ‘SNF,’ before recapping the rest of Week 14. Then, they Guess the Lines for Week 15 before ending with Parent Corner.\n\n (0:00) Intro\n\n (1:10) Bills-Packers, Rams-49ers\n\n (25:31) Seahawks-Giants, Texans-Commanders\n\n (41:35) Chiefs-Bengals, Broncos-Jets\n\n (51:57) Falcons-Browns, Saints-Panthers\n\n (57:41) Buccaneers-Ravens, Titans-Lions\n\n (01:01:19) Chargers-Raiders, Bears-Dolphins\n\n (01:10:10) Guess the Lines, Week 15\n\n (01:34:01) Parent Corner\n\n (01:42:26) Weekend of Sports\n\n Host: Bill Simmons\n\n Guest: Cousin Sal\n\n Producers: Chia Hao Tat, Eduardo Ocampo, and Chris Wohlers\n\n This episode is brought to you by State Farm. Create a Personalized Price Plan® today. https://www.statefarm.com/lp/football/ \n\n #ULTRACourtside could get you closer to the game! https://michelobultra.com/courtside MICHELOB ULTRA® COURTSIDE ’26 to ’27. No Purchase Necessary. Open to US residents 21+ Begins on 10/1/26 and ends on 6/30/27. Multiple entry periods. See Official Rules at https://michelobultra.com/courtside for free entry, entry deadlines, prizes, and details. \n\n The Ringer is committed to responsible gaming. Please visit https://fanduel.com/playwithaplan to learn more about the resources and helplines. \n\n Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+    "order": 15,
+    "priority": false,
+    "published": "2026-12-14T08:06:00+00:00",
+    "source": "The Bill Simmons Podcast",
+    "source_key": "podcast:The Bill Simmons Podcast",
+    "status": "failed",
+    "title": "Superhero Josh, Super-Creaky Pat, Heart Attack Bo, Zombie Herbert, Week 14 Takeaways, and Guess the Lines With Cousin Sal"
+  },
   "pod:bb5d3854de56afdd": {
     "attempts": 3,
     "audio": "https://rss.art19.com/episodes/23b6e76c-33bc-45d6-b351-602d303429a2.mp3?rss_browser=BAhJIhRNb3JuaW5nQnJpZWZpbmcGOgZFVA%3D%3D--9602291aeb4b1fa4f6f87d3638f774fd5d04c709",
@@ -899,6 +916,23 @@
     "source_key": "podcast:David Senra",
     "status": "failed",
     "title": "The Problem Solver for Elon Musk, Jay-Z & Tom Brady | Alex Spiro"
+  },
+  "pod:bdab56ab925a98a9": {
+    "attempts": 1,
+    "audio": "https://traffic.libsyn.com/secure/tedseides/CA_-_EP.532_Dan_Rasmussen_and_Lisa_Murray_-_AUDIO_V1.mp3?dest-id=482814",
+    "duration": "45:14",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:bdab56ab925a98a9",
+    "kind": "podcast",
+    "link": "https://tedseides.libsyn.com/both-sides-of-the-lp-gp-relationship-dan-rasmussen-lisa-murray-ep532",
+    "notes": "I opened the door to my sister's house on Thanksgiving and will see her again on a family vacation. I expect all kinds of laughter and jostling, but I don't expect to have any conversations about LP-GP relationships. My guests on today's show can't say the same thing. Dan Rasmussen, founder of Verdad Advisers, and Lisa Murray, CIO of the Ewing Marion Kauffman Foundation, are siblings. We got together in between the marquee holidays to take advantage of their unique relationship and explore both sides of the LP-GP partnership, the merits of conventional investment wisdom, and lessons they've learned from each other. AlphaSense free trial for Capital Allocators listeners. Learn more about Juniper Square here . Learn More Follow Ted on X at @tseides or LinkedIn Subscribe to the mailing list Access Transcript with Premium Membership Editing and post-production work for this episode was provided by The Podcast Consultant",
+    "order": 6,
+    "priority": false,
+    "published": "2026-12-14T09:00:00+00:00",
+    "source": "Capital Allocators – Inside the Institutional Investment Industry",
+    "source_key": "podcast:Capital Allocators – Inside the Institutional Investment Industry",
+    "status": "failed",
+    "title": "Inside LP-GP Relationships from Siblings – Dan Rasmussen and Lisa Murray (EP.532)"
   },
   "pod:c0e105207ca2948f": {
     "attempts": 3,
@@ -1477,6 +1511,23 @@
     "source_key": "website:Stratechery",
     "status": "failed",
     "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd"
+  },
+  "web:eb278b9268b6dd93": {
+    "attempts": 1,
+    "audio": null,
+    "duration": "",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "web:eb278b9268b6dd93",
+    "kind": "website",
+    "link": "https://stratechery.com/2026/ai-computers/",
+    "notes": "Listen to this post : \n\n Log in to listen \n\n Apple’s new MacBook Pro was the computer I’ve been waiting for for many years: powerful M5 Pro and Max chips, and an OLED touch screen (finally!). And, in a very pleasant surprise, the new computers are actually lighter than their predecessors. More power, more capability, and a smaller package. Amazing!\n\n Ultimately, however, my newest computer went in a decidedly different direction: it has terrible performance, no keyboard or mouse (much less touch), and weighs a whopping 231 pounds. Here’s the picture from the manufacturer’s webpage :\n\n This, to a much greater extent than a MacBook Pro — or any Apple product for that matter — is an AI computer. Here it is in my workroom:\n\n I wrote earlier this year that Thin Is In ; this is the thickest thin client you’ve ever seen.\n\n The Bench Computer \n\n I have been talking in recent weeks, including in Agentic Commerce and Cart Construction , about how the real value of AI is not in making a transaction, but in working with you at a higher level of abstraction:\n\n The new paradigm, however, is not a purchaser, but a partner. It’s the digital manifestation of Jim, working with me to solve a problem, and then constructing carts across the Internet that provide the pieces to enact a solution. And, in this framing, I couldn’t be less interested in Alexa for Shopping: I don’t iterate on my problem with a shopping bot, I do that with the agent I’m working with on the overall project; it follows tha",
+    "order": 0,
+    "priority": false,
+    "published": "2026-12-14T11:45:43+00:00",
+    "source": "Stratechery",
+    "source_key": "website:Stratechery",
+    "status": "failed",
+    "title": "AI Computers"
   },
   "web:ff82ab36b631b718": {
     "attempts": 3,
