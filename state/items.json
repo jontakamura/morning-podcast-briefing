@@ -833,7 +833,7 @@
     "title": "CalPERS $250 Billion Private Equity Turnaround – Anton Orlich (EP.530)"
   },
   "pod:af01ad210b0bec32": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://traffic.libsyn.com/secure/5057bd84-0fb6-475e-9100-0e0177505be2/TLAO_MeghanLikes_ReleaseVersion.mp3?dest-id=5075260",
     "duration": "37:07",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -884,7 +884,7 @@
     "title": "Wemby vs. Kareem, Miami’s Heat, Celts Panic, a Food Mailbag, and NFL Holiday Picks With Doc Rivers and Joe House"
   },
   "pod:b5e59488b14170cf": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT6268660147.mp3",
     "duration": "7010",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -918,7 +918,7 @@
     "title": "#892: Jason Fried — The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap"
   },
   "pod:bc7fa409eef0b310": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://traffic.megaphone.fm/GLT5355005291.mp3",
     "duration": "4152",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -952,7 +952,7 @@
     "title": "The Problem Solver for Elon Musk, Jay-Z & Tom Brady | Alex Spiro"
   },
   "pod:bdab56ab925a98a9": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://traffic.libsyn.com/secure/tedseides/CA_-_EP.532_Dan_Rasmussen_and_Lisa_Murray_-_AUDIO_V1.mp3?dest-id=482814",
     "duration": "45:14",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1103,6 +1103,23 @@
     "source_key": "podcast:David Senra",
     "status": "failed",
     "title": "The $10B AI Assistant Challenging Meta, OpenAI, and xAI | Noah Shinn, Instinct"
+  },
+  "pod:eb91fa29e3086f72": {
+    "attempts": 1,
+    "audio": "https://traffic.megaphone.fm/CLS2951061670.mp3",
+    "duration": "7252",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:eb91fa29e3086f72",
+    "kind": "podcast",
+    "link": "https://colossus.com/episode/the-price-of-certainty/",
+    "notes": "My guest today is Todd Combs, who spent 15 years investing alongside Warren Buffett at Berkshire Hathaway and now runs JPMorgan’s Strategic Investment Group.\n\n In 2018, I joined Todd for one of Warren’s famous six-hour dinners. Someone asked Warren how long he'd spent going through the loan book of a company he was buying. I’ll never forget his answer: “Price is my diligence.” We discuss what he meant by that and how an exercise Warren and Todd used to do before lunch helped them find Apple.\n\n The question of what to pay comes up again with Anthropic, Todd’s first investment at JPMorgan. He explains why he thought it was a better investment at $350 billion than it had been at $60 billion. We also talk about what pulled him away from Berkshire and how he’s backing founders working to rebuild American industry.\n\n One of my favorite stories comes near the end, when Todd recalls a lunch where Elon Musk laid out all the reasons Charlie Munger was supposedly wrong about his investment in BYD, and what Charlie did next.\n\n We recorded this episode just after Warren's passing, and I'm grateful Todd shared so many memories of their 15 years together. I hope you enjoy them as much as I did.\n\n For the full show notes, transcript, and links to mentioned content, check out the episode page ⁠⁠⁠⁠⁠ here ⁠⁠⁠⁠⁠ .\n\n ----- \n\n Become a Colossus member to get our quarterly print magazine and private audio experience, including exclusive profiles and early access to select episodes. Subscribe at ⁠⁠⁠",
+    "order": 2,
+    "priority": true,
+    "published": "2026-12-15T13:00:00+00:00",
+    "source": "Invest Like the Best with Patrick O'Shaughnessy",
+    "source_key": "podcast:Invest Like the Best with Patrick O'Shaughnessy",
+    "status": "failed",
+    "title": "Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced - [Invest Like the Best, EP.505]"
   },
   "pod:ebfebd57cb0222b2": {
     "attempts": 3,
@@ -1547,7 +1564,7 @@
     "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd"
   },
   "web:e681c915663cc91c": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": null,
     "duration": "",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1564,7 +1581,7 @@
     "title": "The Lakers RSN Deal, The MLB Lockout"
   },
   "web:eb278b9268b6dd93": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": null,
     "duration": "",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
