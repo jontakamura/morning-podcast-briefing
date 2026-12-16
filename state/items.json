@@ -204,7 +204,7 @@
     "title": "Scott Wu on Cybersecurity, Compute, and the Future of Engineering - [Invest Like the Best, EP.502]"
   },
   "pod:23a7de6fb171ef92": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/a6daea38-f835-4d76-b518-b522015b14e5/audio.mp3?utm_source=Podcast&in_playlist=5873a3cb-298f-40bc-b71f-ae2b0013000d",
     "duration": "1219",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -408,7 +408,7 @@
     "title": "#893: A Single-Day Treatment That Eliminated My Anxiety for ~4 Months — Dr. Jonathan Downar on The Future of Treating (and Possibly Preventing) Depression, Anxiety, and More"
   },
   "pod:54d742804134b41b": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://traffic.megaphone.fm/SCIM9493792309.mp3",
     "duration": "4456",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1258,7 +1258,7 @@
     "title": "What Every Golfer Gets Wrong About Pain and Injuries w/ Par 4 Success"
   },
   "pod:f94117c30b2393ae": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://feeds.soundcloud.com/stream/2458117740-epsilontheory-the-intentional-investor-67.mp3",
     "duration": "01:57:53",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1326,7 +1326,7 @@
     "title": "An Interview With Eric Seufert About Agentic Commerce"
   },
   "web:33e31e47f533fb45": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": null,
     "duration": "",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
