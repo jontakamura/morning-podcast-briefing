@@ -203,6 +203,23 @@
     "status": "failed",
     "title": "Scott Wu on Cybersecurity, Compute, and the Future of Engineering - [Invest Like the Best, EP.502]"
   },
+  "pod:23a7de6fb171ef92": {
+    "attempts": 1,
+    "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/a6daea38-f835-4d76-b518-b522015b14e5/audio.mp3?utm_source=Podcast&in_playlist=5873a3cb-298f-40bc-b71f-ae2b0013000d",
+    "duration": "1219",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:23a7de6fb171ef92",
+    "kind": "podcast",
+    "link": "https://omny.fm/shows/masters-in-business/at-the-money-generating-income-with-etf-options",
+    "notes": "Covered call writing has become a popular strategy used to generate income on stock positions. But it can be complex and time-consuming; wouldn’t it be so much easier if there were an ETF for this strategy?\n Troy Cates is co-founder of NEOS Investments. He built his career using options to generate income within ETFs. NEOS was recently acquired by Goldman Sachs Asset Management.\n Each week, “At the Money” discusses an important topic in money management. From portfolio construction to taxes and cutting down on fees, join Barry Ritholtz to learn the best ways to put your money to work.\n See omnystudio.com/listener for privacy information.",
+    "order": 9,
+    "priority": false,
+    "published": "2026-12-16T21:16:05+00:00",
+    "source": "Masters in Business",
+    "source_key": "podcast:Masters in Business",
+    "status": "failed",
+    "title": "At The Money: Generating Income with ETF Options"
+  },
   "pod:23ed3c74a4388fac": {
     "attempts": 3,
     "audio": "https://traffic.megaphone.fm/GLT9873306759.mp3",
@@ -389,6 +406,23 @@
     "source_key": "podcast:The Tim Ferriss Show",
     "status": "failed",
     "title": "#893: A Single-Day Treatment That Eliminated My Anxiety for ~4 Months — Dr. Jonathan Downar on The Future of Treating (and Possibly Preventing) Depression, Anxiety, and More"
+  },
+  "pod:54d742804134b41b": {
+    "attempts": 1,
+    "audio": "https://traffic.megaphone.fm/SCIM9493792309.mp3",
+    "duration": "4456",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:54d742804134b41b",
+    "kind": "podcast",
+    "link": "https://www.davidsenra.com/episode/karim-atiyeh",
+    "notes": "Karim Atiyeh co-founded Ramp with Eric Glyman after the two sold their first company, Paribus, to Capital One. Ramp now serves close to 100,000 businesses. While he was still CTO, Karim put marketing under engineering. He explains why he treats marketing, sales, and every other part of the company as an engineering problem, and how Ramp's engineers raised the share of time its salespeople spend with customers from 25% to 75% in the first months of 2026. He discusses why Ramp is using AI to hire more people, not fewer, why he hires leaders for pain tolerance, and why a quiet meeting worries him more than a fight. He also shares why Ramp began selling its internal AI tools, as Amazon did with AWS, and why the AI labs profit when you waste tokens. Last, Karim explains how he and Eric kept control of the company, why he shrugged off a down round, and why capital follows ambition.\n\n Show notes: https://www.davidsenra.com/episode/karim-atiyeh \n\n Made possible by \n\n Ramp: https://ramp.com \n\n AppLovin: https://applovin.com/senra \n\n Deel: https://deel.com/senra \n\n ChatGPT: https://chatgpt.com/get-dot \n\n Chapters \n\n (00:00:00) Why Karim believes marketing is an engineering problem\n\n (00:08:26) \"I'm not in self-preservation mode\" On pushing the pace and inventing new products\n\n (00:20:18) Why Karim wants to use AI to hire more people, not fewer\n\n (00:26:54) \"If you're not fighting, you don't care.\" Why Karim seeks disagreement inside his company.\n\n (00:31:34) Why pain tolerance is the m",
+    "order": 1,
+    "priority": true,
+    "published": "2026-12-16T14:24:00+00:00",
+    "source": "David Senra",
+    "source_key": "podcast:David Senra",
+    "status": "failed",
+    "title": "Why Ambition & High Pain Tolerance Are Critical | Karim Atiyeh, Ramp"
   },
   "pod:55161397e3b6a51c": {
     "attempts": 3,
@@ -918,7 +952,7 @@
     "title": "#892: Jason Fried — The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap"
   },
   "pod:bbf91e5ad03c5ba8": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT7203580725.mp3",
     "duration": "7249",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1223,6 +1257,23 @@
     "status": "failed",
     "title": "What Every Golfer Gets Wrong About Pain and Injuries w/ Par 4 Success"
   },
+  "pod:f94117c30b2393ae": {
+    "attempts": 1,
+    "audio": "https://feeds.soundcloud.com/stream/2458117740-epsilontheory-the-intentional-investor-67.mp3",
+    "duration": "01:57:53",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:f94117c30b2393ae",
+    "kind": "podcast",
+    "link": "https://soundcloud.com/epsilontheory/the-intentional-investor-67",
+    "notes": "Barry Knapp tells Matt Zeigler how he went from chasing a career in soccer to trading equity derivatives at Lehman Brothers and founding Ironsides Macroeconomics. On The Intentional Investor, Barry explains why a conversation between his son and a few trading floor assistants meant more to him than making partner.\n\nBarry remembers the morning of September 11 from his trading desk and walks Matt through the final days of Lehman Brothers in 2008. He also explains how he made time to coach youth soccer for 18 years, including what happened when he tried to change out of a suit on the way to a game.",
+    "order": 8,
+    "priority": false,
+    "published": "2026-12-16T17:21:58+00:00",
+    "source": "Epsilon Theory Podcast",
+    "source_key": "podcast:Epsilon Theory Podcast",
+    "status": "failed",
+    "title": "The Intentional Investor #67: Barry Knapp"
+  },
   "pod:fe922e897945a50a": {
     "attempts": 3,
     "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/441/claritaspod.com/measure/prfx.byspotify.com/e/traffic.megaphone.fm/PRACTG5767691094.mp3",
@@ -1275,7 +1326,7 @@
     "title": "An Interview With Eric Seufert About Agentic Commerce"
   },
   "web:33e31e47f533fb45": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": null,
     "duration": "",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
