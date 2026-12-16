@@ -833,7 +833,7 @@
     "title": "CalPERS $250 Billion Private Equity Turnaround – Anton Orlich (EP.530)"
   },
   "pod:af01ad210b0bec32": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://traffic.libsyn.com/secure/5057bd84-0fb6-475e-9100-0e0177505be2/TLAO_MeghanLikes_ReleaseVersion.mp3?dest-id=5075260",
     "duration": "37:07",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -917,8 +917,25 @@
     "status": "failed",
     "title": "#892: Jason Fried — The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap"
   },
+  "pod:bbf91e5ad03c5ba8": {
+    "attempts": 1,
+    "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT7203580725.mp3",
+    "duration": "7249",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:bbf91e5ad03c5ba8",
+    "kind": "podcast",
+    "link": "",
+    "notes": "The Ringer’s Bill Simmons is joined by Larry David and Doc Rivers to discuss the Knicks’ championships, dinners, and much more! Then, Kevin Wildes joins to talk about the Pats and his biggest NFL zag takes of 2026.\n\n (0:00) Intro\n\n (1:58) Knicks championship run\n\n (12:26) Larry David’s sports changes and records\n\n (26:20) ‘Curb Your Enthusiasm’ and dinners with Larry\n\n (34:21) Larry and Doc’s NFL bet and sports losses\n\n (48:25) Coaching\n\n (59:59) The Celtics, 76ers, and Heat\n\n (01:09:54) Sports ownership, early career stories, and more\n\n (01:33:35) Pats optimism\n\n (01:41:08) Biggest NFL zags of 2026\n\n (01:46:41) Sports comebacks and more\n\n Host: Bill Simmons\n\n Guests: Larry David, Doc Rivers, and Kevin Wildes\n\n Producers: Chia Hao Tat and Eduardo Ocampo\n\n This episode is brought to you by State Farm. Create a Personalized Price Plan® today. https://www.statefarm.com/lp/football/ \n\n Brought to you by PayPal. Learn more at https://paypal.com/payin4 \n\n The Ringer is committed to responsible gaming. Please visit https://fanduel.com/playwithaplan to learn more about the resources and helplines. \n\n Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+    "order": 15,
+    "priority": false,
+    "published": "2026-12-15T23:40:00+00:00",
+    "source": "The Bill Simmons Podcast",
+    "source_key": "podcast:The Bill Simmons Podcast",
+    "status": "failed",
+    "title": "Larry David and Doc Rivers on Knicks Fans, Sports Fan Bigamy, Rule Changes, Best Records, and Golf Etiquette. Plus, Kevin Wildes on the Pats."
+  },
   "pod:bc7fa409eef0b310": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://traffic.megaphone.fm/GLT5355005291.mp3",
     "duration": "4152",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1105,7 +1122,7 @@
     "title": "The $10B AI Assistant Challenging Meta, OpenAI, and xAI | Noah Shinn, Instinct"
   },
   "pod:eb91fa29e3086f72": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://traffic.megaphone.fm/CLS2951061670.mp3",
     "duration": "7252",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1564,7 +1581,7 @@
     "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd"
   },
   "web:e681c915663cc91c": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": null,
     "duration": "",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
