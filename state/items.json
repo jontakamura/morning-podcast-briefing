@@ -918,7 +918,7 @@
     "title": "#892: Jason Fried — The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap"
   },
   "pod:bbf91e5ad03c5ba8": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT7203580725.mp3",
     "duration": "7249",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1122,7 +1122,7 @@
     "title": "The $10B AI Assistant Challenging Meta, OpenAI, and xAI | Noah Shinn, Instinct"
   },
   "pod:eb91fa29e3086f72": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://traffic.megaphone.fm/CLS2951061670.mp3",
     "duration": "7252",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1273,6 +1273,23 @@
     "source_key": "website:Stratechery",
     "status": "failed",
     "title": "An Interview With Eric Seufert About Agentic Commerce"
+  },
+  "web:33e31e47f533fb45": {
+    "attempts": 1,
+    "audio": null,
+    "duration": "",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "web:33e31e47f533fb45",
+    "kind": "website",
+    "link": "https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/",
+    "notes": "Skydive is impressive, but less important than it seems; Claude Widgets is more impressive strategically, and an embarrassment for Apple.",
+    "order": 0,
+    "priority": false,
+    "published": "2026-12-16T11:00:00+00:00",
+    "source": "Stratechery",
+    "source_key": "website:Stratechery",
+    "status": "failed",
+    "title": "Skydive, The Transition Period, Claude Widgets"
   },
   "web:49a3f0b0fd047d83": {
     "attempts": 3,
