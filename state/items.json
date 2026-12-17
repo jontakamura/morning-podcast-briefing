@@ -1360,7 +1360,7 @@
     "title": "An Interview With Mark Gurman About Covering Apple’s Past and Future"
   },
   "web:4a09fd415e2d6e8c": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": null,
     "duration": "",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
