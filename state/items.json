@@ -781,6 +781,23 @@
     "status": "failed",
     "title": "A New Pats Savior, the Feel-Good Browns, ‘I Play Rocky,’ and Guess the Lines With Cousin Sal"
   },
+  "pod:918b435707070775": {
+    "attempts": 1,
+    "audio": "https://rss.art19.com/episodes/6f13c153-d0bf-4820-8cdb-47db7cdb8d4b.mp3?rss_browser=BAhJIhRNb3JuaW5nQnJpZWZpbmcGOgZFVA%3D%3D--9602291aeb4b1fa4f6f87d3638f774fd5d04c709",
+    "duration": "02:25:34",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:918b435707070775",
+    "kind": "podcast",
+    "link": "",
+    "notes": "Rhonda Patrick, Ph.D. ( @foundmyfitness ) is a biomedical scientist and the founder of FoundMyFitness , a platform dedicated to delivering rigorous, evidence-based insights on improving healthspan and mitigating age-related diseases. Through her podcast, website, and YouTube channel, reaching millions globally, she translates complex science into actionable strategies for metabolic health, brain aging, and overall improved healthspan. Her peer-reviewed publications have appeared in top-tier journals, including Nature Cell Biology , The FASEB Journal , and Experimental Gerontology .\n This episode is brought to you by: \n Timeline Mitopure, a highly pure form of Urolithin A that supports mitochondrial health and cellular renewal: Timeline.com/Tim (Get 20% off for a limited time!) Momentous high-quality creatine for cognitive and muscular support: LiveMomentous.com/Tim (Use code TIM for 14% off your first one-time order or a total of 35% off your first subscription order!) ProLon science-backed Fasting Mimicking Diet that helps activate cellular renewal through fasting, while you still eat nourishing meals: ProLonLife.com/Tim (Get 15% off sitewide plus a $40 bonus gift when you subscribe to their 5-Day Program!) Helix Sleep premium mattresses: HelixSleep.com/Tim (Get 20% off sitewide!) Eight Sleep Pod 6 , which cools or heats each side of the bed, with custom elevation and snoring reduction, and wearable-free sleep tracking: EightSleep.com/Tim (Get $400 off the Pod + Base!) \n\n Dr",
+    "order": 18,
+    "priority": false,
+    "published": "2026-12-17T21:30:00+00:00",
+    "source": "The Tim Ferriss Show",
+    "source_key": "podcast:The Tim Ferriss Show",
+    "status": "failed",
+    "title": "#894: The Brain Health Episode — Dr. Rhonda Patrick and Tim Compare Notes on Trying to Lower Alzheimer’s and Parkinson’s Risk with Food, Supplements, Fasting, Exercise, and Sleep"
+  },
   "pod:93ee390c0283f4b6": {
     "attempts": 3,
     "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/441/claritaspod.com/measure/prfx.byspotify.com/e/traffic.megaphone.fm/PRACTG9087289023.mp3",
@@ -1360,7 +1377,7 @@
     "title": "An Interview With Mark Gurman About Covering Apple’s Past and Future"
   },
   "web:4a09fd415e2d6e8c": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": null,
     "duration": "",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
