@@ -1359,6 +1359,23 @@
     "status": "failed",
     "title": "An Interview With Mark Gurman About Covering Apple’s Past and Future"
   },
+  "web:4a09fd415e2d6e8c": {
+    "attempts": 1,
+    "audio": null,
+    "duration": "",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "web:4a09fd415e2d6e8c",
+    "kind": "website",
+    "link": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+    "notes": "Listen to this post: \n\n Good morning,\n\n This week’s Stratechery Interview is with Amazon CEO Andy Jassy . Jassy joined Amazon three weeks before its IPO, became Jeff Bezos’ technical assistant, before leading the creation of AWS. Then, after making AWS into one of the most important businesses in the world, Jassy succeeded Bezos as Amazon’s CEO in 2021; Bezos said he would only step down if Jassy were willing to take the job.\n\n In this interview, we explore Jassy’s journey to CEO, including why he would have felt like a hypocrite if he didn’t accept the job. We cover the origin story of AWS, whether or not he regrets Amazon.com’s overbuild during COVID, and what that says about Amazon’s aggressive investments in AI infrastructure. We discuss why Jassy thinks that AI is the biggest opportunity Amazon has ever seen, its relationship with Anthropic, and end with a debate about what agentic commerce means and whether or not Amazon’s approach is good for customers.\n\n As a reminder, all Stratechery content, including interviews, is available as a podcast; click the link at the top of this email to add Stratechery to your podcast player.\n\n On to the Interview:\n\n An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce \n\n This interview is lightly edited for clarity. \n\n Topics: \n\n A Sports Fanatic | Early Amazon | Starting AWS | Becoming CEO | Solving Grocery | AI Capex | Competing in Commodity Markets | Agentic Commerce \n\n A Sports Fanatic \n\n Andy Jassy, welc",
+    "order": 0,
+    "priority": false,
+    "published": "2026-12-17T11:00:00+00:00",
+    "source": "Stratechery",
+    "source_key": "website:Stratechery",
+    "status": "failed",
+    "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce"
+  },
   "web:4aabb34a62fcce4f": {
     "attempts": 3,
     "audio": null,
