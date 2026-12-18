@@ -390,6 +390,23 @@
     "status": "failed",
     "title": "Brad Gerstner & Geoffrey Canada - Raising the Floor for Every American Child - [Invest Like the Best, EP.501]"
   },
+  "pod:4e8e34b7842658db": {
+    "attempts": 1,
+    "audio": "https://traffic.megaphone.fm/DSLLC1165527130.mp3",
+    "duration": "2604",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:4e8e34b7842658db",
+    "kind": "podcast",
+    "link": "",
+    "notes": "What I learned from reading Iron Ambition: My Life with Cus D'Amato by Mike Tyson\n\n Made possible by:\n\n Ramp: ⁠⁠ https://ramp.com⁠⁠ \n\n OpenAI https://chatgpt.com/dot \n\n AppLovin: ⁠⁠ https://www.applovin.com \n\n Some of my favorite quotes: \n\n 0:00 — “Find the first guy who really succeeded at this shit, even if he was a crook. Just go from there and read all the way until you get to you. Then you'll realize those people are just you in funny clothes.”\n\n 3:23 — “You wait till I come around. You wait till I get my chance. You'll know what greatness is.”\n\n 9:20 — \"Barring outside distractions, you will be the heavyweight champion of the world and probably the universe, but only if you continue to work like you've been working.”\n\n 11:10 — “I just knew I was gonna be a success. Even though I talk negative and project myself as a bum, my inner core thinks I'm a god, and I know I'm gonna be successful.”\n\n 13:50 — “You give a weak man some strength and it becomes an addiction.”\n\n 15:50 — “I'm going to dedicate my life to this. If I don't do this, I'd rather die.”\n\n 16:43 — “For the first time in my life, someone was telling me that there was no one better than me.”\n\n 17:21 — “Controlling fear and making it work for you was the cornerstone of Cus' philosophy of life.”\n\n 18:34 — “All people are afraid. Being afraid is a very normal, healthy thing.”\n\n 19:03 — “The fighter who controls his fear can now function in a manner far and beyond anything he was capable of before.”\n\n 22:00 — “Confi",
+    "order": 0,
+    "priority": true,
+    "published": "2026-12-18T15:12:00+00:00",
+    "source": "Founders",
+    "source_key": "podcast:Founders",
+    "status": "failed",
+    "title": "#442 How Mike Tyson Was Brainwashed Into Greatness"
+  },
   "pod:53f6b12349394b8b": {
     "attempts": 3,
     "audio": "https://rss.art19.com/episodes/7b38c822-8f3c-43d6-be72-088b5406d4a5.mp3?rss_browser=BAhJIhRNb3JuaW5nQnJpZWZpbmcGOgZFVA%3D%3D--9602291aeb4b1fa4f6f87d3638f774fd5d04c709",
@@ -493,7 +510,7 @@
     "title": "#440 The Most Inspiring Autobiography I've Ever Read: Born of This Land: Chung Ju-yung"
   },
   "pod:5c6159abc90d8e44": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://traffic.megaphone.fm/GLT5368281068.mp3",
     "duration": "3811",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -507,7 +524,7 @@
     "source": "Plain English with Derek Thompson",
     "source_key": "podcast:Plain English with Derek Thompson",
     "status": "failed",
-    "title": "Is Modern Life Making Us Antisocial? (Live!)"
+    "title": "Is America Too Introverted for Its Own Good? (Live!)"
   },
   "pod:5cf3522b2dba0ddb": {
     "attempts": 3,
@@ -1224,7 +1241,7 @@
     "title": "Meme Stocks & Commission Free Earnings: Masters in Business with Vlad Tenev"
   },
   "pod:ec2418eebe296ab9": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT7704680787.mp3",
     "duration": "7600",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1564,7 +1581,7 @@
     "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns"
   },
   "web:ab178b37d1eabfa3": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": null,
     "duration": "",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1698,6 +1715,23 @@
     "source_key": "website:Stratechery",
     "status": "failed",
     "title": "Nvidia Earnings; Office Convergence; OS Wars, AI Edition"
+  },
+  "web:df06840e89e06010": {
+    "attempts": 1,
+    "audio": null,
+    "duration": "",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "web:df06840e89e06010",
+    "kind": "website",
+    "link": "https://stratechery.com/2026/widgets-and-workbenches/",
+    "notes": "Welcome back to This Week in Stratechery!\n\n As a reminder, each week, every Friday, we’re sending out this overview of content in the Stratechery bundle; highlighted links are free for everyone . Additionally, you have complete control over what we send to you. If you don’t want to receive This Week in Stratechery emails (there is no podcast), please uncheck the box in your delivery settings .\n\n On that note, here were a few of our favorites this week.\n\n The Future of Devices in an AI World . Tech history is defined by the ever more personal nature of an individual’s computer, from a terminal to a PC to a phone. Now there is an increasing divide in the tech world between those who believe the phone will always be the center of a person’s computing life, and others — including me — who think that the phone will be one device amongst many. To explain why I think that, I unveiled my latest computer : no, I’m not fitting a 300 pound workbench in my pocket; the point is that what I want is not a phone for everything, but my AI to be everywhere (including on my phone). — Ben Thompson \n\n Say Hello to Widgets and Skydive . Speaking of new paradigms! On the same day Ben’s article ran, OpenAI released Skydive, a new interface for voice-activated computer use, while Anthropic and Claude released Widgets — on-demand, customized, and interactive widgets for the iOS and MacOS Home Screen. Wednesday’s Update covered both changes , including Ben’s surprising enthusiasm for Widgets, and why S",
+    "order": 0,
+    "priority": false,
+    "published": "2026-12-18T18:00:00+00:00",
+    "source": "Stratechery",
+    "source_key": "website:Stratechery",
+    "status": "failed",
+    "title": "2026.51: Widgets and Workbenches"
   },
   "web:df937b72ac856071": {
     "attempts": 3,
