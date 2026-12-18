@@ -782,7 +782,7 @@
     "title": "A New Pats Savior, the Feel-Good Browns, ‘I Play Rocky,’ and Guess the Lines With Cousin Sal"
   },
   "pod:918b435707070775": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://rss.art19.com/episodes/6f13c153-d0bf-4820-8cdb-47db7cdb8d4b.mp3?rss_browser=BAhJIhRNb3JuaW5nQnJpZWZpbmcGOgZFVA%3D%3D--9602291aeb4b1fa4f6f87d3638f774fd5d04c709",
     "duration": "02:25:34",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1205,6 +1205,23 @@
     "source_key": "podcast:Masters in Business",
     "status": "failed",
     "title": "Meme Stocks & Commission Free Earnings: Masters in Business with Vlad Tenev"
+  },
+  "pod:ec2418eebe296ab9": {
+    "attempts": 1,
+    "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT7704680787.mp3",
+    "duration": "7600",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:ec2418eebe296ab9",
+    "kind": "podcast",
+    "link": "",
+    "notes": "The Ringer’s Bill Simmons and Joe House react to the latest NBA news before diving into a mailbag. Then, Tom Pelissero comes on to preview the football weekend and discuss some NFL topics. Finally, House returns to make their Ringer 107 picks for the week.\n\n (0:00) Intro\n\n (2:04) Aaron Gordon trade\n\n (14:03) Grizzlies potential\n\n (20:25) The Anthony Davis sweepstakes\n\n (27:54) Mailbag\n\n (01:05:32) NFL weekend preview\n\n (01:12:11) The Pick Six with Tom Pelissero\n\n (01:37:13) Ringer 107 picks, Week 15\n\n Host: Bill Simmons\n\n Guests: Joe House and Tom Pelissero\n\n Producers: Chia Hao Tat and Eduardo Ocampo\n\n This episode is brought to you by State Farm. Create a Personalized Price Plan® today. https://www.statefarm.com/lp/football/ \n\n Roblox Kids accounts for ages 5 to 8, Select accounts for 9 to 15, so what they play stays age-appropriate as they get older. \n\n The Ringer is committed to responsible gaming. Please visit https://fanduel.com/playwithaplan to learn more about the resources and helplines. \n\n Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+    "order": 15,
+    "priority": false,
+    "published": "2026-12-18T03:32:00+00:00",
+    "source": "The Bill Simmons Podcast",
+    "source_key": "podcast:The Bill Simmons Podcast",
+    "status": "failed",
+    "title": "A Nuggets Life Raft, AD’s Future, a Mega-Mailbag, and Week 15 NFL Picks With Joe House and Tom Pelissero"
   },
   "pod:eef9aa3e7ebc9b24": {
     "attempts": 3,
