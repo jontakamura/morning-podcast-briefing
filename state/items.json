@@ -492,6 +492,23 @@
     "status": "failed",
     "title": "#440 The Most Inspiring Autobiography I've Ever Read: Born of This Land: Chung Ju-yung"
   },
+  "pod:5c6159abc90d8e44": {
+    "attempts": 1,
+    "audio": "https://traffic.megaphone.fm/GLT5368281068.mp3",
+    "duration": "3811",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:5c6159abc90d8e44",
+    "kind": "podcast",
+    "link": "",
+    "notes": "Recorded live at the 2026 Democracy Forum at the Obama Presidential Center, Derek Thompson sits down with University of Chicago psychologist Nick Epley to discuss the rise of the antisocial century.\n\n Over the past 25 years, Americans’ face-to-face socializing has declined by 25 percent, and among people under 25, the drop is closer to 40 percent. How is our growing social disconnection reshaping politics, economics, and the way we relate to one another? Derek and Nick explore why we’re becoming more isolated, what that means for society, and how understanding our loneliness can help explain everything from our behavior online to the way we vote.\n\n Subscribe to our YouTube channel here:\n https://www.youtube.com/@PlainEnglishwithDerekThompson \n\n If you have questions, observations, or ideas for future episodes, email us at PlainEnglish@Spotify.com.\n\n Host: Derek Thompson\n\n Guest: Nick Epley\n\n Producer: Devon Baroldi\n\n Additional Production Support: Ben Glicksman\n\n This episode is brought to you by Jira by Atlassian.\n\n Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+    "order": 12,
+    "priority": false,
+    "published": "2026-12-18T11:00:00+00:00",
+    "source": "Plain English with Derek Thompson",
+    "source_key": "podcast:Plain English with Derek Thompson",
+    "status": "failed",
+    "title": "Is Modern Life Making Us Antisocial? (Live!)"
+  },
   "pod:5cf3522b2dba0ddb": {
     "attempts": 3,
     "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/441/claritaspod.com/measure/prfx.byspotify.com/e/traffic.megaphone.fm/PRACTG8420002416.mp3",
@@ -782,7 +799,7 @@
     "title": "A New Pats Savior, the Feel-Good Browns, ‘I Play Rocky,’ and Guess the Lines With Cousin Sal"
   },
   "pod:918b435707070775": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://rss.art19.com/episodes/6f13c153-d0bf-4820-8cdb-47db7cdb8d4b.mp3?rss_browser=BAhJIhRNb3JuaW5nQnJpZWZpbmcGOgZFVA%3D%3D--9602291aeb4b1fa4f6f87d3638f774fd5d04c709",
     "duration": "02:25:34",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1207,7 +1224,7 @@
     "title": "Meme Stocks & Commission Free Earnings: Masters in Business with Vlad Tenev"
   },
   "pod:ec2418eebe296ab9": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT7704680787.mp3",
     "duration": "7600",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1545,6 +1562,23 @@
     "source_key": "website:Stratechery",
     "status": "failed",
     "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns"
+  },
+  "web:ab178b37d1eabfa3": {
+    "attempts": 1,
+    "audio": null,
+    "duration": "",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "web:ab178b37d1eabfa3",
+    "kind": "website",
+    "link": "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/",
+    "notes": "Sharp Tech is, for the first time, available on video. You have two ways you can watch it: on YouTube or Spotify.\n\n YouTube \n\n Spotify \n\n In addition, on Sunday there will be a subscriber-only episode on the subscriber-only feed; this week’s topics include debugging software, agents and personal finance, the “Why Not?” era, Sports worries, watches, movies, and more.\n\n If you haven’t yet added your subscriber feed to your podcast player, you can do so at sharptech.fm .\n\n We are going to send out these emails about new videos every week; if you don’t want to receive them, you can update your email preferences on Passport :\n\n Have a great weekend!",
+    "order": 0,
+    "priority": false,
+    "published": "2026-12-18T11:00:00+00:00",
+    "source": "Stratechery",
+    "source_key": "website:Stratechery",
+    "status": "failed",
+    "title": "Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats"
   },
   "web:b43ce9ac64cb7a11": {
     "attempts": 3,
