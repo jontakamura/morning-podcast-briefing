@@ -391,7 +391,7 @@
     "title": "Brad Gerstner & Geoffrey Canada - Raising the Floor for Every American Child - [Invest Like the Best, EP.501]"
   },
   "pod:4e8e34b7842658db": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://traffic.megaphone.fm/DSLLC1165527130.mp3",
     "duration": "2604",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -510,7 +510,7 @@
     "title": "#440 The Most Inspiring Autobiography I've Ever Read: Born of This Land: Chung Ju-yung"
   },
   "pod:5c6159abc90d8e44": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://traffic.megaphone.fm/GLT5368281068.mp3",
     "duration": "3811",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1581,7 +1581,7 @@
     "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns"
   },
   "web:ab178b37d1eabfa3": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": null,
     "duration": "",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1717,7 +1717,7 @@
     "title": "Nvidia Earnings; Office Convergence; OS Wars, AI Edition"
   },
   "web:df06840e89e06010": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": null,
     "duration": "",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
