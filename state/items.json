@@ -918,7 +918,7 @@
     "title": "CalPERS $250 Billion Private Equity Turnaround – Anton Orlich (EP.530)"
   },
   "pod:a6b6e25d8b3f39ca": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/5e5ba88f-622b-4b15-b87e-b524011de5f2/audio.mp3?utm_source=Podcast&in_playlist=5873a3cb-298f-40bc-b71f-ae2b0013000d",
     "duration": "3717",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
