@@ -391,7 +391,7 @@
     "title": "Brad Gerstner & Geoffrey Canada - Raising the Floor for Every American Child - [Invest Like the Best, EP.501]"
   },
   "pod:4e8e34b7842658db": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://traffic.megaphone.fm/DSLLC1165527130.mp3",
     "duration": "2604",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -916,6 +916,23 @@
     "source_key": "podcast:Capital Allocators – Inside the Institutional Investment Industry",
     "status": "failed",
     "title": "CalPERS $250 Billion Private Equity Turnaround – Anton Orlich (EP.530)"
+  },
+  "pod:a6b6e25d8b3f39ca": {
+    "attempts": 1,
+    "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/5e5ba88f-622b-4b15-b87e-b524011de5f2/audio.mp3?utm_source=Podcast&in_playlist=5873a3cb-298f-40bc-b71f-ae2b0013000d",
+    "duration": "3717",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:a6b6e25d8b3f39ca",
+    "kind": "podcast",
+    "link": "https://omny.fm/shows/masters-in-business/japans-trillion-dollar-asset-manager-masters-in-business-with-shawn-lytle",
+    "notes": "Barry speaks with Shawn Lytle, CEO of Nomura Asset Management International. They discuss his early career in sports management, leading Nomura's purchase of Macquarie, steering the firm as it nears $1 trillion in assets under management, and how working abroad compares to the US.\n See omnystudio.com/listener for privacy information.",
+    "order": 9,
+    "priority": false,
+    "published": "2026-12-18T22:00:00+00:00",
+    "source": "Masters in Business",
+    "source_key": "podcast:Masters in Business",
+    "status": "failed",
+    "title": "Japan's Trillion Dollar Asset Manager: Masters in Business with Shawn Lytle"
   },
   "pod:af01ad210b0bec32": {
     "attempts": 3,
@@ -1717,7 +1734,7 @@
     "title": "Nvidia Earnings; Office Convergence; OS Wars, AI Edition"
   },
   "web:df06840e89e06010": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": null,
     "duration": "",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
