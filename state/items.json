@@ -373,6 +373,23 @@
     "status": "failed",
     "title": "Why Gen Z Hates the Economy"
   },
+  "pod:4ccb00c53dec1555": {
+    "attempts": 1,
+    "audio": "https://traffic.megaphone.fm/SCIM4906611197.mp3",
+    "duration": "4297",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:4ccb00c53dec1555",
+    "kind": "podcast",
+    "link": "https://www.davidsenra.com/episode/mrbeast",
+    "notes": "Jimmy Donaldson, known as MrBeast, started making YouTube videos at 11. His main channel now reaches about 900 million people every 90 days, and his holding company, Beast Industries, employs 750 people. The episode was recorded inside the city Jimmy built in Greenville, North Carolina, to film season three of Beast Games. Jimmy explains why he records contestants with more than 1,000 cameras, what he learned from Walt Disney, and why he built Beast Land, a theme park where visitors compete. He describes how AI frees his team for creative work, why he will not make AI-generated videos, and why he records viewers' faces as they watch. He recounts three years spent removing child labor from his cacao supply chain in Ghana and Côte d'Ivoire, his late-night tours of Walmart, and the CEO hire that returned him to storytelling. Finally, he explains how he \"clones\" his best people, why only love for the work carries a founder through the first decade, and why each founder must find a way of working that fits.\n\n Show notes: https://www.davidsenra.com/episode/mrbeast \n\n Join newsletter: https://www.davidsenra.com/newsletter \n\n Made possible by \n\n Ramp: https://ramp.com \n\n AppLovin: https://applovin.com/senra \n\n WorkOS: https://workos.com \n\n Deel: https://deel.com/senra \n\n Chapters \n\n (00:00:00) Building an entire city to film Beast Games\n\n (00:03:15) Filming with more than 1,000 cameras\n\n (00:09:31) Lessons from Walt Disney and the vision for Beast Land\n\n (00:18:10) Using AI in the bu",
+    "order": 1,
+    "priority": true,
+    "published": "2026-12-20T09:00:00+00:00",
+    "source": "David Senra",
+    "source_key": "podcast:David Senra",
+    "status": "failed",
+    "title": "Inside the Mind of MrBeast"
+  },
   "pod:4e34cb11b8ccc162": {
     "attempts": 3,
     "audio": "https://traffic.megaphone.fm/CLS6783435309.mp3",
