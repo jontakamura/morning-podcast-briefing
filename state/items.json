@@ -374,7 +374,7 @@
     "title": "Why Gen Z Hates the Economy"
   },
   "pod:4ccb00c53dec1555": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://traffic.megaphone.fm/SCIM4906611197.mp3",
     "duration": "4297",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
