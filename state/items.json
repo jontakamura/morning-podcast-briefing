@@ -255,7 +255,7 @@
     "title": "Jensen Huang’s Downfall Is So Much More Than a Sex Scandal"
   },
   "pod:31a3e9c06f3609ee": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://traffic.libsyn.com/secure/tedseides/CA_-_2026_top_5_-_5_Scott_Kleinman_-_REPLAY_V2.mp3?dest-id=482814",
     "duration": "01:07:25",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -289,7 +289,7 @@
     "title": "How Bad Could the Nvidia Scandal Get? (Live!)"
   },
   "pod:3be8b32ef6ffe506": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/441/claritaspod.com/measure/prfx.byspotify.com/e/traffic.megaphone.fm/PRACTG4599289804.mp3",
     "duration": "6161",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -408,7 +408,7 @@
     "title": "Why Gen Z Hates the Economy"
   },
   "pod:4c265cfb25c272c6": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT5783618114.mp3",
     "duration": "6929",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1054,7 +1054,7 @@
     "title": "Wemby vs. Kareem, Miami’s Heat, Celts Panic, a Food Mailbag, and NFL Holiday Picks With Doc Rivers and Joe House"
   },
   "pod:b56b857a4298e646": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://traffic.libsyn.com/secure/tedseides/CA_-_2026_top_5_-_4_Kieran_Goodwin_-_REPLAY_V2.mp3?dest-id=482814",
     "duration": "46:08",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1411,7 +1411,7 @@
     "title": "Bill and Sal’s Pity Party, Burrow’s MVP Party, President Cousins, and Guess the Lines With Cousin Sal"
   },
   "pod:f8f9e7c99f8fd193": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://traffic.libsyn.com/secure/tedseides/CA_-_2026_Year_in_review_-_AUDIO_V1.mp3?dest-id=482814",
     "duration": "32:42",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1919,6 +1919,23 @@
     "source_key": "website:Stratechery",
     "status": "failed",
     "title": "AI Computers"
+  },
+  "web:f4e9ef7da1b6ca0e": {
+    "attempts": 1,
+    "audio": null,
+    "duration": "",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "web:f4e9ef7da1b6ca0e",
+    "kind": "website",
+    "link": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
+    "notes": "I think of my life, and Stratechery, in terms of seasons. The first few years were about making a name and starting a business; the next season was chronicling a specific period of tech — the Aggregators — and the third, defined by the establishment of Stratechery Interviews, was an acknowledgment of my changing place in the tech ecosystem.\n\n This year marks a new season. Tech is undergoing the most transformative change of my life, thanks to AI, and Stratechery — particularly Sharp Tech — is going big, starting with in-person video episodes .\n\n This is enabled by an expansion of the Stratechery business model to include sponsorship from Stripe ; I am incredibly energized by this new season, and very excited about everything we have planned for 2027.\n\n Here are the previous 13 Years in Review:\n\n 2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 \n\n This year Stratechery published 32 free Articles , 101 subscriber Updates , and 39 Interviews . Below is a summary of most of the Articles, Interviews, and a selection of my favorite Updates of the year.\n\n The Five Most-Viewed Articles \n\n The five most-viewed Articles on Stratechery according to page views:\n\n Who’s Afraid of Chinese Models? — Everyone is worried about Chinese models, but the frontier labs will be fine; we need to enable open U.S. alternatives. \n\n Obituaries — The demise of Jensen Huang was the end of a great many things, including Nvidia’s long-term prospects, the AI bubble, an",
+    "order": 0,
+    "priority": false,
+    "published": "2026-12-21T11:00:00+00:00",
+    "source": "Stratechery",
+    "source_key": "website:Stratechery",
+    "status": "failed",
+    "title": "The 2026 Stratechery Year in Review"
   },
   "web:ff82ab36b631b718": {
     "attempts": 3,
