@@ -255,7 +255,7 @@
     "title": "Jensen Huang’s Downfall Is So Much More Than a Sex Scandal"
   },
   "pod:31a3e9c06f3609ee": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://traffic.libsyn.com/secure/tedseides/CA_-_2026_top_5_-_5_Scott_Kleinman_-_REPLAY_V2.mp3?dest-id=482814",
     "duration": "01:07:25",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -289,7 +289,7 @@
     "title": "How Bad Could the Nvidia Scandal Get? (Live!)"
   },
   "pod:3be8b32ef6ffe506": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/441/claritaspod.com/measure/prfx.byspotify.com/e/traffic.megaphone.fm/PRACTG4599289804.mp3",
     "duration": "6161",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -408,7 +408,7 @@
     "title": "Why Gen Z Hates the Economy"
   },
   "pod:4c265cfb25c272c6": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT5783618114.mp3",
     "duration": "6929",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1054,7 +1054,7 @@
     "title": "Wemby vs. Kareem, Miami’s Heat, Celts Panic, a Food Mailbag, and NFL Holiday Picks With Doc Rivers and Joe House"
   },
   "pod:b56b857a4298e646": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://traffic.libsyn.com/secure/tedseides/CA_-_2026_top_5_-_4_Kieran_Goodwin_-_REPLAY_V2.mp3?dest-id=482814",
     "duration": "46:08",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1411,7 +1411,7 @@
     "title": "Bill and Sal’s Pity Party, Burrow’s MVP Party, President Cousins, and Guess the Lines With Cousin Sal"
   },
   "pod:f8f9e7c99f8fd193": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://traffic.libsyn.com/secure/tedseides/CA_-_2026_Year_in_review_-_AUDIO_V1.mp3?dest-id=482814",
     "duration": "32:42",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1921,7 +1921,7 @@
     "title": "AI Computers"
   },
   "web:f4e9ef7da1b6ca0e": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": null,
     "duration": "",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
