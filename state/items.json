@@ -34,7 +34,7 @@
     "title": "Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]"
   },
   "pod:03f90c3ccaf31aed": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/FSMI7639454155.mp3",
     "duration": "4901",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -714,7 +714,7 @@
     "title": "An NBA Power Poll, Wemby’s Shadow and Kings vs. Pelicans for the Dysfunction Title With Zach Lowe"
   },
   "pod:6e138a0743f4aeef": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://traffic.megaphone.fm/CLS8582811518.mp3",
     "duration": "4813",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -901,7 +901,7 @@
     "title": "A Deep Dive Into Palmer Luckey’s Bank | Jacob Hirshman, Erebor"
   },
   "pod:8b2b747a46724841": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/DTSOS7441790257.mp3",
     "duration": "3885",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1326,7 +1326,7 @@
     "title": "#890: Timeless Principles for Fast-Changing Times — Asymmetric Bets, Effectiveness Over Efficiency, Identity Diversification, and The Books I Keep Rereading"
   },
   "pod:d4198ba097db45f8": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://traffic.libsyn.com/secure/5057bd84-0fb6-475e-9100-0e0177505be2/TLAO_Nate_Simantov_ReleaseVersion.mp3?dest-id=5075260",
     "duration": "30:07",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1479,7 +1479,7 @@
     "title": "Bill and Sal’s Pity Party, Burrow’s MVP Party, President Cousins, and Guess the Lines With Cousin Sal"
   },
   "pod:f8343958ef6378ec": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://traffic.megaphone.fm/GLT4116814280.mp3",
     "duration": "4305",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1785,7 +1785,7 @@
     "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns"
   },
   "web:a0460de6e0cc28e7": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": null,
     "duration": "",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
