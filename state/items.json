@@ -33,6 +33,23 @@
     "status": "failed",
     "title": "Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]"
   },
+  "pod:03f90c3ccaf31aed": {
+    "attempts": 1,
+    "audio": "https://pdst.fm/e/traffic.megaphone.fm/FSMI7639454155.mp3",
+    "duration": "4901",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:03f90c3ccaf31aed",
+    "kind": "podcast",
+    "link": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/",
+    "notes": "For our last episode of the year, we're revisiting the best advice and lessons from 2026 to guide your thinking in the new year.\nIn this episode you’ll learn how to: \n\n Build a habit that sticks using the “two-minute rule” (James Clear, Author - Atomic Habits ) \n Create a winning culture of speed like Elon (Jon McNeill, Former Tesla President) \n Grow and maintain wealth through straightforward finances (Morgan Housel, Author - The Psychology of Money ) \n Use a panel of AI agents to strengthen decision-making (Tobi Lütke, CEO of Shopify) \n\n Learn More: https://fs.blog/knowledge-project-podcast/2026-year-in-review/ \n\n Enjoy!\n\n Links to Full Episodes:\n\n James Clear: How to Build Good Habits and Break Bad Ones \n Jon McNeill: How Elon Musk Solves Problems \n Dr. Giulia Enders: How to Repair and Nourish Your Gut \n Kaz Nejatian: The Price of Excellence Most People Won't Pay \n Dr. Gio Valiante: The Mindset that Unlocks Your Full Potential \n Ryan Serhant: How to Get People to Say Yes \n Morgan Housel: Wealth is What You Have Minus What You Want \n Tobi Lütke: The Skills AI Makes More Valuable \n\n -----\n\n Chapters: \n\n James Clear (Author, Atomic Habits )\n\n (00:00) Intro\n\n (00:32) Role of Identity in Habit Formation\n\n (03:11) The 2-Minute Rule that Helped a Man Lose 100lbs\n\n (05:28) How to Design Your Room for Success\n\n (08:50) Clever Hack for Reducing Screen Time\n\n Jon McNeill (Former President, Tesla)\n\n (09:47) How to Impress Elon Musk\n\n (12:01) Building Tesla’s Culture of Speed\n\n (13:24)",
+    "order": 16,
+    "priority": false,
+    "published": "2026-12-22T11:00:00+00:00",
+    "source": "The Knowledge Project",
+    "source_key": "podcast:The Knowledge Project",
+    "status": "failed",
+    "title": "Year In Review: The Knowledge Project"
+  },
   "pod:068d4d3e68a8a932": {
     "attempts": 3,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/FSMI7914124591.mp3",
@@ -696,6 +713,23 @@
     "status": "failed",
     "title": "An NBA Power Poll, Wemby’s Shadow and Kings vs. Pelicans for the Dysfunction Title With Zach Lowe"
   },
+  "pod:6e138a0743f4aeef": {
+    "attempts": 1,
+    "audio": "https://traffic.megaphone.fm/CLS8582811518.mp3",
+    "duration": "4813",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:6e138a0743f4aeef",
+    "kind": "podcast",
+    "link": "https://colossus.com/episode/human-watermarks/",
+    "notes": "My guest today is Jeremy Stern, the editor-in-chief of Colossus. Over lunch, he and I were trying to put into words what we could spend the next few decades studying together. The phrase he landed on was \"human excellence.\"\n\n When I asked him who best embodied that idea, he told me about David, a bomb technician from East Texas who served alongside him in the Army. David turned down every chance to become an officer so he could devote himself to his craft. We begin with that story and what Jeremy believes Leo Tolstoy could have learned from David.\n\n Later, I ask Jeremy what would make him proudest when he looks back on Colossus. He gives me two answers and says they're in conflict. He wants us to have chosen the people the world will still care about in 100 years. And he wants the stories to be so good that readers don't care who they're about.\n\n For Jeremy, it's because a great profile lets you spend time with two people, the subject and the writer. And if AI does the writing, you lose the person who keeps you coming back.\n\n I've loved working with Jeremy these past two years. I hope you enjoy his company as much as I do.\n\n For the full show notes, transcript, and links to mentioned content, check out the episode page ⁠⁠⁠⁠⁠⁠ here ⁠⁠⁠⁠⁠⁠ .\n\n ----- \n\n Become a Colossus member to get our quarterly print magazine and private audio experience, including exclusive profiles and early access to select episodes. Subscribe at ⁠⁠⁠⁠⁠⁠ ⁠colossus.com/subscribe⁠ ⁠⁠⁠⁠⁠⁠ .\n\n ----- \n\n ⁠⁠⁠⁠⁠⁠ ",
+    "order": 2,
+    "priority": true,
+    "published": "2026-12-22T13:00:00+00:00",
+    "source": "Invest Like the Best with Patrick O'Shaughnessy",
+    "source_key": "podcast:Invest Like the Best with Patrick O'Shaughnessy",
+    "status": "failed",
+    "title": "Jeremy Stern on Art, Culture, and Politics in the Shadow of AI - [Invest Like the Best, EP.506]"
+  },
   "pod:6f2941145be5d634": {
     "attempts": 3,
     "audio": "https://traffic.megaphone.fm/SCIM3652763348.mp3",
@@ -865,6 +899,23 @@
     "source_key": "podcast:David Senra",
     "status": "failed",
     "title": "A Deep Dive Into Palmer Luckey’s Bank | Jacob Hirshman, Erebor"
+  },
+  "pod:8b2b747a46724841": {
+    "attempts": 1,
+    "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/DTSOS7441790257.mp3",
+    "duration": "3885",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:8b2b747a46724841",
+    "kind": "podcast",
+    "link": "",
+    "notes": "Topics: \n\n (00:00:00) - Intro \n\n (00:05:36) - The universal plant translator \n\n (00:07:57) - Five generations of greenhouse growers \n\n (00:09:35) - Building and leaving Bloomscape \n\n (00:14:19) - From plant care struggles to cyborg botany \n\n (00:20:57) - Why external measurements fall short \n\n (00:24:02) - Finding co-founder Levon Kraus \n\n (00:26:31) - The planetary gardener vision \n\n (00:33:31) - The Bud and what the tech can see now \n\n (00:36:47) - What plants sense better than humans \n\n (00:43:14) - Writing to plants and a 2050 vision \n\n (00:47:33) - Untapped plant productivity at planetary scale \n\n (00:51:48) - Customers, team, and first deployment \n\n (00:57:29) - Technology and nature flourishing together \n\n (00:59:18) - Timing and breakthroughs that made it possible \n\n (01:03:10) - Where to follow along \n\n Links: \n\n Eric Jorgenson \n\n LinkedIn — https://www.linkedin.com/in/erjorgenson \n\n Twitter / X — https://x.com/EricJorgenson \n\n Website — https://www.ejorgenson.com/ \n\n Justin Mast on X - https://x.com/justinmast \n\n Justin Mast on LinkedIn - https://www.linkedin.com/in/justinmast \n\n Electric Plant Co - https://www.electricplant.co/ \n\n To support the costs of producing this podcast: \n\n >> Buy a copy of the Navalmanack: www.navalmanack.com/ \n\n >> Buy a copy of The Anthology of Balaji: https://balajianthology.com/ \n\n >> Buy a copy of The Book of Elon: https://www.elonmuskbook.org/ \n\n >> Sign up for my online course and community about building your Personal Leverage: http",
+    "order": 14,
+    "priority": false,
+    "published": "2026-12-22T14:08:00+00:00",
+    "source": "Smart Friends",
+    "source_key": "podcast:Smart Friends",
+    "status": "failed",
+    "title": "#108 The Man Who Talks to Plants: Justin Mast of Electric Plant Company"
   },
   "pod:8b65f6bc18aab5be": {
     "attempts": 3,
@@ -1274,6 +1325,23 @@
     "status": "failed",
     "title": "#890: Timeless Principles for Fast-Changing Times — Asymmetric Bets, Effectiveness Over Efficiency, Identity Diversification, and The Books I Keep Rereading"
   },
+  "pod:d4198ba097db45f8": {
+    "attempts": 1,
+    "audio": "https://traffic.libsyn.com/secure/5057bd84-0fb6-475e-9100-0e0177505be2/TLAO_Nate_Simantov_ReleaseVersion.mp3?dest-id=5075260",
+    "duration": "30:07",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:d4198ba097db45f8",
+    "kind": "podcast",
+    "link": "https://5057bd84-0fb6-475e-9100-0e0177505be2.libsyn.com/growing-bh-garage-doors-with-nate-simantov-ep301",
+    "notes": "In this episode of Think Like an Owner, host Alex Bridgeman talks with Nate Simantov, who started BH Garage Doors in Chicago in 2014 after a short ride-along training in Dallas. Nate recounts building the business from two or three leads a day to a full team of technicians and an office staff. The conversation covers the stress that forced him to start delegating, the daily numbers he now watches as an owner, and the custom CRM his team built in-house to replace off-the-shelf software.\n They discuss: - How Nate went from a $4,000 van and a handful of daily leads to a multi-technician operation - The customer call that convinced him he could no longer run everything himself - Why he prefers in-house technicians over subcontractors for controlling the schedule - How a former customer service rep built an inventory tracker, an incentive plan, and eventually a full CRM - Personalized follow-up messages based on a customer's specific door and parts, as an alternative to broad discount emails\n Garage door owners and other small service business operators will find practical takeaways here on delegation, scaling a team, and customizing software to fit how a business actually runs.\n Topics:\n (00:00:00) - Intro (00:01:03) - Learning the trade in Dallas (00:03:18) - From two leads a day to technicians (00:04:30) - What his Dallas mentor couldn't teach (00:07:32) - Why no gates or subcontractors (00:08:29) - The breaking point and building an office team (00:11:43) - Delegation and an o",
+    "order": 19,
+    "priority": false,
+    "published": "2026-12-22T11:00:00+00:00",
+    "source": "Think Like an Owner",
+    "source_key": "podcast:Think Like an Owner",
+    "status": "failed",
+    "title": "Growing BH Garage Doors with Nate Simantov - EP.301"
+  },
   "pod:e04415be3144879e": {
     "attempts": 3,
     "audio": "https://traffic.megaphone.fm/CLS4793797903.mp3",
@@ -1409,6 +1477,23 @@
     "source_key": "podcast:The Bill Simmons Podcast",
     "status": "failed",
     "title": "Bill and Sal’s Pity Party, Burrow’s MVP Party, President Cousins, and Guess the Lines With Cousin Sal"
+  },
+  "pod:f8343958ef6378ec": {
+    "attempts": 1,
+    "audio": "https://traffic.megaphone.fm/GLT4116814280.mp3",
+    "duration": "4305",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:f8343958ef6378ec",
+    "kind": "podcast",
+    "link": "",
+    "notes": "What is life? It’s one of the biggest questions in science, and one we still can’t fully answer. We do know that every living thing on Earth descended from some first form of life that emerged billions of years ago from a universe made entirely of non-living matter, but how exactly did that happen? And what exactly separates the living from the non-living?\n\n This week, Derek begins a three-part series exploring the biggest questions imaginable: What is life? What is consciousness? And what is reality? To kick it off, he talks with acclaimed writer Carl Zimmer, author of ‘Life’s Edge,’ about the mysteries surrounding the origins of life and how a universe that cannot think somehow produced creatures that can.\n\n If you have questions, observations, or ideas for future episodes, email us at PlainEnglish@Spotify.com.\n\n Host: Derek Thompson\n\n Guest: Carl Zimmer\n\n Producer: Devon Baroldi\n\n Social Producer: Christian Selden\n\n Additional Production Support: Ben Glicksman\n\n Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+    "order": 12,
+    "priority": false,
+    "published": "2026-12-22T11:00:00+00:00",
+    "source": "Plain English with Derek Thompson",
+    "source_key": "podcast:Plain English with Derek Thompson",
+    "status": "failed",
+    "title": "What Is the Origin of Life?"
   },
   "pod:f8f9e7c99f8fd193": {
     "attempts": 3,
@@ -1698,6 +1783,23 @@
     "source_key": "website:Stratechery",
     "status": "failed",
     "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns"
+  },
+  "web:a0460de6e0cc28e7": {
+    "attempts": 1,
+    "audio": null,
+    "duration": "",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "web:a0460de6e0cc28e7",
+    "kind": "website",
+    "link": "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/",
+    "notes": "Stratechery is on holiday from December 22, 2025 to January 2, 2026; the next Stratechery Update will be on Tuesday, January 5.\n\n In addition, Sharp Tech , Sharp China , and Dithering will all return the week of January 4. Greatest of All Talk and Asianometry will post through the holidays on a reduced schedule.\n\n The full Stratechery posting schedule is here .\n\n Merry Christmas and Happy New Year!",
+    "order": 0,
+    "priority": false,
+    "published": "2026-12-22T15:04:04+00:00",
+    "source": "Stratechery",
+    "source_key": "website:Stratechery",
+    "status": "failed",
+    "title": "Winter Break: December 22nd to January 4th"
   },
   "web:ab178b37d1eabfa3": {
     "attempts": 3,
