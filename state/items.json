@@ -34,7 +34,7 @@
     "title": "Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]"
   },
   "pod:03f90c3ccaf31aed": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/FSMI7639454155.mp3",
     "duration": "4901",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -134,6 +134,23 @@
     "source_key": "podcast:Think Like an Owner",
     "status": "failed",
     "title": "Group Purchasing in Roofing with Dylan McCabe - EP.298"
+  },
+  "pod:1e659961a438fc40": {
+    "attempts": 1,
+    "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT4057728864.mp3",
+    "duration": "6867",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:1e659961a438fc40",
+    "kind": "podcast",
+    "link": "",
+    "notes": "The Ringer’s Bill Simmons starts the pod by reacting to the Patriots stunning the Chiefs. Then, Kirk Goldsberry joins to talk about Luka Doncic’s shooting proficiency before diving into an NBA power poll.\n\n (0:00) Intro: Patriots-Chiefs thoughts\n\n (11:10) Luka’s shooting\n\n (25:44) Power Poll\n\n (25:52) Two Ping-Pong Balls, One Cup (Power Poll)\n\n (38:23) Trade Machine Warriors (Power Poll)\n\n (48:55) Come Back in a Month (Power Poll)\n\n (56:36) Holy F---ING HELL (Power Poll)\n\n (01:04:44) One Move Away … Maybe (Power Poll)\n\n (01:13:19) Officially Lingering (Power Poll)\n\n (01:22:04) Jack Twist Division (Power Poll)\n\n (01:25:14) Lurking (Power Poll)\n\n (01:34:47) The Contenders (Power Poll)\n\n (01:44:50) The Favorites (Power Poll)\n\n Host: Bill Simmons\n\n Guest: Kirk Goldsberry\n\n Producers: Chia Hao Tat and Eduardo Ocampo\n\n This episode is brought to you by State Farm. Create a Personalized Price Plan® today. https://www.statefarm.com/lp/football/ \n\n Roblox Kids accounts for ages 5 to 8, Select accounts for 9 to 15, so what they play stays age-appropriate as they get older. \n\n The Ringer is committed to responsible gaming. Please visit https://fanduel.com/playwithaplan to learn more about the resources and helplines. \n\n Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+    "order": 15,
+    "priority": false,
+    "published": "2026-12-22T22:30:00+00:00",
+    "source": "The Bill Simmons Podcast",
+    "source_key": "podcast:The Bill Simmons Podcast",
+    "status": "failed",
+    "title": "The Pats!!! Plus: An NBA Power Poll (First Trimester Edition) With Kirk Goldsberry."
   },
   "pod:1f90340ea68d44fd": {
     "attempts": 3,
@@ -714,7 +731,7 @@
     "title": "An NBA Power Poll, Wemby’s Shadow and Kings vs. Pelicans for the Dysfunction Title With Zach Lowe"
   },
   "pod:6e138a0743f4aeef": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://traffic.megaphone.fm/CLS8582811518.mp3",
     "duration": "4813",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -901,7 +918,7 @@
     "title": "A Deep Dive Into Palmer Luckey’s Bank | Jacob Hirshman, Erebor"
   },
   "pod:8b2b747a46724841": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/DTSOS7441790257.mp3",
     "duration": "3885",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1326,7 +1343,7 @@
     "title": "#890: Timeless Principles for Fast-Changing Times — Asymmetric Bets, Effectiveness Over Efficiency, Identity Diversification, and The Books I Keep Rereading"
   },
   "pod:d4198ba097db45f8": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://traffic.libsyn.com/secure/5057bd84-0fb6-475e-9100-0e0177505be2/TLAO_Nate_Simantov_ReleaseVersion.mp3?dest-id=5075260",
     "duration": "30:07",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1479,7 +1496,7 @@
     "title": "Bill and Sal’s Pity Party, Burrow’s MVP Party, President Cousins, and Guess the Lines With Cousin Sal"
   },
   "pod:f8343958ef6378ec": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://traffic.megaphone.fm/GLT4116814280.mp3",
     "duration": "4305",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1785,7 +1802,7 @@
     "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns"
   },
   "web:a0460de6e0cc28e7": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": null,
     "duration": "",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
