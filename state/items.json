@@ -67,6 +67,23 @@
     "status": "failed",
     "title": "Learning From Bezos, Jobs, and Spielberg | Bing Gordon"
   },
+  "pod:0be06fd464e4c3b7": {
+    "attempts": 1,
+    "audio": "https://traffic.megaphone.fm/SCIM1413843969.mp3",
+    "duration": "4128",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:0be06fd464e4c3b7",
+    "kind": "podcast",
+    "link": "https://www.davidsenra.com/episode/jordi-hays-john-coogan-tbpn",
+    "notes": "Jordi Hays and John Coogan are the co-hosts of TBPN , the three-hour daily live tech and business show that launched as Technology Brothers in late 2024 and grew to a million clip views a day within months, hosting 1,000 guests in its first year. They explain why they traded wrinkled T-shirts for 1980s Wall Street suits, why names matter, and why they rebranded to TBPN so they could interview anonymous X posters and public company CEOs alike. They break down their $2,500 helicopter launch video, running fake ads before they had sponsors, and the power of building a \"meta story\" around a show. Jordi details how his decade at Branded Native shaped TBPN's annual sponsorship model and unskippable 15-second ads, while John explains price discrimination through Doug DeMuro's Cars & Bids and their Formula 1 approach to ad inventory. Finally, they discuss the media barbell strategy, why live chat makes the recorded show better, why some investors should avoid podcasts altogether, and why their friendship guarantees they will still be doing this in 10 years.\n\n Show notes: https://www.davidsenra.com/episode/jordi-hays-john-coogan-tbpn \n\n Join newsletter: https://www.davidsenra.com/newsletter \n\n Made possible by \n\n Ramp: https://ramp.com \n\n Deel: https://deel.com/senra \n\n AppLovin: https://applovin.com/senra \n\n ChatGPT Dot: https://chatgpt.com/dot \n\n Chapters \n\n (00:00:00) Starting Technology Brothers in wrinkled T-shirts\n\n (00:02:55) Why they rebranded from Technology Brothers to TBPN\n",
+    "order": 1,
+    "priority": true,
+    "published": "2026-12-23T09:00:00+00:00",
+    "source": "David Senra",
+    "source_key": "podcast:David Senra",
+    "status": "failed",
+    "title": "A Media & Marketing Masterclass | Jordi Hays & John Coogan, TBPN"
+  },
   "pod:0e11716dcda08142": {
     "attempts": 3,
     "audio": "https://rss.art19.com/episodes/998ca052-7244-44c4-8eb7-5bc635667572.mp3?rss_browser=BAhJIhRNb3JuaW5nQnJpZWZpbmcGOgZFVA%3D%3D--9602291aeb4b1fa4f6f87d3638f774fd5d04c709",
@@ -136,7 +153,7 @@
     "title": "Group Purchasing in Roofing with Dylan McCabe - EP.298"
   },
   "pod:1e659961a438fc40": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT4057728864.mp3",
     "duration": "6867",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
