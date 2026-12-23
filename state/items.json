@@ -68,7 +68,7 @@
     "title": "Learning From Bezos, Jobs, and Spielberg | Bing Gordon"
   },
   "pod:0be06fd464e4c3b7": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://traffic.megaphone.fm/SCIM1413843969.mp3",
     "duration": "4128",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
