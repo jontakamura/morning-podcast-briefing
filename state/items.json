@@ -696,6 +696,23 @@
     "status": "failed",
     "title": "Evolution of Digital Assets at Grayscale – Peter Mintzberg (EP.528)"
   },
+  "pod:6068142bcec553ed": {
+    "attempts": 1,
+    "audio": "https://traffic.megaphone.fm/DSLLC8465743687.mp3",
+    "duration": "2064",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:6068142bcec553ed",
+    "kind": "podcast",
+    "link": "",
+    "notes": "The Life of Jesus as told in the book Jesus: A Biography of a Believer by Paul Johnson. \n\n This episode was originally published on Christmas Eve 2023.",
+    "order": 0,
+    "priority": true,
+    "published": "2026-12-24T16:52:00+00:00",
+    "source": "Founders",
+    "source_key": "podcast:Founders",
+    "status": "failed",
+    "title": "The Life of Jesus"
+  },
   "pod:652e6ec1142937a1": {
     "attempts": 3,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT2384084815.mp3",
@@ -782,7 +799,7 @@
     "title": "The Future of Software & The Power Of One Person | DHH & Tobi Lütke"
   },
   "pod:6f79e7a31c8ff042": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT8599856121.mp3",
     "duration": "6005",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1275,7 +1292,7 @@
     "title": "Inside LP-GP Relationships from Siblings – Dan Rasmussen and Lisa Murray (EP.532)"
   },
   "pod:c0d2dd56b166a5b9": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/b4fcd1df-5e54-431a-a8a4-b52901583306/audio.mp3?utm_source=Podcast&in_playlist=5873a3cb-298f-40bc-b71f-ae2b0013000d",
     "duration": "1117",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1309,7 +1326,7 @@
     "title": "Part 2: A Rams Funeral, Why Rodgers Lost, the Dumbass Kings, the Mailbag, Plus Week 13 Picks With Tom Pelissero and Joe House"
   },
   "pod:c3f92e60d54fab41": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://www.podtrac.com/pts/redirect.mp3/traffic.megaphone.fm/CLS7560741365.mp3",
     "duration": "4151",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
