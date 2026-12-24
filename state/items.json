@@ -782,7 +782,7 @@
     "title": "The Future of Software & The Power Of One Person | DHH & Tobi Lütke"
   },
   "pod:6f79e7a31c8ff042": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT8599856121.mp3",
     "duration": "6005",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1275,7 +1275,7 @@
     "title": "Inside LP-GP Relationships from Siblings – Dan Rasmussen and Lisa Murray (EP.532)"
   },
   "pod:c0d2dd56b166a5b9": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/b4fcd1df-5e54-431a-a8a4-b52901583306/audio.mp3?utm_source=Podcast&in_playlist=5873a3cb-298f-40bc-b71f-ae2b0013000d",
     "duration": "1117",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1307,6 +1307,23 @@
     "source_key": "podcast:The Bill Simmons Podcast",
     "status": "failed",
     "title": "Part 2: A Rams Funeral, Why Rodgers Lost, the Dumbass Kings, the Mailbag, Plus Week 13 Picks With Tom Pelissero and Joe House"
+  },
+  "pod:c3f92e60d54fab41": {
+    "attempts": 1,
+    "audio": "https://www.podtrac.com/pts/redirect.mp3/traffic.megaphone.fm/CLS7560741365.mp3",
+    "duration": "4151",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:c3f92e60d54fab41",
+    "kind": "podcast",
+    "link": "https://colossus.com/episode/david-v-goliath/",
+    "notes": "Today we are breaking down Nubank with its founder and CEO, David Vélez . \n\n Nubank is the largest digital bank in Latin America, with 143 million customers across Brazil, Mexico and Colombia, and 65 percent of Brazilian adults now bank with it. This is Patrick O'Shaughnessy's conversation with David, which first ran on Invest Like the Best on October 13.\n\n David explains why he thinks banking is still in its Blockbuster era, with about 90 percent of a 10 trillion dollar industry still running through branches. He walks through why Nubank's cost to serve a customer is about 3 percent of an incumbent bank's, how a 20 dollar credit line became the first credit card for 30 million people, and why he is now taking the company into the US. Patrick also asks him for the bear case, which is that Nubank runs out of Brazilians.\n\n A few things have happened since this first aired. In November, Nubank reported record third quarter revenue of $6.3B and record net income of $1.1B. On December 8, it held its first investor day. Management laid out illustrative 2031 targets that include a return on equity above 40 percent, said profits in Brazil could more than double over five years, and authorized a new 2 billion dollar buyback. The US business now has customers in all 50 states, and the stablecoin account David describes is live in 37 countries.\n\n Please enjoy Patrick's conversation with David Vélez.\n\n For the full show notes, transcript, and links to mentioned content, check out the epi",
+    "order": 5,
+    "priority": false,
+    "published": "2026-12-24T09:00:00+00:00",
+    "source": "Business Breakdowns",
+    "source_key": "podcast:Business Breakdowns",
+    "status": "failed",
+    "title": "Nubank: Coming to America - [Business Breakdowns, EP.250]"
   },
   "pod:c4a4e2db0e039cdf": {
     "attempts": 3,
