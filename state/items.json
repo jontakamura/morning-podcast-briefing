@@ -697,7 +697,7 @@
     "title": "Evolution of Digital Assets at Grayscale – Peter Mintzberg (EP.528)"
   },
   "pod:6068142bcec553ed": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://traffic.megaphone.fm/DSLLC8465743687.mp3",
     "duration": "2064",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1326,7 +1326,7 @@
     "title": "Part 2: A Rams Funeral, Why Rodgers Lost, the Dumbass Kings, the Mailbag, Plus Week 13 Picks With Tom Pelissero and Joe House"
   },
   "pod:c3f92e60d54fab41": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://www.podtrac.com/pts/redirect.mp3/traffic.megaphone.fm/CLS7560741365.mp3",
     "duration": "4151",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
