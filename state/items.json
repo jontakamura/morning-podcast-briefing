@@ -697,7 +697,7 @@
     "title": "Evolution of Digital Assets at Grayscale – Peter Mintzberg (EP.528)"
   },
   "pod:6068142bcec553ed": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://traffic.megaphone.fm/DSLLC8465743687.mp3",
     "duration": "2064",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
