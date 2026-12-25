@@ -917,6 +917,23 @@
     "status": "failed",
     "title": "Why Everything Is Breaking All at Once"
   },
+  "pod:7e0b877e27cc0966": {
+    "attempts": 1,
+    "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/b7bd211d-738b-4bbd-8c4c-b52a010270bb/audio.mp3?utm_source=Podcast&in_playlist=5873a3cb-298f-40bc-b71f-ae2b0013000d",
+    "duration": "3707",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:7e0b877e27cc0966",
+    "kind": "podcast",
+    "link": "https://omny.fm/shows/masters-in-business/compounding-and-the-long-game-masters-in-business-with-charles-ellis",
+    "notes": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of 'Great American Investments: A History of the Bold Initiatives that Shaped a Nation.' They discuss the payoffs of American's biggest public investments, why most people over-estimate their own talents, and the power of long-horizon discipline and compounding over active management.\n See omnystudio.com/listener for privacy information.",
+    "order": 9,
+    "priority": false,
+    "published": "2026-12-25T10:00:00+00:00",
+    "source": "Masters in Business",
+    "source_key": "podcast:Masters in Business",
+    "status": "failed",
+    "title": "Compounding and the Long Game: Masters in Business with Charles Ellis"
+  },
   "pod:832b9b336e4560e5": {
     "attempts": 3,
     "audio": "https://traffic.megaphone.fm/GLT4781945301.mp3",
