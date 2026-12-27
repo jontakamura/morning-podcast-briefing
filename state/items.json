@@ -356,6 +356,23 @@
     "status": "failed",
     "title": "Why Getting Steeper Could Transform Your Short Game w/ Joe Mayo"
   },
+  "pod:3f66b3d5dd792337": {
+    "attempts": 1,
+    "audio": "https://traffic.megaphone.fm/SCIM7244482943.mp3",
+    "duration": "4166",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:3f66b3d5dd792337",
+    "kind": "podcast",
+    "link": "https://www.davidsenra.com/episode/bret-taylor",
+    "notes": "Bret Taylor is the co-founder and CEO of Sierra , which builds AI agents that talk directly to a company's customers, and the chairman of OpenAI. Sierra works with half the Fortune 50, and its agents are originating billions of dollars in home loans. Bret explains why he has never met a pessimistic entrepreneur and why AI removes the gatekeepers between an idea and the world. He recounts becoming CTO of Facebook at 29, struggling in the job, and getting the blunt feedback from Sheryl Sandberg that taught him to let go of his identity as a technologist. He describes meeting a Microsoft employee who still believed Windows Phone would overtake Android, and why growing companies stop hearing the truth from customers. He argues that an AI agent will become every company's digital front door, and that AI will take a long time to spread through society. Finally, he shares why starting a company alone is so lonely, why \"there's no hack\" to building an Amazon-scale business, and why he hopes Sierra, his third company, outlives him and his co-founder, Clay Bavor.\n\n Show notes: https://www.davidsenra.com/episode/bret-taylor \n\n Made possible by \n\n Ramp: https://ramp.com \n\n Deel: https://deel.com/senra \n\n AppLovin: https://applovin.com/senra \n\n ChatGPT Dot: https://chatgpt.com/dots \n\n Chapters \n\n (00:00:00) \"I've literally never met a pessimistic entrepreneur\"\n\n (00:04:52) Why Tobi Lütke is a true first principles thinker\n\n (00:13:28) Letting go of your identity to avoid plateauing\n\n (00:",
+    "order": 1,
+    "priority": true,
+    "published": "2026-12-27T09:00:00+00:00",
+    "source": "David Senra",
+    "source_key": "podcast:David Senra",
+    "status": "failed",
+    "title": "How to Compete & Win in the Age of AI | Bret Taylor, Sierra"
+  },
   "pod:40718b2b1037ba10": {
     "attempts": 3,
     "audio": "https://traffic.megaphone.fm/SCIM8086447883.mp3",
