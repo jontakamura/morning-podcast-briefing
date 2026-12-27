@@ -357,7 +357,7 @@
     "title": "Why Getting Steeper Could Transform Your Short Game w/ Joe Mayo"
   },
   "pod:3f66b3d5dd792337": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://traffic.megaphone.fm/SCIM7244482943.mp3",
     "duration": "4166",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
