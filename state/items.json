@@ -237,6 +237,23 @@
     "status": "failed",
     "title": "Single-Manager Hedge Funds, Pod Shops, and the Age of AI – Paul Enright (EP.527)"
   },
+  "pod:216cb3a1cdaa469f": {
+    "attempts": 1,
+    "audio": "https://traffic.libsyn.com/secure/tedseides/CA_-_2026_top_5_-_3_Paul_Enright_-_REPLAY_V1.mp3?dest-id=482814",
+    "duration": "47:44",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:216cb3a1cdaa469f",
+    "kind": "podcast",
+    "link": "https://tedseides.libsyn.com/top-5-of-2026-3-paul-enright",
+    "notes": "We're counting down the top 5 episodes of 2026. Coming in at #3 is Paul Enright. Paul spent most of his investing career at Viking, retired, went back as Chairman of Fundamental Equities for Jain Global, and recently retired again. He offers frameworks on equity investing from inside both fundamental and multi-manager pod shops and on how AI is changing equity research. AlphaSense free trial for Capital Allocators listeners. Learn more about Juniper Square here . Learn More Follow Ted on Twitter at @tseides or LinkedIn Subscribe to the mailing list Access Transcript with Premium Membership",
+    "order": 6,
+    "priority": false,
+    "published": "2026-12-28T09:00:00+00:00",
+    "source": "Capital Allocators – Inside the Institutional Investment Industry",
+    "source_key": "podcast:Capital Allocators – Inside the Institutional Investment Industry",
+    "status": "failed",
+    "title": "Top 5 of 2026: #3: Paul Enright"
+  },
   "pod:2249cb26be0ec7bc": {
     "attempts": 3,
     "audio": "https://traffic.megaphone.fm/CLS5759445410.mp3",
@@ -1443,6 +1460,23 @@
     "source_key": "podcast:Acquired",
     "status": "failed",
     "title": "LEGO"
+  },
+  "pod:ce2ff4857a78cffa": {
+    "attempts": 1,
+    "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT7286075899.mp3",
+    "duration": "6311",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:ce2ff4857a78cffa",
+    "kind": "podcast",
+    "link": "",
+    "notes": "The Ringer’s Bill Simmons and Cousin Sal react to Jaguars-Cowboys on ‘SNF’ before discussing the worst QBs of the NFL season and recapping the Week 16 matchups. Then, they Guess the Lines for Week 17 and end with Parent Corner.\n\n (0:00) Intro\n\n (1:09) Jaguars-Cowboys\n\n (12:55) Worst QBs of the season\n\n (31:04) 49ers-Chiefs and Cross-off Teams\n\n (45:21) Chargers-Dolphins, Panthers-Steelers\n\n (54:31) Browns-Ravens, Patriots-Jets\n\n (01:02:34) Commanders-Vikings, Packers-Bears\n\n (01:06:34) Rams-Seahawks, Bills-Broncos\n\n (01:13:13) Guess the Lines, Week 17\n\n (01:29:14) Parent Corner\n\n (01:35:54) NBA Catch-up\n\n Host: Bill Simmons\n\n Guest: Cousin Sal\n\n Producers: Chia Hao Tat, Eduardo Ocampo, and Chris Wohlers\n\n This episode is brought to you by State Farm. Create a Personalized Price Plan® today. https://www.statefarm.com/lp/football/ \n\n Roblox Kids accounts for ages 5 to 8, Select accounts for 9 to 15, so what they play stays age-appropriate as they get older. \n\n The Ringer is committed to responsible gaming. Please visit https://fanduel.com/playwithaplan to learn more about the resources and helplines. \n\n Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+    "order": 15,
+    "priority": false,
+    "published": "2026-12-28T08:06:00+00:00",
+    "source": "The Bill Simmons Podcast",
+    "source_key": "podcast:The Bill Simmons Podcast",
+    "status": "failed",
+    "title": "2026’s QB Poop-ocalypse, Purdy Vs. Josh, Pittsburgh Vs. Klondike Mike, Minnesota Vs. Suffering, and Guess the Lines With Cousin Sal"
   },
   "pod:d1364e03c1f21739": {
     "attempts": 3,
