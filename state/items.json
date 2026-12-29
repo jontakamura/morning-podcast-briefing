@@ -238,7 +238,7 @@
     "title": "Single-Manager Hedge Funds, Pod Shops, and the Age of AI – Paul Enright (EP.527)"
   },
   "pod:216cb3a1cdaa469f": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://traffic.libsyn.com/secure/tedseides/CA_-_2026_top_5_-_3_Paul_Enright_-_REPLAY_V1.mp3?dest-id=482814",
     "duration": "47:44",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1462,7 +1462,7 @@
     "title": "LEGO"
   },
   "pod:ce2ff4857a78cffa": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT7286075899.mp3",
     "duration": "6311",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
