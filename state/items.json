@@ -577,6 +577,23 @@
     "status": "failed",
     "title": "#893: A Single-Day Treatment That Eliminated My Anxiety for ~4 Months — Dr. Jonathan Downar on The Future of Treating (and Possibly Preventing) Depression, Anxiety, and More"
   },
+  "pod:542cd0cda43cd1f0": {
+    "attempts": 1,
+    "audio": "https://traffic.libsyn.com/secure/5057bd84-0fb6-475e-9100-0e0177505be2/TLAO_Tanner_Dickeson_Release.mp3?dest-id=5075260",
+    "duration": "31:27",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:542cd0cda43cd1f0",
+    "kind": "podcast",
+    "link": "https://5057bd84-0fb6-475e-9100-0e0177505be2.libsyn.com/tanner-dickeson-making-a-mark-on-the-family-business-ep302",
+    "notes": "In this episode of Think Like an Owner, host Alex Bridgeman talks with Tanner Dickeson, who recently bought out his father to run Bob's Garage Doors, the Lewiston, Idaho company his grandfather started in 1968. Tanner traces the business from a one-man operation to a full company serving a two-hour radius, and explains how he plans to keep it from stagnating after taking over. The conversation also covers how customer service, warranties, and local reputation have kept the shop growing for nearly 60 years.\n They discuss: - How Bob's Garage Doors grew from a one-truck operation in 1968 to a multi-technician company - Why Tanner hired a sales manager early on to add proactive selling to a historically reactive business - How environment and door usage determine whether commercial customers need monthly, bimonthly, or six-month service plans - The logistics, staffing, and revenue goals behind opening a second location near Coeur d'Alene and Spokane - Why backing contractors on warranty issues and offering five-year install warranties protects long-term relationships\n This episode of Think Like an Owner offers practical takeaways for trades business owners, especially those navigating a family succession or planning their first expansion.\n Topics:\n (00:00:00) - Intro (00:01:39) - Three generations of Bob's Garage Doors (00:03:49) - Changes since taking over (00:05:44) - Team makeup and service-install split (00:06:41) - Service area and market reach (00:07:57) - Service vs. insta",
+    "order": 19,
+    "priority": false,
+    "published": "2026-12-29T11:00:00+00:00",
+    "source": "Think Like an Owner",
+    "source_key": "podcast:Think Like an Owner",
+    "status": "failed",
+    "title": "Tanner Dickeson - Making a Mark on the Family Business - EP.302"
+  },
   "pod:54d742804134b41b": {
     "attempts": 3,
     "audio": "https://traffic.megaphone.fm/SCIM9493792309.mp3",
@@ -763,6 +780,23 @@
     "source_key": "podcast:The Bill Simmons Podcast",
     "status": "failed",
     "title": "The Mega-Mailbag, Worst Wizards Contracts, Why Truffles Suck, Niners-Vikings and Week 11 Picks With Joe House and Tom Pelissero"
+  },
+  "pod:66e22c06653f1955": {
+    "attempts": 1,
+    "audio": "https://episodes.captivate.fm/episode/a516ea9a-f236-4c6b-8fbe-f92c55a1cd9d.mp3",
+    "duration": "01:08:42",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:66e22c06653f1955",
+    "kind": "podcast",
+    "link": "https://capitalallocators.com",
+    "notes": "We're counting down the top 5 episodes of 2026. At #2, it's Gavin Baker from Atreides. Gavin is a leader in the hottest sector of investing. Rather than dive into AI, we focused on Gavin as a person, the research process, portfolio construction, and running a crossover firm.\n\n AlphaSense free trial for Capital Allocators listeners.\n\n Learn more about Juniper Square here .\n\n Learn More \n Follow Ted on Twitter at @tseides or LinkedIn \n Subscribe to the mailing list \n Access Transcript with Premium Membership",
+    "order": 6,
+    "priority": false,
+    "published": "2026-12-29T09:00:00+00:00",
+    "source": "Capital Allocators – Inside the Institutional Investment Industry",
+    "source_key": "podcast:Capital Allocators – Inside the Institutional Investment Industry",
+    "status": "failed",
+    "title": "Top 5 of 2026: #2: Gavin Baker"
   },
   "pod:67d9798d8c1ce381": {
     "attempts": 3,
@@ -1342,6 +1376,23 @@
     "status": "failed",
     "title": "Inside LP-GP Relationships from Siblings – Dan Rasmussen and Lisa Murray (EP.532)"
   },
+  "pod:c030a607f5d526f4": {
+    "attempts": 1,
+    "audio": "https://traffic.megaphone.fm/GLT3132276003.mp3",
+    "duration": "4025",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:c030a607f5d526f4",
+    "kind": "podcast",
+    "link": "",
+    "notes": "What exactly is consciousness? It’s the one thing we experience more directly than anything else, yet science still can’t explain what it is or where it comes from. In today’s episode, Derek talks with acclaimed science writer Michael Pollan about which unexpected creatures might experience consciousness, the limits of neuroscience, and what it means to experience the world as another living being.\n\n Subscribe to our YouTube channel here:\n https://www.youtube.com/@PlainEnglishwithDerekThompson \n\n If you have questions, observations, or ideas for future episodes, email us at PlainEnglish@Spotify.com .\n\n Host: Derek Thompson\n\n Guest: Michael Pollan\n\n Producer: Devon Baroldi\n\n Additional Production Support: Ben Glicksman\n\n Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+    "order": 12,
+    "priority": false,
+    "published": "2026-12-29T11:00:00+00:00",
+    "source": "Plain English with Derek Thompson",
+    "source_key": "podcast:Plain English with Derek Thompson",
+    "status": "failed",
+    "title": "Why Can’t We Define Consciousness?"
+  },
   "pod:c0d2dd56b166a5b9": {
     "attempts": 3,
     "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/b4fcd1df-5e54-431a-a8a4-b52901583306/audio.mp3?utm_source=Podcast&in_playlist=5873a3cb-298f-40bc-b71f-ae2b0013000d",
@@ -1477,6 +1528,23 @@
     "source_key": "podcast:The Bill Simmons Podcast",
     "status": "failed",
     "title": "2026’s QB Poop-ocalypse, Purdy Vs. Josh, Pittsburgh Vs. Klondike Mike, Minnesota Vs. Suffering, and Guess the Lines With Cousin Sal"
+  },
+  "pod:d0451e34ae4a02d9": {
+    "attempts": 1,
+    "audio": "https://traffic.megaphone.fm/CLS5739266872.mp3",
+    "duration": "4392",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:d0451e34ae4a02d9",
+    "kind": "podcast",
+    "link": "https://colossus.com/episode/return-on-ideas/",
+    "notes": "Max Levchin is the CEO of Affirm, which he founded to build a more honest financial product. A bank executive warned him it wouldn't work, but 15 years later, Affirm has issued about $200 billion in loans and still hasn't charged a late fee.\n\n He got the idea from his credit score, which was still suffering from payments he'd missed as a teenager, years after the sale of PayPal had made him wealthy. When he looked into why, he saw a lending industry betting against its customers, and he's been trying to fix it ever since.\n\n By his own math, he should've started two more companies by now, but he keeps finding new ideas to get excited about at Affirm. The ones too risky or too weird for everyone else go to a dozen volunteer engineers he calls the company's Navy SEALs.\n\n Max says he only knows one trick for inspiring others to take that kind of risk, and it goes back to why PayPal loved hiring people who already planned to leave and start a company. We also get into what holds most would-be founders back, and why he thinks AI could change that.\n\n Please enjoy my conversation with Max Levchin.\n\n For the full show notes, transcript, and links to mentioned content, check out the episode page ⁠⁠⁠⁠⁠⁠ here ⁠⁠⁠⁠⁠⁠ .\n\n ----- \n\n Become a Colossus member to get our quarterly print magazine and private audio experience, including exclusive profiles and early access to select episodes. Subscribe at ⁠⁠⁠⁠⁠⁠ ⁠colossus.com/subscribe⁠ ⁠⁠⁠⁠⁠⁠ .\n\n ----- \n\n ⁠⁠⁠⁠⁠⁠ ⁠Ramp’s⁠ ⁠⁠⁠⁠⁠⁠ mission is to help",
+    "order": 2,
+    "priority": true,
+    "published": "2026-12-29T13:00:00+00:00",
+    "source": "Invest Like the Best with Patrick O'Shaughnessy",
+    "source_key": "podcast:Invest Like the Best with Patrick O'Shaughnessy",
+    "status": "failed",
+    "title": "Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]"
   },
   "pod:d1364e03c1f21739": {
     "attempts": 3,
@@ -1647,6 +1715,23 @@
     "source_key": "podcast:The Bill Simmons Podcast",
     "status": "failed",
     "title": "Bill and Sal’s Pity Party, Burrow’s MVP Party, President Cousins, and Guess the Lines With Cousin Sal"
+  },
+  "pod:f23a15b6fc592de4": {
+    "attempts": 1,
+    "audio": "https://episodes.captivate.fm/episode/79e93649-ed52-4b20-a40a-a75d5b2483d2.mp3",
+    "duration": "47:44",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:f23a15b6fc592de4",
+    "kind": "podcast",
+    "link": "https://capitalallocators.com",
+    "notes": "We're counting down the top 5 episodes of 2026. Coming in at #3 is Paul Enright. Paul spent most of his investing career at Viking, retired, went back as Chairman of Fundamental Equities for Jain Global, and recently retired again. He offers frameworks on equity investing from inside both fundamental and multi-manager pod shops and on how AI is changing equity research.\n\n AlphaSense free trial for Capital Allocators listeners.\n\n Learn more about Juniper Square here .\n\n Learn More \n Follow Ted on Twitter at @tseides or LinkedIn \n Subscribe to the mailing list \n Access Transcript with Premium Membership",
+    "order": 6,
+    "priority": false,
+    "published": "2026-12-28T09:00:00+00:00",
+    "source": "Capital Allocators – Inside the Institutional Investment Industry",
+    "source_key": "podcast:Capital Allocators – Inside the Institutional Investment Industry",
+    "status": "failed",
+    "title": "Top 5 of 2026: #3: Paul Enright"
   },
   "pod:f8343958ef6378ec": {
     "attempts": 3,
