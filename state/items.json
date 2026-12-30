@@ -764,6 +764,23 @@
     "status": "failed",
     "title": "The Life of Jesus"
   },
+  "pod:629251ab68486d51": {
+    "attempts": 1,
+    "audio": "https://episodes.captivate.fm/episode/0137fee7-d423-4239-a9d5-1a1607f95c3d.mp3",
+    "duration": "01:01:47",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:629251ab68486d51",
+    "kind": "podcast",
+    "link": "https://capitalallocators.com",
+    "notes": "We're counting down the top 5 episodes of 2026. Our most popular episode of 2026 is Bobby Jain, CEO of Jain Global. We discuss the design of Bobby's pod shop, risk management, and the competition for talent. Our conversation occurred a few months before Bobby folded his firm into his largest competitor, Millennium.\n\n AlphaSense free trial for Capital Allocators listeners.\n\n Learn more about Juniper Square here .\n\n Learn More \n Follow Ted on Twitter at @tseides or LinkedIn \n Subscribe to the mailing list \n Access Transcript with Premium Membership",
+    "order": 6,
+    "priority": false,
+    "published": "2026-12-30T09:00:00+00:00",
+    "source": "Capital Allocators – Inside the Institutional Investment Industry",
+    "source_key": "podcast:Capital Allocators – Inside the Institutional Investment Industry",
+    "status": "failed",
+    "title": "Top 5 of 2026: #1: Bobby Jain"
+  },
   "pod:652e6ec1142937a1": {
     "attempts": 3,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT2384084815.mp3",
@@ -1001,6 +1018,23 @@
     "source_key": "podcast:Masters in Business",
     "status": "failed",
     "title": "Compounding and the Long Game: Masters in Business with Charles Ellis"
+  },
+  "pod:7ea9cb7004d77d01": {
+    "attempts": 1,
+    "audio": "https://www.podtrac.com/pts/redirect.mp3/traffic.megaphone.fm/CLS2191676088.mp3",
+    "duration": "3445",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:7ea9cb7004d77d01",
+    "kind": "podcast",
+    "link": "https://colossus.com/episode/building-investing-superintelligence/",
+    "notes": "Today we are breaking down Rogo with its co-founder and CEO, Gabe Stengel . Rogo builds AI for investment banks and investment firms, and Gabe says the models can now do most of what a junior banker does. This is Patrick O'Shaughnessy's conversation with Gabe, which first ran on Invest Like the Best on September 22.\n\n Gabe explains why Rogo started with dealmakers at large banks instead of public equity investors, and why he thinks the hard part is plumbing and not model intelligence. He walks through how Rogo competes with Anthropic and OpenAI by building what the labs won't, like data rooms and compliance systems. He also explains why he wants to move from charging per seat to charging for outcomes, and tells the story of 40 investors passing on the Series A.\n\n Since this first aired, Rogo has raised 400 million dollars at a 3.75 billion dollar valuation and passed 100 million dollars in annual recurring revenue. In December, Bloomberg also reported that Rogo's gross margin was negative 167 percent at the end of the third quarter because of what it pays the AI labs for compute, and that the company expects positive margins in early 2027. Gabe and Patrick talk about both the cost of the models and how Rogo prices its product in this conversation.\n\n Please enjoy this breakdown of Rogo.\n\n For the full show notes, transcript, and links to mentioned content, check out the episode page here .\n\n ----- \n\n Become a Colossus member to get our quarterly print magazine and private audi",
+    "order": 5,
+    "priority": false,
+    "published": "2026-12-30T11:00:00+00:00",
+    "source": "Business Breakdowns",
+    "source_key": "podcast:Business Breakdowns",
+    "status": "failed",
+    "title": "Rogo: Investing Superintelligence - [Business Breakdowns, EP.251]"
   },
   "pod:832b9b336e4560e5": {
     "attempts": 3,
@@ -1460,6 +1494,23 @@
     "source_key": "podcast:Masters in Business",
     "status": "failed",
     "title": "Adjusting for Credit Risk: Masters In Business with David Eichhorn"
+  },
+  "pod:c665bd395553e48c": {
+    "attempts": 1,
+    "audio": "https://traffic.megaphone.fm/SCIM3253363858.mp3",
+    "duration": "4266",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:c665bd395553e48c",
+    "kind": "podcast",
+    "link": "https://www.davidsenra.com/episode/jason-fried-2",
+    "notes": "Jason Fried is the co-founder and CEO of 37signals , the company behind Basecamp and HEY , and this is Jason's second conversation on the show. Jason explains why every product should pass the Fisher-Price test, why the original sketch is usually the best version, and how cutting Rework from 40,000 words to 20,000 made the book good. Jason describes building software for normal people instead of software people, competing only against yourself, and measuring work by pride instead of greatness. We also talk about the Nike ads that made Jason want to start a business, why so many companies end up looking the same, and where to find inspiration outside your own industry. Jason shares why the best time in any business is before it starts, how 37signals tries to run with nothing to lose, and why many owners become afraid of the business they built. Finally, Jason shares why the people most worth admiring are the ones quietly doing a great job, like a dry cleaner who has been in business for 30 years.\n\n Show notes: https://www.davidsenra.com/episode/jason-fried-2 \n\n Made possible by \n\n Ramp: https://ramp.com \n\n AppLovin: https://applovin.com/senra \n\n Deel: https://deel.com/senra \n\n WorkOS: https://workos.com \n\n Chapters \n\n (00:00:00) Products should be Fisher-Price simple\n\n (00:02:22) Why the original sketch is the best version\n\n (00:04:56) Cutting Rework from 40,000 words to 20,000\n\n (00:05:39) How to build software for normal people\n\n (00:12:46) \"I'm in business against me\"\n\n (00",
+    "order": 1,
+    "priority": true,
+    "published": "2026-12-30T09:00:00+00:00",
+    "source": "David Senra",
+    "source_key": "podcast:David Senra",
+    "status": "failed",
+    "title": "How to Build Products People Love | Jason Fried, 37signals"
   },
   "pod:cab65ad43041240b": {
     "attempts": 3,
