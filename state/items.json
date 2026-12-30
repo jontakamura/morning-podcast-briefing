@@ -765,7 +765,7 @@
     "title": "The Life of Jesus"
   },
   "pod:629251ab68486d51": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://episodes.captivate.fm/episode/0137fee7-d423-4239-a9d5-1a1607f95c3d.mp3",
     "duration": "01:01:47",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1020,7 +1020,7 @@
     "title": "Compounding and the Long Game: Masters in Business with Charles Ellis"
   },
   "pod:7ea9cb7004d77d01": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://www.podtrac.com/pts/redirect.mp3/traffic.megaphone.fm/CLS2191676088.mp3",
     "duration": "3445",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1496,7 +1496,7 @@
     "title": "Adjusting for Credit Risk: Masters In Business with David Eichhorn"
   },
   "pod:c665bd395553e48c": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://traffic.megaphone.fm/SCIM3253363858.mp3",
     "duration": "4266",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
