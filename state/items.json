@@ -340,7 +340,7 @@
     "title": "Top 5 of 2026: #5: Scott Kleinman"
   },
   "pod:350549648689b095": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://traffic.megaphone.fm/SCIM8437606650.mp3",
     "duration": "239",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1666,7 +1666,7 @@
     "title": "Growing BH Garage Doors with Nate Simantov - EP.301"
   },
   "pod:dec17ab0eef3c064": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/ffb7cac2-6dc4-4011-9531-b52f01353fb6/audio.mp3?utm_source=Podcast&in_playlist=5873a3cb-298f-40bc-b71f-ae2b0013000d",
     "duration": "3436",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
