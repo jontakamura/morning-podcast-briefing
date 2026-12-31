@@ -339,6 +339,23 @@
     "status": "failed",
     "title": "Top 5 of 2026: #5: Scott Kleinman"
   },
+  "pod:350549648689b095": {
+    "attempts": 1,
+    "audio": "https://traffic.megaphone.fm/SCIM8437606650.mp3",
+    "duration": "239",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:350549648689b095",
+    "kind": "podcast",
+    "link": "https://www.davidsenra.com/",
+    "notes": "Episodes (in order of appearance): \n\n Bret Taylor: https://www.davidsenra.com/episode/bret-taylor \nTravis Kalanick: https://www.davidsenra.com/episode/travis-kalanick \nMrBeast: https://www.davidsenra.com/episode/mrbeast \nDana White: https://www.davidsenra.com/episode/dana-white \nJimmy Iovine: https://www.davidsenra.com/episode/jimmy-iovine \nBrian Armstrong: https://www.davidsenra.com/episode/brian-armstrong-2 \nStrauss Zelnick: https://www.davidsenra.com/episode/strauss-zelnick \nMichael Rubin: https://www.davidsenra.com/episode/michael-rubin \nDavid Heinemeier Hansson & Tobi Lütke: https://www.davidsenra.com/episode/david-heinemeier-hansson-tobi-lutke \nAlexandr Wang: https://www.davidsenra.com/episode/alexandr-wang \nAri Emanuel: https://www.davidsenra.com/episode/ari-emanuel \nNikesh Arora: https://www.davidsenra.com/episode/nikesh-arora \nRafael Vivas: https://www.davidsenra.com/episode/rafael-vivas \nKarim Atiyeh: https://www.davidsenra.com/episode/karim-atiyeh \nBen Wilson: https://www.davidsenra.com/episode/ben-wilson \nIvanka Trump: https://www.davidsenra.com/episode/ivanka-trump \nSam Altman: https://www.davidsenra.com/episode/sam-altman \nJeremy Stern: https://www.davidsenra.com/episode/jeremy-stern \nEvan Spiegel: https://www.davidsenra.com/episode/evan-spiegel \nScott Kupor: https://www.davidsenra.com/episode/scott-kupor \nEric Jorgenson: https://www.davidsenra.com/episode/eric-jorgenson \nJohn Mackey: https://www.davidsenra.com/episode/john-mackey \nAdam Foroughi: https://www.dav",
+    "order": 1,
+    "priority": true,
+    "published": "2026-12-31T13:00:00+00:00",
+    "source": "David Senra",
+    "source_key": "podcast:David Senra",
+    "status": "failed",
+    "title": "A Year With The World’s Greatest Founders | 2026"
+  },
   "pod:3a9cf776885bf405": {
     "attempts": 3,
     "audio": "https://traffic.megaphone.fm/GLT7305136555.mp3",
@@ -833,7 +850,7 @@
     "title": "Managing $300 Billion for Ultra Wealthy Families: Masters in Business with Holly MacDonald"
   },
   "pod:68cdb7e54b99e855": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT1659316605.mp3",
     "duration": "11512",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
