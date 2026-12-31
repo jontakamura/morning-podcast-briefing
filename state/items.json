@@ -833,7 +833,7 @@
     "title": "Managing $300 Billion for Ultra Wealthy Families: Masters in Business with Holly MacDonald"
   },
   "pod:68cdb7e54b99e855": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT1659316605.mp3",
     "duration": "11512",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
