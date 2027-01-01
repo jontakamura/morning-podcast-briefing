@@ -544,7 +544,7 @@
     "title": "Inside the Mind of MrBeast"
   },
   "pod:4de902cd984df35a": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://www.podtrac.com/pts/redirect.mp3/traffic.megaphone.fm/CLS9214614109.mp3",
     "duration": "3815",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
