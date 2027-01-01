@@ -543,6 +543,23 @@
     "status": "failed",
     "title": "Inside the Mind of MrBeast"
   },
+  "pod:4de902cd984df35a": {
+    "attempts": 1,
+    "audio": "https://www.podtrac.com/pts/redirect.mp3/traffic.megaphone.fm/CLS9214614109.mp3",
+    "duration": "3815",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:4de902cd984df35a",
+    "kind": "podcast",
+    "link": "https://colossus.com/episode/opendoor-new-rails-for-real-estate/",
+    "notes": "Today we are breaking down Opendoor with its CEO, Kaz Nejatian . Opendoor is an online platform for buying and selling homes, and it is best known for making cash offers to people who want to sell fast. We last had Kaz on the show in May, and today Opendoor is launching a new product called Rails.\n\n Kaz explains that closing on a home takes about 22 hours of human work in title and escrow, and that Opendoor built its own software to cut that down for itself. Rails opens that system to other companies, who keep their customer and their brand while Opendoor does the closing work and charges only for each successful close. He compares the launch to Amazon opening up AWS, and says he will be disappointed if Rails is not the default choice for American real estate in two or three years.\n\n We also get an update on the whole business. Kaz calls this the worst housing market in history and explains why he would still choose to build in it. He walks through how Opendoor uses AI to price homes, how it is trying to lower mortgage rates, why the profitability goal slipped, and how he thinks about the stock and dilution.\n\n Please enjoy this breakdown of Opendoor.\n\n For the full show notes, transcript, and links to mentioned content, check out the episode page here .\n\n -----\n\n Become a Colossus member to get our quarterly print magazine and private audio experience, including exclusive profiles and early access to select episodes. Subscribe at colossus.com/subscribe . \n\n -----\n\n Business B",
+    "order": 5,
+    "priority": false,
+    "published": "2027-01-01T18:00:00+00:00",
+    "source": "Business Breakdowns",
+    "source_key": "podcast:Business Breakdowns",
+    "status": "failed",
+    "title": "Opendoor: New Rails for Real Estate - [Business Breakdowns, EP.252]"
+  },
   "pod:4e34cb11b8ccc162": {
     "attempts": 3,
     "audio": "https://traffic.megaphone.fm/CLS6783435309.mp3",
