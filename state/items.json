@@ -595,7 +595,7 @@
     "title": "#442 How Mike Tyson Was Brainwashed Into Greatness"
   },
   "pod:4fdcb0640459ed77": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://traffic.megaphone.fm/DSLLC4767957486.mp3",
     "duration": "4056",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -1938,7 +1938,7 @@
     "title": "The Intentional Investor #67: Barry Knapp"
   },
   "pod:fa7925a126005eb8": {
-    "attempts": 1,
+    "attempts": 2,
     "audio": "https://mcdn.podbean.com/mf/web/9zrurwe2j8qipeu2/Philanthropy_Popper_Podcast9fheq.mp3",
     "duration": "4463",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
