@@ -544,7 +544,7 @@
     "title": "Inside the Mind of MrBeast"
   },
   "pod:4de902cd984df35a": {
-    "attempts": 2,
+    "attempts": 3,
     "audio": "https://www.podtrac.com/pts/redirect.mp3/traffic.megaphone.fm/CLS9214614109.mp3",
     "duration": "3815",
     "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
@@ -593,6 +593,23 @@
     "source_key": "podcast:Founders",
     "status": "failed",
     "title": "#442 How Mike Tyson Was Brainwashed Into Greatness"
+  },
+  "pod:4fdcb0640459ed77": {
+    "attempts": 1,
+    "audio": "https://traffic.megaphone.fm/DSLLC4767957486.mp3",
+    "duration": "4056",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:4fdcb0640459ed77",
+    "kind": "podcast",
+    "link": "",
+    "notes": "What I learned from reading Cormac McCarthy: A Legacy Revisited by Tracy Daugherty. \n\n Made possible by:\n\n Ramp: ⁠⁠ https://ramp.com ⁠⁠\n\n OpenAI https://chatgpt.com/dot \n\n AppLovin: ⁠⁠ https://www.applovin.com",
+    "order": 0,
+    "priority": true,
+    "published": "2027-01-02T02:58:00+00:00",
+    "source": "Founders",
+    "source_key": "podcast:Founders",
+    "status": "failed",
+    "title": "#443 Cormac McCarthy"
   },
   "pod:53f6b12349394b8b": {
     "attempts": 3,
@@ -1919,6 +1936,23 @@
     "source_key": "podcast:Epsilon Theory Podcast",
     "status": "failed",
     "title": "The Intentional Investor #67: Barry Knapp"
+  },
+  "pod:fa7925a126005eb8": {
+    "attempts": 1,
+    "audio": "https://mcdn.podbean.com/mf/web/9zrurwe2j8qipeu2/Philanthropy_Popper_Podcast9fheq.mp3",
+    "duration": "4463",
+    "error": "\"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+    "id": "pod:fa7925a126005eb8",
+    "kind": "podcast",
+    "link": "https://brettroberthall.podbean.com/e/ep-275-philanthropy-philosophy-and-an-introduction-to-objective-knowledge-by-popper/",
+    "notes": "Three themes in this rather random assortment of reflections. 1. Philanthropy: Elon Musk gives away shares in SpaceX to children. So what's the problem? 2. Philosophy: So we're now told everyone should study philosophy and \"the philosophy majors were right all along\"? Some analysis of this recent trend on social media. And a toolkit for improving your thinking? 3. Popper: An introduction to a new series I am beginning on \"Objective Knowledge: An evolutionary approach\" by Karl Popper. No readings as such today. We will leave that for next time.",
+    "order": 20,
+    "priority": false,
+    "published": "2027-01-02T03:23:37+00:00",
+    "source": "ToKCast",
+    "source_key": "podcast:ToKCast",
+    "status": "failed",
+    "title": "Ep 275:  Philanthropy. Philosophy. And an introduction to \"Objective Knowledge\" by Popper"
   },
   "pod:fe922e897945a50a": {
     "attempts": 3,
